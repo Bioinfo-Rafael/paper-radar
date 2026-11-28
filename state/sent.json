@@ -44596,6 +44596,107 @@
         "doi:10.1109/lra.2026.3739594",
         "title:unifiedglobalformationpathplanningstrategyformultiagentsystemsusinggraphofconvexsets"
       ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2611.29253",
+      "category": "ml",
+      "first_sent_at": "2026-11-28T14:50:59.593178+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "oat3dagenerativemodelfor3dshapeandresolutionfreestructuraltopologyoptimization",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2611.29253",
+        "openalex:w7239442565",
+        "title:oat3dagenerativemodelfor3dshapeandresolutionfreestructuraltopologyoptimization"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1002/advs.78922",
+      "category": "ml",
+      "first_sent_at": "2026-11-28T14:50:59.978708+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/advs.78922",
+      "venue": "Advanced Science",
+      "title_key": "sparsekgflowavirtualcellgenerativearchitectureunifyingstructuralcausalmodelsandknowledgegraphpriorsforsinglecelldrugperturbationprediction",
+      "identity_keys": [
+        "doi:10.1002/advs.78922",
+        "openalex:w7239821179",
+        "pubmed:43079208",
+        "title:sparsekgflowavirtualcellgenerativearchitectureunifyingstructuralcausalmodelsandknowledgegraphpriorsforsinglecelldrugperturbationprediction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.38248",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T14:51:00.487205+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "matchexecutionawarehierarchicalreinforcementlearningforvisionandlanguagenavigationincontinuousenvironment",
+      "identity_keys": [
+        "arxiv:2610.38248",
+        "title:matchexecutionawarehierarchicalreinforcementlearningforvisionandlanguagenavigationincontinuousenvironment"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.38573",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T14:51:00.883661+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "calmconflictawarelifecyclememorygovernanceforlonghorizonlanguageagents",
+      "identity_keys": [
+        "arxiv:2610.38573",
+        "title:calmconflictawarelifecyclememorygovernanceforlonghorizonlanguageagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.38577",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T14:51:01.066806+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "episodiclookingusingreinforcementlearningtobiasperceptionenhancesfewshotandcontinuallearningwithprotectionfromforgetting",
+      "identity_keys": [
+        "arxiv:2610.38577",
+        "title:episodiclookingusingreinforcementlearningtobiasperceptionenhancesfewshotandcontinuallearningwithprotectionfromforgetting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.38313",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T14:51:01.544478+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gametheoreticfoundationsforundiscountedbisimulationmetrics",
+      "identity_keys": [
+        "arxiv:2610.38313",
+        "title:gametheoreticfoundationsforundiscountedbisimulationmetrics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.38902",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T14:51:01.746311+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hedgegatedhypergraphmemoryforscalablemultiagentdebate",
+      "identity_keys": [
+        "arxiv:2610.38902",
+        "title:hedgegatedhypergraphmemoryforscalablemultiagentdebate"
+      ]
     }
   ]
 }
