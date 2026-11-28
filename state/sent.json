@@ -44697,6 +44697,91 @@
         "arxiv:2610.38902",
         "title:hedgegatedhypergraphmemoryforscalablemultiagentdebate"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2610.40973",
+      "category": "ml",
+      "first_sent_at": "2026-11-28T17:30:29.311397+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "radi3ngeometricimageeditingviaparametric3dcontrol",
+      "identity_keys": [
+        "arxiv:2610.40973",
+        "title:radi3ngeometricimageeditingviaparametric3dcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.40935",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T17:30:30.088460+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "letlidardecidewheretolookgeometrymeasuredtokenselectionforefficientsparselatentworldmodels",
+      "identity_keys": [
+        "arxiv:2610.40935",
+        "title:letlidardecidewheretolookgeometrymeasuredtokenselectionforefficientsparselatentworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.41041",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T17:30:30.299014+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beforeweadaptthezeroshotgeneralizationbottleneckincontinualworldmodels",
+      "identity_keys": [
+        "arxiv:2610.41041",
+        "title:beforeweadaptthezeroshotgeneralizationbottleneckincontinualworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2611.28418",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T17:30:30.789848+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wingbenchbenchmarkinghowaiagentssearchforbetterdesigns",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2611.28418",
+        "openalex:w7239418341",
+        "title:wingbenchbenchmarkinghowaiagentssearchforbetterdesigns"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.40738",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T17:30:30.976784+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aprielvoice27bpreviewanopenmodelforspeechreasoningandtooluse",
+      "identity_keys": [
+        "arxiv:2610.40738",
+        "title:aprielvoice27bpreviewanopenmodelforspeechreasoningandtooluse"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.40992",
+      "category": "frontier",
+      "first_sent_at": "2026-11-28T17:30:31.240001+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "canpersonalrequirementsbecomesupervisionforplanning",
+      "identity_keys": [
+        "arxiv:2610.40992",
+        "title:canpersonalrequirementsbecomesupervisionforplanning"
+      ]
     }
   ]
 }
