@@ -44866,6 +44866,90 @@
         "doi:10.1109/lra.2026.3734870",
         "title:vamosahierarchicalvisionlanguageactionmodelforcapabilitymodulatedandsteerablenavigation"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.10.30.763241",
+      "category": "bioinfo",
+      "first_sent_at": "2026-11-29T17:36:41.026312+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.10.30.763241",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "gsetgenesignalsfromembeddingtrajectoriesselectcompactcontextsformechanisticgrninference",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.10.30.763241",
+        "title:gsetgenesignalsfromembeddingtrajectoriesselectcompactcontextsformechanisticgrninference"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00180",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T17:36:42.104893+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningtoliveasteptowardlifelongembodiedintelligence",
+      "identity_keys": [
+        "arxiv:2611.00180",
+        "title:learningtoliveasteptowardlifelongembodiedintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00427",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T17:36:42.331465+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spoofingthelatentstateimperceptiblegoalimageattacksderailplanninginleworldmodel",
+      "identity_keys": [
+        "arxiv:2611.00427",
+        "title:spoofingthelatentstateimperceptiblegoalimageattacksderailplanninginleworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.41704",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T17:36:42.693119+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "graphniahabenchmarkforlongcontextreasoningoverrealworldgraphs",
+      "identity_keys": [
+        "arxiv:2610.41704",
+        "title:graphniahabenchmarkforlongcontextreasoningoverrealworldgraphs"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.41482",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T17:36:43.107840+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "keeperlearningcontrolsufficienttextualmemoryforlonghorizonllmagents",
+      "identity_keys": [
+        "arxiv:2610.41482",
+        "title:keeperlearningcontrolsufficienttextualmemoryforlonghorizonllmagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.42068",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T17:36:43.287041+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ramaretrievalaugmentedmultiagentroutingwithepisodicmemoryforleosatellitenetworks",
+      "identity_keys": [
+        "arxiv:2610.42068",
+        "title:ramaretrievalaugmentedmultiagentroutingwithepisodicmemoryforleosatellitenetworks"
+      ]
     }
   ]
 }
