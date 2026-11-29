@@ -44782,6 +44782,76 @@
         "arxiv:2610.40992",
         "title:canpersonalrequirementsbecomesupervisionforplanning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1007/978-981-92-8143-5_9",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T01:50:20.041164+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1007/978-981-92-8143-5_9",
+      "venue": "Communications in Computer and Information Science",
+      "title_key": "dreamercpcmessagelearningwithworldmodelsfordecentralizedmultiagentreinforcementlearning",
+      "identity_keys": [
+        "doi:10.1007/978-981-92-8143-5_9",
+        "title:dreamercpcmessagelearningwithworldmodelsfordecentralizedmultiagentreinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.41022",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T01:50:20.200310+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "densityguidedbootstrapboundariesforlatentworldmodelreinforcementlearning",
+      "identity_keys": [
+        "arxiv:2610.41022",
+        "title:densityguidedbootstrapboundariesforlatentworldmodelreinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3728343",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T01:50:20.331262+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3728343",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "improvingpolicylearningvialanguageguidedstaterepresentationinworldmodels",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3728343",
+        "title:improvingpolicylearningvialanguageguidedstaterepresentationinworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.40747",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T01:50:20.825618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "magevlcoworkafulltrainingrecipetolearnhybridcomputerusefromevolvedharnesses",
+      "identity_keys": [
+        "arxiv:2610.40747",
+        "title:magevlcoworkafulltrainingrecipetolearnhybridcomputerusefromevolvedharnesses"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3732904",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T01:50:20.946878+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3732904",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "bilevelplanningwithlearnedsymbolicabstractionsfrominteractiondata",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3732904",
+        "title:bilevelplanningwithlearnedsymbolicabstractionsfrominteractiondata"
+      ]
     }
   ]
 }
