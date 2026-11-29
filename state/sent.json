@@ -44852,6 +44852,20 @@
         "doi:10.1109/lra.2026.3732904",
         "title:bilevelplanningwithlearnedsymbolicabstractionsfrominteractiondata"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3734870",
+      "category": "frontier",
+      "first_sent_at": "2026-11-29T06:36:00.022436+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3734870",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "vamosahierarchicalvisionlanguageactionmodelforcapabilitymodulatedandsteerablenavigation",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3734870",
+        "title:vamosahierarchicalvisionlanguageactionmodelforcapabilitymodulatedandsteerablenavigation"
+      ]
     }
   ]
 }
