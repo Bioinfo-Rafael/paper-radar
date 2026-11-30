@@ -45203,6 +45203,161 @@
         "arxiv:2611.37474",
         "title:jamsoptimizingtrainingfreedecisionmodelswithjudgegatedagenticmiddlewaresearch"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bib/bbag661",
+      "category": "bioinfo",
+      "first_sent_at": "2026-11-30T17:56:10.755704+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bib/bbag661",
+      "venue": "Briefings in bioinformatics",
+      "title_key": "graspmultirelationgeneregulatorynetworkinferencefromsinglecellmultiomicswithoutexperimentaledgesupervision",
+      "identity_keys": [
+        "doi:10.1093/bib/bbag661",
+        "pubmed:43111272",
+        "title:graspmultirelationgeneregulatorynetworkinferencefromsinglecellmultiomicswithoutexperimentaledgesupervision"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00804",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T17:56:11.711012+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "trainingfreeconditionalobjectcompositionformultiobjectimagegenerationwithdiffusionmodels",
+      "identity_keys": [
+        "arxiv:2611.00804",
+        "title:trainingfreeconditionalobjectcompositionformultiobjectimagegenerationwithdiffusionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.01215",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T17:56:13.134902+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "visionlanguagemodelsarejointdenoisersinroboticactiongeneration",
+      "identity_keys": [
+        "arxiv:2611.01215",
+        "title:visionlanguagemodelsarejointdenoisersinroboticactiongeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00795",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T17:56:13.353830+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bridgedocktaminggenerativecofoldingpriorformoleculardockingwithdiffusionbridge",
+      "identity_keys": [
+        "arxiv:2611.00795",
+        "title:bridgedocktaminggenerativecofoldingpriorformoleculardockingwithdiffusionbridge"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00822",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T17:56:14.325306+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adknobadintensitycontrolandlabelingforllmnativeadvertising",
+      "identity_keys": [
+        "arxiv:2611.00822",
+        "title:adknobadintensitycontrolandlabelingforllmnativeadvertising"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00780",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T17:56:16.265917+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nowyouseethemnowyoudontfusionghostgaitforocclusionrobustgaitrecognitionwitharabgaitdataset",
+      "identity_keys": [
+        "arxiv:2611.00780",
+        "title:nowyouseethemnowyoudontfusionghostgaitforocclusionrobustgaitrecognitionwitharabgaitdataset"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03713",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T17:56:17.267795+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "unsatzevaluatingscientificdiscoverywithoutagivenansatz",
+      "identity_keys": [
+        "arxiv:2611.03713",
+        "title:unsatzevaluatingscientificdiscoverywithoutagivenansatz"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37632",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T17:56:17.808074+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lagarnetlatentworldmodelsforquasistaticpickandplacegarmentflattening",
+      "identity_keys": [
+        "arxiv:2611.37632",
+        "title:lagarnetlatentworldmodelsforquasistaticpickandplacegarmentflattening"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37359",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T17:56:18.028447+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "memorenderercodedrivengenerativeworldrenderingwithgeometryalignedmemory",
+      "identity_keys": [
+        "arxiv:2611.37359",
+        "title:memorenderercodedrivengenerativeworldrenderingwithgeometryalignedmemory"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00718",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T17:56:18.589106+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "steerrouteawareadaptivereasoningforautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.00718",
+        "title:steerrouteawareadaptivereasoningforautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37830",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T17:56:18.830420+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "metricvlaclosingtheloopbetween3dobjectposeandaction",
+      "identity_keys": [
+        "arxiv:2611.37830",
+        "title:metricvlaclosingtheloopbetween3dobjectposeandaction"
+      ]
     }
   ]
 }
