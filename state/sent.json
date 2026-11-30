@@ -45358,6 +45358,76 @@
         "arxiv:2611.37830",
         "title:metricvlaclosingtheloopbetween3dobjectposeandaction"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1117/12.3132638",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T22:17:07.679769+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1117/12.3132638",
+      "venue": "International Conference on Mechanical, Electronic Engineering, and Machine Learning (MEEML 2026)",
+      "title_key": "embodiedintelligencepathplanningbasedondeeplearning",
+      "identity_keys": [
+        "doi:10.1117/12.3132638",
+        "title:embodiedintelligencepathplanningbasedondeeplearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37700",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T22:17:07.936856+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "robohomewholehomesimulationsceneanddatagenerationforembodiedlonghorizonlocomanipulation",
+      "identity_keys": [
+        "arxiv:2611.37700",
+        "title:robohomewholehomesimulationsceneanddatagenerationforembodiedlonghorizonlocomanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.01001",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T22:17:08.214791+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "guruahierarchicalneurosymbolicmultiagentsystemforverificationawareautomationofmissioncriticaldigitalengineeringandoperations",
+      "identity_keys": [
+        "arxiv:2611.01001",
+        "title:guruahierarchicalneurosymbolicmultiagentsystemforverificationawareautomationofmissioncriticaldigitalengineeringandoperations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37109",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T22:17:08.664277+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "teemtaskguidedeventevidencememoryforlonghorizonmanipulation",
+      "identity_keys": [
+        "arxiv:2611.37109",
+        "title:teemtaskguidedeventevidencememoryforlonghorizonmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.01112",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T22:17:08.945350+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aurigatechnicalreportataskagnosticagentharnessforzeroshotembodiedmanipulation",
+      "identity_keys": [
+        "arxiv:2611.01112",
+        "title:aurigatechnicalreportataskagnosticagentharnessforzeroshotembodiedmanipulation"
+      ]
     }
   ]
 }
