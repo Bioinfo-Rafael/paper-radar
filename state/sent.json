@@ -45062,6 +45062,147 @@
         "arxiv:2610.41647",
         "title:risksensitivemissionplanningformultitargetonorbitinspectionviadistributionalreinforcementlearning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/nar/gkag1313",
+      "category": "bioinfo",
+      "first_sent_at": "2026-11-30T07:20:48.798185+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/nar/gkag1313",
+      "venue": "Nucleic acids research",
+      "title_key": "longitudinaltranscriptomicsanddynamicmodelingofcandidateregulatorynetworksassociatedwithvitamindresponsesinhumans",
+      "identity_keys": [
+        "doi:10.1093/nar/gkag1313",
+        "pubmed:43107797",
+        "title:longitudinaltranscriptomicsanddynamicmodelingofcandidateregulatorynetworksassociatedwithvitamindresponsesinhumans"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37368",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T07:20:49.592515+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "notalltokensshouldbetreatedequallycontextcreditsreassignment",
+      "identity_keys": [
+        "arxiv:2611.37368",
+        "title:notalltokensshouldbetreatedequallycontextcreditsreassignment"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37948",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T07:20:49.798364+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cogact2pretrainingsimplevisionlanguageactionmodelsforstrongandgeneralizableroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2611.37948",
+        "title:cogact2pretrainingsimplevisionlanguageactionmodelsforstrongandgeneralizableroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37682",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T07:20:50.018011+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondsparsepromptsreferenceguidedprogressiveprototypepromptedsamforvesselsegmentation",
+      "identity_keys": [
+        "arxiv:2611.37682",
+        "title:beyondsparsepromptsreferenceguidedprogressiveprototypepromptedsamforvesselsegmentation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36343",
+      "category": "ml",
+      "first_sent_at": "2026-11-30T07:20:50.566462+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "navigatingthebooleanhypercubesharpnessawareminimizationdirectlyindiscretelosslandscapes",
+      "identity_keys": [
+        "arxiv:2611.36343",
+        "title:navigatingthebooleanhypercubesharpnessawareminimizationdirectlyindiscretelosslandscapes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37799",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T07:20:51.162904+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyonddecoupledcontrolrethinkingwholebodynavigationforhumanoidrobots",
+      "identity_keys": [
+        "arxiv:2611.37799",
+        "title:beyonddecoupledcontrolrethinkingwholebodynavigationforhumanoidrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37129",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T07:20:51.388320+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "enginetailorminimalcompleteinferenceenginesforagentdrivenoptimization",
+      "identity_keys": [
+        "arxiv:2611.37129",
+        "title:enginetailorminimalcompleteinferenceenginesforagentdrivenoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37509",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T07:20:51.655250+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "howmuchhasembodiedaiprogressedametaanalysisonrobotmanipulationbenchmarksvsvlawamandllmagents",
+      "identity_keys": [
+        "arxiv:2611.37509",
+        "title:howmuchhasembodiedaiprogressedametaanalysisonrobotmanipulationbenchmarksvsvlawamandllmagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2610.41844",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T07:20:52.303013+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sketchmateagenticgeometricreasoningforzeroshotprecisioninsertion",
+      "identity_keys": [
+        "arxiv:2610.41844",
+        "title:sketchmateagenticgeometricreasoningforzeroshotprecisioninsertion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37474",
+      "category": "frontier",
+      "first_sent_at": "2026-11-30T07:20:52.779168+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "jamsoptimizingtrainingfreedecisionmodelswithjudgegatedagenticmiddlewaresearch",
+      "identity_keys": [
+        "arxiv:2611.37474",
+        "title:jamsoptimizingtrainingfreedecisionmodelswithjudgegatedagenticmiddlewaresearch"
+      ]
     }
   ]
 }
