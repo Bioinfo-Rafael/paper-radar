@@ -45797,6 +45797,106 @@
         "arxiv:2611.01860",
         "title:advancesinagenticcomputergraphics"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bib/bbag664",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-01T20:20:48.239597+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bib/bbag664",
+      "venue": "Briefings in bioinformatics",
+      "title_key": "towardimmunevirtualcellsanimmuneawarebenchmarkofperturbationpredictiongeneralization",
+      "identity_keys": [
+        "doi:10.1093/bib/bbag664",
+        "pubmed:43115049",
+        "title:towardimmunevirtualcellsanimmuneawarebenchmarkofperturbationpredictiongeneralization"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1145/3767308.3835667",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T20:20:49.526927+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mmcot3empowering3dsceneunderstandingwith3dtextinterleavedmultimodalchainofthoughtreasoning",
+      "identity_keys": [
+        "arxiv:2611.01676",
+        "doi:10.1145/3767308.3835667",
+        "title:mmcot3empowering3dsceneunderstandingwith3dtextinterleavedmultimodalchainofthoughtreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.01449",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T20:20:50.265159+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "confirmgoverningscientificreportingfortrustworthyagenticneuroimaging",
+      "identity_keys": [
+        "arxiv:2611.01449",
+        "title:confirmgoverningscientificreportingfortrustworthyagenticneuroimaging"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03721",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T20:20:50.543558+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "counterexampledrivenautonomousresearchwithapplicationtoexcessradiatedenergyinazpinch",
+      "identity_keys": [
+        "arxiv:2611.03721",
+        "title:counterexampledrivenautonomousresearchwithapplicationtoexcessradiatedenergyinazpinch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36517",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T20:20:51.106444+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "zetatowardsrealtimeagiinthefrontieraaagamewithzerothembodiedtaskagent",
+      "identity_keys": [
+        "arxiv:2611.36517",
+        "title:zetatowardsrealtimeagiinthefrontieraaagamewithzerothembodiedtaskagent"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41252",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T20:20:51.279027+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "recalvlasampleefficientvlareinforcementlearningviareplaycalibratedworldmodelmixing",
+      "identity_keys": [
+        "arxiv:2611.41252",
+        "title:recalvlasampleefficientvlareinforcementlearningviareplaycalibratedworldmodelmixing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41827",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T20:20:51.606204+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reciprocalworldmodelsmutualrefinementofplanningandimagination",
+      "identity_keys": [
+        "arxiv:2611.41827",
+        "title:reciprocalworldmodelsmutualrefinementofplanningandimagination"
+      ]
     }
   ]
 }
