@@ -45428,6 +45428,162 @@
         "arxiv:2611.01112",
         "title:aurigatechnicalreportataskagnosticagentharnessforzeroshotembodiedmanipulation"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tcbbio.2026.3758624",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-01T09:48:33.603232+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tcbbio.2026.3758624",
+      "venue": "IEEE transactions on computational biology and bioinformatics",
+      "title_key": "generegulatorynetworkinferencefromsinglecellrnasequencingviadevelopmentalstagelearning",
+      "identity_keys": [
+        "doi:10.1109/tcbbio.2026.3758624",
+        "pubmed:43112197",
+        "title:generegulatorynetworkinferencefromsinglecellrnasequencingviadevelopmentalstagelearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.40804",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T09:48:34.271348+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "flowoptpolicylearningtooptimizeactionswithflows",
+      "identity_keys": [
+        "arxiv:2611.40804",
+        "title:flowoptpolicylearningtooptimizeactionswithflows"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38485",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T09:48:34.442817+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "representationaugmenteddiffusions",
+      "identity_keys": [
+        "arxiv:2611.38485",
+        "title:representationaugmenteddiffusions"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41411",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T09:48:34.951331+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nonlinearrepresentationlearningindeepgenerativemodelsforoutofdistributiongeneration",
+      "identity_keys": [
+        "arxiv:2611.41411",
+        "title:nonlinearrepresentationlearningindeepgenerativemodelsforoutofdistributiongeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41744",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T09:48:35.170415+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cayleyreparameterizedgraphconvolutionalnetworksforactivelearning",
+      "identity_keys": [
+        "arxiv:2611.41744",
+        "title:cayleyreparameterizedgraphconvolutionalnetworksforactivelearning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1145/3862322.3863473",
+      "category": "ml",
+      "first_sent_at": "2026-12-01T09:48:35.399868+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "espressoprobabilisticedgestrengthundertriadicpressure",
+      "identity_keys": [
+        "arxiv:2611.40916",
+        "doi:10.1145/3862322.3863473",
+        "title:espressoprobabilisticedgestrengthundertriadicpressure"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.40962",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T09:48:35.968710+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "insightprocondenseddomainknowledgeasafirststeptowardautonomousresearch",
+      "identity_keys": [
+        "arxiv:2611.40962",
+        "title:insightprocondenseddomainknowledgeasafirststeptowardautonomousresearch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41797",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T09:48:36.530365+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "romavlmasuniversalrobotpolicyviaenvironmentscaling",
+      "identity_keys": [
+        "arxiv:2611.41797",
+        "title:romavlmasuniversalrobotpolicyviaenvironmentscaling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.00758",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T09:48:36.664232+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "oldisnotfalsevalidtimememoryforinteractivevideoworldmodels",
+      "identity_keys": [
+        "arxiv:2611.00758",
+        "title:oldisnotfalsevalidtimememoryforinteractivevideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.40897",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T09:48:37.282762+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gwmdrivevlaacomprehensivebenchmarkfordrivingvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2611.40897",
+        "title:gwmdrivevlaacomprehensivebenchmarkfordrivingvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.01011",
+      "category": "frontier",
+      "first_sent_at": "2026-12-01T09:48:37.473108+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "leapvlahighraterobotcontrolfromalowratevlmbackbone",
+      "identity_keys": [
+        "arxiv:2611.01011",
+        "title:leapvlahighraterobotcontrolfromalowratevlmbackbone"
+      ]
     }
   ]
 }
