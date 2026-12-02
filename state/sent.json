@@ -45967,6 +45967,48 @@
         "doi:10.1016/j.robot.2026.105678",
         "title:multiuavadaptivepathplanningusingdeepreinforcementlearning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3739564",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T06:48:10.551889+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3739564",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "wmdaggerenablingefficientdataaggregationforimitationlearningwithworldmodels",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3739564",
+        "title:wmdaggerenablingefficientdataaggregationforimitationlearningwithworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3748677",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T06:48:10.903765+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3748677",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "adhesionawaregraspwrenchplanningforroboticpartremoval",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3748677",
+        "title:adhesionawaregraspwrenchplanningforroboticpartremoval"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746038",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T06:48:11.134402+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746038",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "towardkinematicactionableinfeasibilitydetectioninmotionplanning",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746038",
+        "title:towardkinematicactionableinfeasibilitydetectioninmotionplanning"
+      ]
     }
   ]
 }
