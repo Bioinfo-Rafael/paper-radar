@@ -45897,6 +45897,76 @@
         "arxiv:2611.41827",
         "title:reciprocalworldmodelsmutualrefinementofplanningandimagination"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41879",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T00:48:24.462423+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "visionintheeraofagentstowardrecursiveselfimprovement",
+      "identity_keys": [
+        "arxiv:2611.41879",
+        "title:visionintheeraofagentstowardrecursiveselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1002/aisy.70594",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T00:48:24.986267+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/aisy.70594",
+      "venue": "Advanced Intelligent Systems",
+      "title_key": "ahierarchicalmodelbasedsystemforhighperformancehumanoidsoccer",
+      "identity_keys": [
+        "doi:10.1002/aisy.70594",
+        "title:ahierarchicalmodelbasedsystemforhighperformancehumanoidsoccer"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tro.2026.3756226",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T00:48:25.315101+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tro.2026.3756226",
+      "venue": "IEEE Transactions on Robotics",
+      "title_key": "hehaboundedsuboptimalplanningforconstrainedroutinganditsuseinheterogeneousmultirobotexplorationofunknownenvironments",
+      "identity_keys": [
+        "doi:10.1109/tro.2026.3756226",
+        "title:hehaboundedsuboptimalplanningforconstrainedroutinganditsuseinheterogeneousmultirobotexplorationofunknownenvironments"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37942",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T00:48:25.708608+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pocketrltraininga7blanguagemodelwithreinforcementlearningononertx5090",
+      "identity_keys": [
+        "arxiv:2611.37942",
+        "title:pocketrltraininga7blanguagemodelwithreinforcementlearningononertx5090"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.robot.2026.105678",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T00:48:26.220279+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.robot.2026.105678",
+      "venue": "Robotics and Autonomous Systems",
+      "title_key": "multiuavadaptivepathplanningusingdeepreinforcementlearning",
+      "identity_keys": [
+        "doi:10.1016/j.robot.2026.105678",
+        "title:multiuavadaptivepathplanningusingdeepreinforcementlearning"
+      ]
     }
   ]
 }
