@@ -46163,6 +46163,133 @@
         "arxiv:2612.01746",
         "title:agenticaiforlonghorizonrobotictasksaqualitativecomparisonofdesignapproaches"
       ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2611.40168",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T20:58:12.032578+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "generativemodelbasedparameterizationandgeometryawaresurrogatemodelforfracturenetworkinversion",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2611.40168",
+        "openalex:w7242018484",
+        "title:generativemodelbasedparameterizationandgeometryawaresurrogatemodelforfracturenetworkinversion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04028",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T20:58:12.296412+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "compressionforcinghierarchicalhistorytokenizationenablesflexibleworldmodels",
+      "identity_keys": [
+        "arxiv:2611.04028",
+        "title:compressionforcinghierarchicalhistorytokenizationenablesflexibleworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04006",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T20:58:12.623754+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "controllingactionheadcoadaptationtovlmrepresentationanisotropy",
+      "identity_keys": [
+        "arxiv:2611.04006",
+        "title:controllingactionheadcoadaptationtovlmrepresentationanisotropy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02140",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T20:58:13.256673+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "benchmarkinggraphselfsupervisedlearningfornodeleveltasksinsightsandastrongbaseline",
+      "identity_keys": [
+        "arxiv:2612.02140",
+        "title:benchmarkinggraphselfsupervisedlearningfornodeleveltasksinsightsandastrongbaseline"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03832",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T20:58:13.958820+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "elagentefrmacoascalableaiscientistfordrugdiscovery",
+      "identity_keys": [
+        "arxiv:2611.03832",
+        "title:elagentefrmacoascalableaiscientistfordrugdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03937",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T20:58:14.362858+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "flowbenchcounterfactualimaginationtrainingforspatialintelligence",
+      "identity_keys": [
+        "arxiv:2611.03937",
+        "title:flowbenchcounterfactualimaginationtrainingforspatialintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01678",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T20:58:14.582615+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "locomanalargescaledatasetandbenchmarkforwholebodyhumanoidlocomanipulation",
+      "identity_keys": [
+        "arxiv:2612.01678",
+        "title:locomanalargescaledatasetandbenchmarkforwholebodyhumanoidlocomanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01672",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T20:58:14.752763+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aerooccgeometryaware4doccupancygenerationforaerialworldmodeling",
+      "identity_keys": [
+        "arxiv:2612.01672",
+        "title:aerooccgeometryaware4doccupancygenerationforaerialworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01955",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T20:58:15.136349+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whentoendwhichtoinvokenexttransitionawaretokenizedproceduralmemoryforllms",
+      "identity_keys": [
+        "arxiv:2612.01955",
+        "title:whentoendwhichtoinvokenexttransitionawaretokenizedproceduralmemoryforllms"
+      ]
     }
   ]
 }
