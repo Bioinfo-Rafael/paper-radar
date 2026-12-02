@@ -46009,6 +46009,160 @@
         "doi:10.1109/lra.2026.3746038",
         "title:towardkinematicactionableinfeasibilitydetectioninmotionplanning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s12931-025-03393-5",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-02T16:40:39.124606+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s12931-025-03393-5",
+      "venue": "Respiratory Research",
+      "title_key": "integrativesinglecellrnaandatacsequencingrevealstheimpactofchroniccigarettesmokingonlungepithelialresponsestoinfluenzaandhyperoxia",
+      "identity_keys": [
+        "doi:10.1186/s12931-025-03393-5",
+        "title:integrativesinglecellrnaandatacsequencingrevealstheimpactofchroniccigarettesmokingonlungepithelialresponsestoinfluenzaandhyperoxia"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04063",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T16:40:39.958074+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tbtransolverparallelizedandcoherentlonghorizonrolloutsviatemporalbundlingfortimedependentpdes",
+      "identity_keys": [
+        "arxiv:2611.04063",
+        "title:tbtransolverparallelizedandcoherentlonghorizonrolloutsviatemporalbundlingfortimedependentpdes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01782",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T16:40:40.269450+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alignkvexactevidencerecoveryviafutureusedistillationandblockalignedkvselection",
+      "identity_keys": [
+        "arxiv:2612.01782",
+        "title:alignkvexactevidencerecoveryviafutureusedistillationandblockalignedkvselection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04031",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T16:40:40.449691+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "languagemodelaugmenteddecisiontransformerformultitaskofflinereinforcementlearning",
+      "identity_keys": [
+        "arxiv:2611.04031",
+        "title:languagemodelaugmenteddecisiontransformerformultitaskofflinereinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01121",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T16:40:41.060104+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bertsimassimoptimizedcauchylassoregression",
+      "identity_keys": [
+        "arxiv:2612.01121",
+        "title:bertsimassimoptimizedcauchylassoregression"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02323",
+      "category": "ml",
+      "first_sent_at": "2026-12-02T16:40:41.596820+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "atransductiveframeworkforboostingzeroshotoutofdistributiondetection",
+      "identity_keys": [
+        "arxiv:2612.02323",
+        "title:atransductiveframeworkforboostingzeroshotoutofdistributiondetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04087",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T16:40:42.089325+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sciencevisioncanaiobserveandreasonlikeascientist",
+      "identity_keys": [
+        "arxiv:2611.04087",
+        "title:sciencevisioncanaiobserveandreasonlikeascientist"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01845",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T16:40:42.710002+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anticipatingphysicalconsequencesskillconditionedworldtokensforroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.01845",
+        "title:anticipatingphysicalconsequencesskillconditionedworldtokensforroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04010",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T16:40:42.971379+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "decisiontransformerwithtaskawarerepresentationsforofflinemetareinforcementlearning",
+      "identity_keys": [
+        "arxiv:2611.04010",
+        "title:decisiontransformerwithtaskawarerepresentationsforofflinemetareinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04073",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T16:40:43.194500+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "computeruseagentsgainlittlebenefitfromaworldmodelwhenconditionedontutorials",
+      "identity_keys": [
+        "arxiv:2611.04073",
+        "title:computeruseagentsgainlittlebenefitfromaworldmodelwhenconditionedontutorials"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01746",
+      "category": "frontier",
+      "first_sent_at": "2026-12-02T16:40:43.607004+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agenticaiforlonghorizonrobotictasksaqualitativecomparisonofdesignapproaches",
+      "identity_keys": [
+        "arxiv:2612.01746",
+        "title:agenticaiforlonghorizonrobotictasksaqualitativecomparisonofdesignapproaches"
+      ]
     }
   ]
 }
