@@ -46374,6 +46374,133 @@
         "arxiv:2612.01586",
         "title:prismpersistentrecursiveimplicitstreammemoryforgamingvla"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.cels.2026.101786",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-03T06:00:27.026146+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.cels.2026.101786",
+      "venue": "Cell systems",
+      "title_key": "singlecellmorphomolecularfoundationmodelingfromhistopathologywithpast",
+      "identity_keys": [
+        "doi:10.1016/j.cels.2026.101786",
+        "pubmed:43126126",
+        "title:singlecellmorphomolecularfoundationmodelingfromhistopathologywithpast"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03282",
+      "category": "ml",
+      "first_sent_at": "2026-12-03T06:00:27.522668+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "harnessingintactsemanticrepresentationfordiscretevisualgeneration",
+      "identity_keys": [
+        "arxiv:2612.03282",
+        "title:harnessingintactsemanticrepresentationfordiscretevisualgeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03562",
+      "category": "ml",
+      "first_sent_at": "2026-12-03T06:00:27.912583+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "diffusiononacontinuouslatentspaceforcontextualcombinatorialoptimization",
+      "identity_keys": [
+        "arxiv:2612.03562",
+        "title:diffusiononacontinuouslatentspaceforcontextualcombinatorialoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03995",
+      "category": "ml",
+      "first_sent_at": "2026-12-03T06:00:31.249500+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "graphregularizedcardinalityconstrainedorthogonalseminmfforclusteringviahardthresholdingandretraction",
+      "identity_keys": [
+        "arxiv:2612.03995",
+        "title:graphregularizedcardinalityconstrainedorthogonalseminmfforclusteringviahardthresholdingandretraction"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/d41586-026-03772-y",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T06:00:31.946686+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/d41586-026-03772-y",
+      "venue": "Nature",
+      "title_key": "isacademiasriskaverseculturestiflingscientificdiscovery",
+      "identity_keys": [
+        "doi:10.1038/d41586-026-03772-y",
+        "title:isacademiasriskaverseculturestiflingscientificdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04116",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T06:00:32.477733+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "judgejepaoutcomeawarelatentworldmodelingviagrouprelativefeedback",
+      "identity_keys": [
+        "arxiv:2612.04116",
+        "title:judgejepaoutcomeawarelatentworldmodelingviagrouprelativefeedback"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03897",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T06:00:32.864873+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondstaticpoliciesdeploymenttimeintelligenceacrosstheexecutiontimelineofvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.03897",
+        "title:beyondstaticpoliciesdeploymenttimeintelligenceacrosstheexecutiontimelineofvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04079",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T06:00:33.206842+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "algopilotcrossparadigmreasoninginlanguagemodelsviastrategyselectionandguidance",
+      "identity_keys": [
+        "arxiv:2611.04079",
+        "title:algopilotcrossparadigmreasoninginlanguagemodelsviastrategyselectionandguidance"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04012",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T06:01:18.421628+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "surgeyeinstructiontuningfreeperceptionreasoningframeworkforsurgicalsceneunderstanding",
+      "identity_keys": [
+        "arxiv:2611.04012",
+        "title:surgeyeinstructiontuningfreeperceptionreasoningframeworkforsurgicalsceneunderstanding"
+      ]
     }
   ]
 }
