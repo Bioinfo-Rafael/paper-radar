@@ -46501,6 +46501,76 @@
         "arxiv:2611.04012",
         "title:surgeyeinstructiontuningfreeperceptionreasoningframeworkforsurgicalsceneunderstanding"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03945",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T11:14:25.550687+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "calicowhyplanningagentsbecomeoverconfidentwhencomposingheterogeneousworldmodels",
+      "identity_keys": [
+        "arxiv:2612.03945",
+        "title:calicowhyplanningagentsbecomeoverconfidentwhencomposingheterogeneousworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03534",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T11:14:25.977917+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "longcontextvlascalingrobotmemorytohundredsofimagesviareasoning",
+      "identity_keys": [
+        "arxiv:2612.03534",
+        "title:longcontextvlascalingrobotmemorytohundredsofimagesviareasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03827",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T11:14:26.146637+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "actionfromareferenceimage",
+      "identity_keys": [
+        "arxiv:2612.03827",
+        "title:actionfromareferenceimage"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03815",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T11:14:26.294536+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "airoa0longhorizonprecisecrossembodimentmanipulationfromhandhelddata",
+      "identity_keys": [
+        "arxiv:2611.03815",
+        "title:airoa0longhorizonprecisecrossembodimentmanipulationfromhandhelddata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.03246",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T11:14:26.602937+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "acommonlanguagefordynamicgraphsinteractiontokenizationenablesfoundationmodels",
+      "identity_keys": [
+        "arxiv:2611.03246",
+        "title:acommonlanguagefordynamicgraphsinteractiontokenizationenablesfoundationmodels"
+      ]
     }
   ]
 }
