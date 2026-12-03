@@ -46571,6 +46571,136 @@
         "arxiv:2611.03246",
         "title:acommonlanguagefordynamicgraphsinteractiontokenizationenablesfoundationmodels"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1002/advs.78347",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-03T20:53:13.847997+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/advs.78347",
+      "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "title_key": "targetingmcamandexploitingnbs1lossforeffectiveadctherapyinmelanoma",
+      "identity_keys": [
+        "doi:10.1002/advs.78347",
+        "pubmed:43130593",
+        "title:targetingmcamandexploitingnbs1lossforeffectiveadctherapyinmelanoma"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.16.767190",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-03T20:53:14.108430+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.16.767190",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "genecraftafunctionandpriorconstraineddiscretedynamicalsystemforcontrollableregulatorydnadesign",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.16.767190",
+        "title:genecraftafunctionandpriorconstraineddiscretedynamicalsystemforcontrollableregulatorydnadesign"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.04.764284",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-03T20:53:14.313010+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.04.764284",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "ustatisticsbasedpairwisediscordanceregressionforjointmeanvariabilityinferenceinlongitudinalstudieswithmissingdata",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.04.764284",
+        "title:ustatisticsbasedpairwisediscordanceregressionforjointmeanvariabilityinferenceinlongitudinalstudieswithmissingdata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05715",
+      "category": "ml",
+      "first_sent_at": "2026-12-03T20:53:14.916925+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coreflowconsistencyrelaxedflowmapsforprobabilistictrafficforecasting",
+      "identity_keys": [
+        "arxiv:2611.05715",
+        "title:coreflowconsistencyrelaxedflowmapsforprobabilistictrafficforecasting"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.24144799",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T20:53:17.737496+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.24144799",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "theharnessisthelabmeasuredselfimprovementforontologygroundedaiscientists",
+      "identity_keys": [
+        "doi:10.5281/zenodo.24144799",
+        "openalex:w7225817478",
+        "title:theharnessisthelabmeasuredselfimprovementforontologygroundedaiscientists"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2612.00510",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T20:53:17.919218+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfimprovingaiagentsonheterogeneousedgecloudhardwarefundamentalsframeworkandcasestudy",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2612.00510",
+        "openalex:w7242030449",
+        "title:selfimprovingaiagentsonheterogeneousedgecloudhardwarefundamentalsframeworkandcasestudy"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.aej7050",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T20:53:18.765438+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.aej7050",
+      "venue": "Science Robotics",
+      "title_key": "evolvinggrandchallengesofrobotics",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.aej7050",
+        "title:evolvinggrandchallengesofrobotics"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.24398219",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T20:53:19.291509+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.24398219",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "agenticai",
+      "identity_keys": [
+        "doi:10.5281/zenodo.24398219",
+        "openalex:w7237176292",
+        "title:agenticai"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/d41586-026-03783-9",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T20:53:19.480095+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/d41586-026-03783-9",
+      "venue": "Nature",
+      "title_key": "peopleenteringoldagenowhavebettermemorythantheirparentsdid",
+      "identity_keys": [
+        "doi:10.1038/d41586-026-03783-9",
+        "title:peopleenteringoldagenowhavebettermemorythantheirparentsdid"
+      ]
     }
   ]
 }
