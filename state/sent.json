@@ -46290,6 +46290,90 @@
         "arxiv:2612.01955",
         "title:whentoendwhichtoinvokenexttransitionawaretokenizedproceduralmemoryforllms"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1101/gr.282012.126",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-03T01:34:22.332869+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1101/gr.282012.126",
+      "venue": "Genome Research",
+      "title_key": "geometryawaredeeplearningforsinglecellbatchcorrectionviaexplicitdisentanglementandoptimaltransport",
+      "identity_keys": [
+        "doi:10.1101/gr.282012.126",
+        "title:geometryawaredeeplearningforsinglecellbatchcorrectionviaexplicitdisentanglementandoptimaltransport"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01869",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T01:34:23.256222+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondsinglegoalimageslearninggoalmetricsforleworldmodelplanning",
+      "identity_keys": [
+        "arxiv:2612.01869",
+        "title:beyondsinglegoalimageslearninggoalmetricsforleworldmodelplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04006",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T01:34:23.678310+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "controllingactionheadcoadaptationtovlmrepresentationanisotropy",
+      "identity_keys": [
+        "arxiv:2611.04006",
+        "title:controllingactionheadcoadaptationtovlmrepresentationanisotropy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04016",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T01:34:23.850018+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physicalexperiencebuildscontinualspatialworldmodels",
+      "identity_keys": [
+        "arxiv:2611.04016",
+        "title:physicalexperiencebuildscontinualspatialworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02290",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T01:34:24.912714+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gigaevoroboticsfromfailedrolloutstoreusableskillsforlonghorizontasksinsimulationandonrealrobots",
+      "identity_keys": [
+        "arxiv:2612.02290",
+        "title:gigaevoroboticsfromfailedrolloutstoreusableskillsforlonghorizontasksinsimulationandonrealrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.01586",
+      "category": "frontier",
+      "first_sent_at": "2026-12-03T01:34:25.204362+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "prismpersistentrecursiveimplicitstreammemoryforgamingvla",
+      "identity_keys": [
+        "arxiv:2612.01586",
+        "title:prismpersistentrecursiveimplicitstreammemoryforgamingvla"
+      ]
     }
   ]
 }
