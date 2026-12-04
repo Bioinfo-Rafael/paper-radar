@@ -46771,6 +46771,146 @@
         "arxiv:2611.05658",
         "title:beyondaccuracyinformationtheoreticdecoderevaluationunderlatentintent"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05037",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T03:59:59.251889+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "colecoordinatedlearningandevolutionofaccelerationpoliciesforvideodiffusion",
+      "identity_keys": [
+        "arxiv:2612.05037",
+        "title:colecoordinatedlearningandevolutionofaccelerationpoliciesforvideodiffusion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05357",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T03:59:59.449411+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "meanrevertingneuralcontrolledstochasticdifferentialequationsforfinancialvolatilityforecasting",
+      "identity_keys": [
+        "arxiv:2612.05357",
+        "title:meanrevertingneuralcontrolledstochasticdifferentialequationsforfinancialvolatilityforecasting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05389",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T04:00:00.192406+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hgataddressingnodeintegrationskewnessingraphneuralnetworksusinghopwiseattention",
+      "identity_keys": [
+        "arxiv:2612.05389",
+        "title:hgataddressingnodeintegrationskewnessingraphneuralnetworksusinghopwiseattention"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04957",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T04:00:00.677579+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "firefisherinspiredrepresentationenhancementforvisionlanguagemodeladaptation",
+      "identity_keys": [
+        "arxiv:2612.04957",
+        "title:firefisherinspiredrepresentationenhancementforvisionlanguagemodeladaptation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04958",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T04:00:01.130093+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "csatrainingfreetesttimeadaptationviacorrelationspacetransformation",
+      "identity_keys": [
+        "arxiv:2612.04958",
+        "title:csatrainingfreetesttimeadaptationviacorrelationspacetransformation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04936",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T04:00:02.180281+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "copaniontowardsatrustworthyautonomousresearchagent",
+      "identity_keys": [
+        "arxiv:2612.04936",
+        "title:copaniontowardsatrustworthyautonomousresearchagent"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05089",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T04:00:02.472286+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "inanewlightrecursivegoalbranchingforscientificdiscovery",
+      "identity_keys": [
+        "arxiv:2612.05089",
+        "title:inanewlightrecursivegoalbranchingforscientificdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05072",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T04:00:03.038443+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "trajectoryevaluationviarolloutfreeworldmodelforendtoendautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.05072",
+        "title:trajectoryevaluationviarolloutfreeworldmodelforendtoendautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04873",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T04:00:03.638138+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "trustingimaginedfuturesauditingimaginedrewardsforvlaposttraining",
+      "identity_keys": [
+        "arxiv:2611.04873",
+        "title:trustingimaginedfuturesauditingimaginedrewardsforvlaposttraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04922",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T04:00:04.245346+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coarsetorefinetrajectoryselfrefinementinsingleautoregressivepassfordrivingvla",
+      "identity_keys": [
+        "arxiv:2612.04922",
+        "title:coarsetorefinetrajectoryselfrefinementinsingleautoregressivepassfordrivingvla"
+      ]
     }
   ]
 }
