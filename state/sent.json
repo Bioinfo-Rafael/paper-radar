@@ -46701,6 +46701,76 @@
         "doi:10.1038/d41586-026-03783-9",
         "title:peopleenteringoldagenowhavebettermemorythantheirparentsdid"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05439",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T00:40:34.612182+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningimplicitsolvesfordynamicsimulations",
+      "identity_keys": [
+        "arxiv:2611.05439",
+        "title:learningimplicitsolvesfordynamicsimulations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03543",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T00:40:35.225325+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "metalearnedtesttimeadaptationoflatentworldmodelsviacounterfactualsupervision",
+      "identity_keys": [
+        "arxiv:2612.03543",
+        "title:metalearnedtesttimeadaptationoflatentworldmodelsviacounterfactualsupervision"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03795",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T00:40:35.403064+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "motioncastmotionforecastingfordynamicmemoryinrealtimeworldmodels",
+      "identity_keys": [
+        "arxiv:2612.03795",
+        "title:motioncastmotionforecastingfordynamicmemoryinrealtimeworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04158",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T00:40:35.575452+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "planwhereyoulandclosedloopadaptationforhierarchicalworldmodels",
+      "identity_keys": [
+        "arxiv:2612.04158",
+        "title:planwhereyoulandclosedloopadaptationforhierarchicalworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05658",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T00:40:36.271970+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondaccuracyinformationtheoreticdecoderevaluationunderlatentintent",
+      "identity_keys": [
+        "arxiv:2611.05658",
+        "title:beyondaccuracyinformationtheoreticdecoderevaluationunderlatentintent"
+      ]
     }
   ]
 }
