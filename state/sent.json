@@ -46995,6 +46995,91 @@
         "arxiv:2611.05345",
         "title:adversarialspeculativereasoningimproveslonghorizonagents"
       ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.19536740",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T10:34:55.589566+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.19536740",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "generativefieldtheoryaunifiedvariationalformulationofgenerativity",
+      "identity_keys": [
+        "doi:10.5281/zenodo.19536740",
+        "openalex:w7153857723",
+        "title:generativefieldtheoryaunifiedvariationalformulationofgenerativity"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05986",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T10:34:56.239885+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "abotworld05reliablephysicalintelligenceviascaling",
+      "identity_keys": [
+        "arxiv:2612.05986",
+        "title:abotworld05reliablephysicalintelligenceviascaling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05625",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T10:34:56.614728+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "actwithsightverifybytouchadaptingvlastoobjectinsertionviatactilememoryretrieval",
+      "identity_keys": [
+        "arxiv:2612.05625",
+        "title:actwithsightverifybytouchadaptingvlastoobjectinsertionviatactilememoryretrieval"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06007",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T10:34:56.841516+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "drivezipgeometryandsemanticsguidedvisualtokencompressionfordrivingvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.06007",
+        "title:drivezipgeometryandsemanticsguidedvisualtokencompressionfordrivingvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.04807",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T10:34:57.306054+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "asymptoticoptimalityofcruleforllminferenceschedulingundermemoryconstraint",
+      "identity_keys": [
+        "arxiv:2611.04807",
+        "title:asymptoticoptimalityofcruleforllminferenceschedulingundermemoryconstraint"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28050",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T10:34:57.534796+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "benchmarkingandadaptingllmsforenglishswedishmedicalquestionanswering",
+      "identity_keys": [
+        "arxiv:2611.28050",
+        "title:benchmarkingandadaptingllmsforenglishswedishmedicalquestionanswering"
+      ]
     }
   ]
 }
