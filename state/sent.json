@@ -47080,6 +47080,121 @@
         "arxiv:2611.28050",
         "title:benchmarkingandadaptingllmsforenglishswedishmedicalquestionanswering"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s12859-026-06550-9",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-04T17:56:51.452444+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s12859-026-06550-9",
+      "venue": "BMC bioinformatics",
+      "title_key": "rnavelocityinferencebasedongraphtransformer",
+      "identity_keys": [
+        "doi:10.1186/s12859-026-06550-9",
+        "pubmed:43133165",
+        "title:rnavelocityinferencebasedongraphtransformer"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41596-026-01458-3",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-04T17:56:51.661648+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41596-026-01458-3",
+      "venue": "Nature Protocols",
+      "title_key": "predictivemodelingofsinglecelltranscriptomicdynamicswithdynamo",
+      "identity_keys": [
+        "doi:10.1038/s41596-026-01458-3",
+        "openalex:w7234153887",
+        "pubmed:43040031",
+        "title:predictivemodelingofsinglecelltranscriptomicdynamicswithdynamo"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.05.22.727257",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-04T17:56:51.783808+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.05.22.727257",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "molecularcharacterizationoftlineageacutelymphoblasticleukemiabyanoptimaltransportbasedmultiomicsintegrationframework",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.05.22.727257",
+        "title:molecularcharacterizationoftlineageacutelymphoblasticleukemiabyanoptimaltransportbasedmultiomicsintegrationframework"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03411",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T17:56:52.846630+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "usdcraftv2selfimprovingphysicstypedprogrammaticmodelingofeverydayobjectsforsimulation",
+      "identity_keys": [
+        "arxiv:2612.03411",
+        "title:usdcraftv2selfimprovingphysicstypedprogrammaticmodelingofeverydayobjectsforsimulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06076",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T17:56:53.220633+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "explorationthroughsplicing",
+      "identity_keys": [
+        "arxiv:2612.06076",
+        "title:explorationthroughsplicing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05789",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T17:56:54.268411+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningtaskcompletionunifiedtrainingforvlaandegocentricvideo",
+      "identity_keys": [
+        "arxiv:2612.05789",
+        "title:learningtaskcompletionunifiedtrainingforvlaandegocentricvideo"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06162",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T17:56:54.620489+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alayeredviewofllmsupportinunderwaterrobotics",
+      "identity_keys": [
+        "arxiv:2611.06162",
+        "title:alayeredviewofllmsupportinunderwaterrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06984",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T17:56:54.943902+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaflooradaptivefloorplanningandranktimereuseforlongtailmoerlrollouts",
+      "identity_keys": [
+        "arxiv:2611.06984",
+        "title:adaflooradaptivefloorplanningandranktimereuseforlongtailmoerlrollouts"
+      ]
     }
   ]
 }
