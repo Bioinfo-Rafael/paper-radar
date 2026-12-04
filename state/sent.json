@@ -46911,6 +46911,90 @@
         "arxiv:2612.04922",
         "title:coarsetorefinetrajectoryselfrefinementinsingleautoregressivepassfordrivingvla"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05829",
+      "category": "ml",
+      "first_sent_at": "2026-12-04T06:45:57.573262+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hyfiflowdependencypreservinglatentgenerationforhybridfinancialdatasynthesis",
+      "identity_keys": [
+        "arxiv:2612.05829",
+        "title:hyfiflowdependencypreservinglatentgenerationforhybridfinancialdatasynthesis"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06043",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T06:45:58.083762+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "demopriorlearningaoneshotdemotoactionpolicyforunseenrobottasks",
+      "identity_keys": [
+        "arxiv:2612.06043",
+        "title:demopriorlearningaoneshotdemotoactionpolicyforunseenrobottasks"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06308",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T06:45:58.210207+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "introspectivefeaturesforfailurepredictioninvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.06308",
+        "title:introspectivefeaturesforfailurepredictioninvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06322",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T06:45:58.646844+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agenticgeometricperception",
+      "identity_keys": [
+        "arxiv:2612.06322",
+        "title:agenticgeometricperception"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05313",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T06:45:58.864817+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mdskilllearningtointernalizeskillmemorythroughmultiviewdistillationforefficientdynamicagentselfevolution",
+      "identity_keys": [
+        "arxiv:2611.05313",
+        "title:mdskilllearningtointernalizeskillmemorythroughmultiviewdistillationforefficientdynamicagentselfevolution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.05345",
+      "category": "frontier",
+      "first_sent_at": "2026-12-04T06:46:00.254657+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adversarialspeculativereasoningimproveslonghorizonagents",
+      "identity_keys": [
+        "arxiv:2611.05345",
+        "title:adversarialspeculativereasoningimproveslonghorizonagents"
+      ]
     }
   ]
 }
