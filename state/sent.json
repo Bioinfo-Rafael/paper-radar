@@ -47335,6 +47335,76 @@
         "arxiv:2611.07069",
         "title:finitetimeconvergenceandregretguaranteesforneuralreinforcementlearninginpomdps"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06090",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T11:31:16.590955+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sagevlaa2zeroshotinstructionfollowingwithunifiedautoregressivereasoning",
+      "identity_keys": [
+        "arxiv:2612.06090",
+        "title:sagevlaa2zeroshotinstructionfollowingwithunifiedautoregressivereasoning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1177/02783649261503320",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T11:31:17.220789+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1177/02783649261503320",
+      "venue": "The International Journal of Robotics Research",
+      "title_key": "optimizingtrajectorytreesinbeliefspaceanapplicationfrommodelpredictivecontroltotaskandmotionplanning",
+      "identity_keys": [
+        "doi:10.1177/02783649261503320",
+        "title:optimizingtrajectorytreesinbeliefspaceanapplicationfrommodelpredictivecontroltotaskandmotionplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06523",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T11:31:17.378546+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "h2marlhierarchicalheterogeneousmultiagentreinforcementlearningforhumanoidrobotcontrol",
+      "identity_keys": [
+        "arxiv:2611.06523",
+        "title:h2marlhierarchicalheterogeneousmultiagentreinforcementlearningforhumanoidrobotcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05645",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T11:31:20.839733+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "e2memlearningtoevolveagenticmemoryefficientlyviareasoningwithinsemanticboundaries",
+      "identity_keys": [
+        "arxiv:2612.05645",
+        "title:e2memlearningtoevolveagenticmemoryefficientlyviareasoningwithinsemanticboundaries"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06389",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T11:31:21.149851+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mameshresilientmultiagentcollaborationviarolebasedselfhealing",
+      "identity_keys": [
+        "arxiv:2611.06389",
+        "title:mameshresilientmultiagentcollaborationviarolebasedselfhealing"
+      ]
     }
   ]
 }
