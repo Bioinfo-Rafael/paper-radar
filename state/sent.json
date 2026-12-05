@@ -47195,6 +47195,76 @@
         "arxiv:2611.06984",
         "title:adaflooradaptivefloorplanningandranktimereuseforlongtailmoerlrollouts"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06319",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T02:50:17.767189+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningtolearnexperientialknowledge",
+      "identity_keys": [
+        "arxiv:2612.06319",
+        "title:learningtolearnexperientialknowledge"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05701",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T02:50:18.262323+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "levelsofembodiedintelligenceavisionandroadmaptowardselfevolvingrobots",
+      "identity_keys": [
+        "arxiv:2612.05701",
+        "title:levelsofembodiedintelligenceavisionandroadmaptowardselfevolvingrobots"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1177/02783649261505905",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T02:50:18.555836+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1177/02783649261505905",
+      "venue": "The International Journal of Robotics Research",
+      "title_key": "learninggeneralizablepolicieswithmultitaskpretrainingformultirobotexploration",
+      "identity_keys": [
+        "doi:10.1177/02783649261505905",
+        "title:learninggeneralizablepolicieswithmultitaskpretrainingformultirobotexploration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06911",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T02:50:19.464606+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beakeranexpertcuratedbenchmarkforembodiedbrainsinselfdrivingchemicallaboratories",
+      "identity_keys": [
+        "arxiv:2611.06911",
+        "title:beakeranexpertcuratedbenchmarkforembodiedbrainsinselfdrivingchemicallaboratories"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10005",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T02:50:19.571046+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "earthjevefficientvisualevidenceacquisitionanddecisionforuhrremotesensingunderstanding",
+      "identity_keys": [
+        "arxiv:2611.10005",
+        "title:earthjevefficientvisualevidenceacquisitionanddecisionforuhrremotesensingunderstanding"
+      ]
     }
   ]
 }
