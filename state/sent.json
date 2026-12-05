@@ -47265,6 +47265,76 @@
         "arxiv:2611.10005",
         "title:earthjevefficientvisualevidenceacquisitionanddecisionforuhrremotesensingunderstanding"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05396",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T07:01:08.672928+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wbenchlongbenchmarkinginteractiveworldmodelsfromminutetohour",
+      "identity_keys": [
+        "arxiv:2612.05396",
+        "title:wbenchlongbenchmarkinginteractiveworldmodelsfromminutetohour"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06133",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T07:01:08.965559+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "s2memfromsparsecuestodecisionrelevantmemoryinvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.06133",
+        "title:s2memfromsparsecuestodecisionrelevantmemoryinvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06067",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T07:01:09.111967+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "scalingneuralnetworkverificationwithdistributedcrown",
+      "identity_keys": [
+        "arxiv:2612.06067",
+        "title:scalingneuralnetworkverificationwithdistributedcrown"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.06918",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T07:01:09.268453+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "frompixelstoactionstowardsnativevisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2611.06918",
+        "title:frompixelstoactionstowardsnativevisionlanguageactionpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.07069",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T07:01:54.618688+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "finitetimeconvergenceandregretguaranteesforneuralreinforcementlearninginpomdps",
+      "identity_keys": [
+        "arxiv:2611.07069",
+        "title:finitetimeconvergenceandregretguaranteesforneuralreinforcementlearninginpomdps"
+      ]
     }
   ]
 }
