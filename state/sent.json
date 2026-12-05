@@ -47405,6 +47405,76 @@
         "arxiv:2611.06389",
         "title:mameshresilientmultiagentcollaborationviarolebasedselfhealing"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.07245",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T15:01:23.618928+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "macv2longhorizonmodelbasedvalueexpansionfrompixels",
+      "identity_keys": [
+        "arxiv:2611.07245",
+        "title:macv2longhorizonmodelbasedvalueexpansionfrompixels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05720",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T15:01:23.934726+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ariseunderstandingfailuremodesandimprovingtheperformanceofrltinpractice",
+      "identity_keys": [
+        "arxiv:2612.05720",
+        "title:ariseunderstandingfailuremodesandimprovingtheperformanceofrltinpractice"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/science.aek2102",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T15:01:24.245039+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/science.aek2102",
+      "venue": "Science",
+      "title_key": "surfacecodelogicaloperationsonasuperconductingquantumprocessor",
+      "identity_keys": [
+        "doi:10.1126/science.aek2102",
+        "title:surfacecodelogicaloperationsonasuperconductingquantumprocessor"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05432",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T15:01:24.393197+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anoprunetrainingfreenormalityguidedtokenpruningforindustrialanomalyqa",
+      "identity_keys": [
+        "arxiv:2612.05432",
+        "title:anoprunetrainingfreenormalityguidedtokenpruningforindustrialanomalyqa"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10015",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T15:02:09.763214+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "miciusflashlightweightagenticintelligenceforengineering",
+      "identity_keys": [
+        "arxiv:2611.10015",
+        "title:miciusflashlightweightagenticintelligenceforengineering"
+      ]
     }
   ]
 }
