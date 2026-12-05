@@ -47475,6 +47475,146 @@
         "arxiv:2611.10015",
         "title:miciusflashlightweightagenticintelligenceforengineering"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-025-66267-w",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-05T18:04:31.261480+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-025-66267-w",
+      "venue": "Nature Communications",
+      "title_key": "generalizablemorphologicalprofilingofcellsbyinterpretableunsupervisedlearning",
+      "identity_keys": [
+        "doi:10.1038/s41467-025-66267-w",
+        "title:generalizablemorphologicalprofilingofcellsbyinterpretableunsupervisedlearning"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.09.693267",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-05T18:04:31.802009+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.09.693267",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "reinforcementlearningenablessinglecellfoundationmodelstolearncellulardifferentiation",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.09.693267",
+        "title:reinforcementlearningenablessinglecellfoundationmodelstolearncellulardifferentiation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08649",
+      "category": "ml",
+      "first_sent_at": "2026-12-05T18:04:33.479759+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "volucomposeconstructingcompactvolumetricvisualrepresentationsformedicalimageunderstanding",
+      "identity_keys": [
+        "arxiv:2611.08649",
+        "title:volucomposeconstructingcompactvolumetricvisualrepresentationsformedicalimageunderstanding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08741",
+      "category": "ml",
+      "first_sent_at": "2026-12-05T18:04:34.093363+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alternetadaptivedepthmixtureofexpertswithlearnedhaltingforelasticinference",
+      "identity_keys": [
+        "arxiv:2611.08741",
+        "title:alternetadaptivedepthmixtureofexpertswithlearnedhaltingforelasticinference"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08549",
+      "category": "ml",
+      "first_sent_at": "2026-12-05T18:04:34.879939+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "evolutionaryadaptivemetriclearningamultiobjectiveframeworkforlearninglocaldistancefunctionsinnearestneighborclassification",
+      "identity_keys": [
+        "arxiv:2611.08549",
+        "title:evolutionaryadaptivemetriclearningamultiobjectiveframeworkforlearninglocaldistancefunctionsinnearestneighborclassification"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08767",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T18:04:35.923397+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "medallionmanifoldembeddingdistillationandattributionsforlowdimensionallatentinterpretation",
+      "identity_keys": [
+        "arxiv:2611.08767",
+        "title:medallionmanifoldembeddingdistillationandattributionsforlowdimensionallatentinterpretation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05939",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T18:04:36.837883+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "estamemcompilingmultiagenttrajectoriesintoauditablememoryforhighresolutionvisualreasoning",
+      "identity_keys": [
+        "arxiv:2612.05939",
+        "title:estamemcompilingmultiagenttrajectoriesintoauditablememoryforhighresolutionvisualreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06161",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T18:04:37.064444+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nethackaconfigurableenvironmentforlonghorizonagentresearch",
+      "identity_keys": [
+        "arxiv:2612.06161",
+        "title:nethackaconfigurableenvironmentforlonghorizonagentresearch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05857",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T18:04:37.244735+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "quantityawareplanningandgraspingforefficientmultifoodpacking",
+      "identity_keys": [
+        "arxiv:2612.05857",
+        "title:quantityawareplanningandgraspingforefficientmultifoodpacking"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08755",
+      "category": "frontier",
+      "first_sent_at": "2026-12-05T18:04:37.513778+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ataribenchevaluatingspatiotemporalreasoningofvisionlanguagemodelsinatarigameplay",
+      "identity_keys": [
+        "arxiv:2611.08755",
+        "title:ataribenchevaluatingspatiotemporalreasoningofvisionlanguagemodelsinatarigameplay"
+      ]
     }
   ]
 }
