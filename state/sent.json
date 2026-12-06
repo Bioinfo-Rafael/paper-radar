@@ -47685,6 +47685,78 @@
         "arxiv:2611.08566",
         "title:cascaderecdeployedadaptivellmcomputeallocationformultitenantcontentrecommendation"
       ]
+    },
+    {
+      "canonical_id": "doi:10.64898/2026.11.20.768082",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-06T06:44:55.617544+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "integratingcrispriperturbationresponsesandtranscriptionfactorbindingpriorsforregulatorynetworkinferenceintriplenegativebreastcancer",
+      "identity_keys": [
+        "doi:10.64898/2026.11.20.768082",
+        "s2:828266ba31780f660a720ab5e551ce6e11bf7669",
+        "title:integratingcrispriperturbationresponsesandtranscriptionfactorbindingpriorsforregulatorynetworkinferenceintriplenegativebreastcancer"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.24628160",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T06:44:56.771351+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.24628160",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "governingthenextaiinferencecomputationalnecessityreasoningstatereuseandresourceefficiencyacrossopenaichatgptcodexresponsesapiandautonomousaiagents",
+      "identity_keys": [
+        "doi:10.5281/zenodo.24628160",
+        "openalex:w7240536461",
+        "title:governingthenextaiinferencecomputationalnecessityreasoningstatereuseandresourceefficiencyacrossopenaichatgptcodexresponsesapiandautonomousaiagents"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746146",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T06:44:56.953653+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746146",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "phasecoupledfullenvelopetrajectoryplanningforlargetailsitteruavs",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746146",
+        "title:phasecoupledfullenvelopetrajectoryplanningforlargetailsitteruavs"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.07913",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T06:44:57.371342+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sameanswerdifferentfuturedissociatingbeliefcontentandevidenceweightinlanguagemodels",
+      "identity_keys": [
+        "arxiv:2611.07913",
+        "title:sameanswerdifferentfuturedissociatingbeliefcontentandevidenceweightinlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08701",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T06:44:59.915416+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "doesatradingpolicyneedtoknowwhatittradesmicrostructureinvarianceandzeroshottransferofexecutionpolicies",
+      "identity_keys": [
+        "arxiv:2611.08701",
+        "title:doesatradingpolicyneedtoknowwhatittradesmicrostructureinvarianceandzeroshottransferofexecutionpolicies"
+      ]
     }
   ]
 }
