@@ -47757,6 +47757,21 @@
         "arxiv:2611.08701",
         "title:doesatradingpolicyneedtoknowwhatittradesmicrostructureinvarianceandzeroshottransferofexecutionpolicies"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.jobe.2026.117919",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T15:01:15.172671+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.jobe.2026.117919",
+      "venue": "Journal of Building Engineering",
+      "title_key": "crossroletaskplanningforautonomousconstructionrobotsacomparativestudyoflightweightmultiaiagentsystems",
+      "identity_keys": [
+        "doi:10.1016/j.jobe.2026.117919",
+        "openalex:w7125150856",
+        "title:crossroletaskplanningforautonomousconstructionrobotsacomparativestudyoflightweightmultiaiagentsystems"
+      ]
     }
   ]
 }
