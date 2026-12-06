@@ -47615,6 +47615,76 @@
         "arxiv:2611.08755",
         "title:ataribenchevaluatingspatiotemporalreasoningofvisionlanguagemodelsinatarigameplay"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06199",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T02:03:48.840883+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "toccatascalingdexteroushandobjecttrackingwithphysicssimulationgradients",
+      "identity_keys": [
+        "arxiv:2612.06199",
+        "title:toccatascalingdexteroushandobjecttrackingwithphysicssimulationgradients"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05733",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T02:03:49.189916+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thinklessactbetteradaptivereasoningforvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.05733",
+        "title:thinklessactbetteradaptivereasoningforvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08577",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T02:03:49.411137+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "meituanrobotics0avisionlanguageactionfoundationmodelfordesktopmanipulation",
+      "identity_keys": [
+        "arxiv:2611.08577",
+        "title:meituanrobotics0avisionlanguageactionfoundationmodelfordesktopmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.05569",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T02:03:49.984787+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "seeplanactaligningtaskprogressandactionexecutioninguireinforcementlearning",
+      "identity_keys": [
+        "arxiv:2612.05569",
+        "title:seeplanactaligningtaskprogressandactionexecutioninguireinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.08566",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T02:03:50.529254+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cascaderecdeployedadaptivellmcomputeallocationformultitenantcontentrecommendation",
+      "identity_keys": [
+        "arxiv:2611.08566",
+        "title:cascaderecdeployedadaptivellmcomputeallocationformultitenantcontentrecommendation"
+      ]
     }
   ]
 }
