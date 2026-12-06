@@ -47772,6 +47772,104 @@
         "openalex:w7125150856",
         "title:crossroletaskplanningforautonomousconstructionrobotsacomparativestudyoflightweightmultiaiagentsystems"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10106",
+      "category": "ml",
+      "first_sent_at": "2026-12-06T17:50:17.151305+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondpromptattacksleastactionauditingofconcepterasure",
+      "identity_keys": [
+        "arxiv:2611.10106",
+        "title:beyondpromptattacksleastactionauditingofconcepterasure"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10251",
+      "category": "ml",
+      "first_sent_at": "2026-12-06T17:50:17.285934+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tornadoadaptivelatentstochastictransportforcalibratedprobabilisticpdeforecasting",
+      "identity_keys": [
+        "arxiv:2611.10251",
+        "title:tornadoadaptivelatentstochastictransportforcalibratedprobabilisticpdeforecasting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10316",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T17:50:17.990136+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theworldmodelplanningacceleratorwmpahardwarealgorithmcodesignforembeddedaiinrobotics",
+      "identity_keys": [
+        "arxiv:2611.10316",
+        "title:theworldmodelplanningacceleratorwmpahardwarealgorithmcodesignforembeddedaiinrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10151",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T17:50:18.159506+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldmindtesttimescalingforvisualspatialreasoningthroughlatentworldsimulation",
+      "identity_keys": [
+        "arxiv:2611.10151",
+        "title:worldmindtesttimescalingforvisualspatialreasoningthroughlatentworldsimulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.09892",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T17:50:19.085017+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "onagenticmanipulationpolicies",
+      "identity_keys": [
+        "arxiv:2611.09892",
+        "title:onagenticmanipulationpolicies"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1609/aiide.v22i1.43591",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T17:50:19.372865+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1609/aiide.v22i1.43591",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment",
+      "title_key": "augmentingvisionlanguageagentswithspatialgroundingforgameplayautomation",
+      "identity_keys": [
+        "doi:10.1609/aiide.v22i1.43591",
+        "title:augmentingvisionlanguageagentswithspatialgroundingforgameplayautomation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.09207",
+      "category": "frontier",
+      "first_sent_at": "2026-12-06T17:50:19.547796+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rpegtrainingreasoninglanguagemodelsscalablyandcosteffectively",
+      "identity_keys": [
+        "arxiv:2611.09207",
+        "title:rpegtrainingreasoninglanguagemodelsscalablyandcosteffectively"
+      ]
     }
   ]
 }
