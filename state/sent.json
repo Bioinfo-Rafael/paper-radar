@@ -47870,6 +47870,132 @@
         "arxiv:2611.09207",
         "title:rpegtrainingreasoninglanguagemodelsscalablyandcosteffectively"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06917",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T02:18:45.540811+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rsreditsuppressingcontextualknowledgerollbackviastagespecificrefinement",
+      "identity_keys": [
+        "arxiv:2612.06917",
+        "title:rsreditsuppressingcontextualknowledgerollbackviastagespecificrefinement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06763",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T02:18:46.001841+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "arcpsiaparameterefficientpfaffianneuralwavefunctionwithmanybodybackflow",
+      "identity_keys": [
+        "arxiv:2612.06763",
+        "title:arcpsiaparameterefficientpfaffianneuralwavefunctionwithmanybodybackflow"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06527",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T02:18:46.605914+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hybridacnsunifyingautocompressingandresidualarchitectures",
+      "identity_keys": [
+        "arxiv:2612.06527",
+        "title:hybridacnsunifyingautocompressingandresidualarchitectures"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06880",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T02:18:47.043119+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "limbollmguidedinterpretablemechanismcalibratedbayesianoptimization",
+      "identity_keys": [
+        "arxiv:2612.06880",
+        "title:limbollmguidedinterpretablemechanismcalibratedbayesianoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06840",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T02:18:47.653555+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningpersistentstateworldmodelsfromvideo",
+      "identity_keys": [
+        "arxiv:2612.06840",
+        "title:learningpersistentstateworldmodelsfromvideo"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06631",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T02:18:47.853619+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ithacageometryaware3dmemoryforrevisitinggeneratedworlds",
+      "identity_keys": [
+        "arxiv:2612.06631",
+        "title:ithacageometryaware3dmemoryforrevisitinggeneratedworlds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.06747",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T02:18:48.280279+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "drillmemprogressiveretrievaloverhierarchicalmemoryforlonghorizonroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.06747",
+        "title:drillmemprogressiveretrievaloverhierarchicalmemoryforlonghorizonroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.09326",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T02:18:48.446474+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "abhbenchevaluatingmoraldecisionmakingoffoundationmodelsfromanagenticperspective",
+      "identity_keys": [
+        "arxiv:2611.09326",
+        "title:abhbenchevaluatingmoraldecisionmakingoffoundationmodelsfromanagenticperspective"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.09816",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T02:19:33.967831+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bev3srevidenceaware3dspatialreasoningfromvideo",
+      "identity_keys": [
+        "arxiv:2611.09816",
+        "title:bev3srevidenceaware3dspatialreasoningfromvideo"
+      ]
     }
   ]
 }
