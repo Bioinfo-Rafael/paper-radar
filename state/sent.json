@@ -48249,6 +48249,76 @@
         "arxiv:2612.07456",
         "title:robotmorphologybridgestaskintentandrobotnativeactionforembodiedintelligence"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07009",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T22:44:30.665972+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beingbeforeseeingpersistentvideoworldsongeometricscaffolds",
+      "identity_keys": [
+        "arxiv:2612.07009",
+        "title:beingbeforeseeingpersistentvideoworldsongeometricscaffolds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07941",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T22:44:30.872583+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "denoisingpredictivecodingendtoendgenerativeworldmodels",
+      "identity_keys": [
+        "arxiv:2612.07941",
+        "title:denoisingpredictivecodingendtoendgenerativeworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07580",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T22:44:31.938172+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "detectionisfreediagnosisisnotexternallyvalidatedfailurecharacterizationforlatentworldmodels",
+      "identity_keys": [
+        "arxiv:2612.07580",
+        "title:detectionisfreediagnosisisnotexternallyvalidatedfailurecharacterizationforlatentworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10392",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T22:44:32.214156+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tiresiasabenchmarkandagentforlanguageguidedplanningwithworldmodels",
+      "identity_keys": [
+        "arxiv:2611.10392",
+        "title:tiresiasabenchmarkandagentforlanguageguidedplanningwithworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10806",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T22:44:32.491738+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "warpjepaworldmodelintheloopamortizedrolloutplanningforfrozenhierarchicaljointembeddingpredictivearchitectures",
+      "identity_keys": [
+        "arxiv:2611.10806",
+        "title:warpjepaworldmodelintheloopamortizedrolloutplanningforfrozenhierarchicaljointembeddingpredictivearchitectures"
+      ]
     }
   ]
 }
