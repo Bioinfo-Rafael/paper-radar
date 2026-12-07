@@ -47996,6 +47996,146 @@
         "arxiv:2611.09816",
         "title:bev3srevidenceaware3dspatialreasoningfromvideo"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07379",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T07:23:02.815924+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "deeprockaseismicfoundationmodelbenchmark",
+      "identity_keys": [
+        "arxiv:2612.07379",
+        "title:deeprockaseismicfoundationmodelbenchmark"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07446",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T07:23:03.114066+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spatiallyadaptiveconvolutionsviaattentionroutedexpertmixtures",
+      "identity_keys": [
+        "arxiv:2612.07446",
+        "title:spatiallyadaptiveconvolutionsviaattentionroutedexpertmixtures"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07781",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T07:23:03.354948+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "electrondensityasaninductivebiasformolecularrepresentationlearning",
+      "identity_keys": [
+        "arxiv:2612.07781",
+        "title:electrondensityasaninductivebiasformolecularrepresentationlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07891",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T07:23:03.835890+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "distributionallyrobustquantumkernellearningunderfiniteshotmeasurements",
+      "identity_keys": [
+        "arxiv:2612.07891",
+        "title:distributionallyrobustquantumkernellearningunderfiniteshotmeasurements"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07249",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T07:23:04.099109+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "posteriorconnectionsageometricframeworkformaximummarginallikelihoodestimation",
+      "identity_keys": [
+        "arxiv:2612.07249",
+        "title:posteriorconnectionsageometricframeworkformaximummarginallikelihoodestimation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07744",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T07:23:04.934191+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "steeringflexiblesizemoleculargenerationviarlontransdimensionalflows",
+      "identity_keys": [
+        "arxiv:2612.07744",
+        "title:steeringflexiblesizemoleculargenerationviarlontransdimensionalflows"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07754",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T07:23:05.354949+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "capacityofdreaminghopfielddynamicsanrdtview",
+      "identity_keys": [
+        "arxiv:2612.07754",
+        "title:capacityofdreaminghopfielddynamicsanrdtview"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07225",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T07:23:05.578434+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gsteersteeringfeedforwardgaussiansplattingwithrayspacegradientfeedback",
+      "identity_keys": [
+        "arxiv:2612.07225",
+        "title:gsteersteeringfeedforwardgaussiansplattingwithrayspacegradientfeedback"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10096",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T07:23:05.755196+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coordinatedmixedprecisionkvcachequantizationforefficientllmbasedmultiagentsystems",
+      "identity_keys": [
+        "arxiv:2611.10096",
+        "title:coordinatedmixedprecisionkvcachequantizationforefficientllmbasedmultiagentsystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.09472",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T07:23:06.089560+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "engramfromagentexperiencetoweightsthroughverifiedconsolidation",
+      "identity_keys": [
+        "arxiv:2611.09472",
+        "title:engramfromagentexperiencetoweightsthroughverifiedconsolidation"
+      ]
     }
   ]
 }
