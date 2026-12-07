@@ -48136,6 +48136,119 @@
         "arxiv:2611.09472",
         "title:engramfromagentexperiencetoweightsthroughverifiedconsolidation"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bioinformatics/btag915",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-07T18:05:35.824314+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bioinformatics/btag915",
+      "venue": "Bioinformatics (Oxford, England)",
+      "title_key": "learningperturbationeffectsthroughcontrastivealignmentofmultimodalbiologicalembeddings",
+      "identity_keys": [
+        "doi:10.1093/bioinformatics/btag915",
+        "pubmed:43146796",
+        "title:learningperturbationeffectsthroughcontrastivealignmentofmultimodalbiologicalembeddings"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07732",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T18:05:36.448010+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "onereedssheppprimitiveatatimelearninglonghorizonclosedloopplanning",
+      "identity_keys": [
+        "arxiv:2612.07732",
+        "title:onereedssheppprimitiveatatimelearninglonghorizonclosedloopplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10550",
+      "category": "ml",
+      "first_sent_at": "2026-12-07T18:05:36.965867+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dualgranularitylearningforregressionwithcontinuousnoisylabels",
+      "identity_keys": [
+        "arxiv:2611.10550",
+        "title:dualgranularitylearningforregressionwithcontinuousnoisylabels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12958",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T18:05:37.559566+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "embodiedscienceagentsmakingembodiedexperimentaldesignlearnable",
+      "identity_keys": [
+        "arxiv:2611.12958",
+        "title:embodiedscienceagentsmakingembodiedexperimentaldesignlearnable"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07043",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T18:05:38.007714+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "metricshiftpredictingexpensivescientificmeasurementsfromcheapones",
+      "identity_keys": [
+        "arxiv:2612.07043",
+        "title:metricshiftpredictingexpensivescientificmeasurementsfromcheapones"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11023",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T18:05:38.371611+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whereshouldmodelsrunacollaborativeinferenceframeworkforembodiedintelligencein6g",
+      "identity_keys": [
+        "arxiv:2611.11023",
+        "title:whereshouldmodelsrunacollaborativeinferenceframeworkforembodiedintelligencein6g"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07818",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T18:05:38.783680+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "operonawaregraphmodelsforbacterialstressdynamicsepistasisandcrossspeciesbenchmarking",
+      "identity_keys": [
+        "arxiv:2612.07818",
+        "title:operonawaregraphmodelsforbacterialstressdynamicsepistasisandcrossspeciesbenchmarking"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.07456",
+      "category": "frontier",
+      "first_sent_at": "2026-12-07T18:05:39.018249+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "robotmorphologybridgestaskintentandrobotnativeactionforembodiedintelligence",
+      "identity_keys": [
+        "arxiv:2612.07456",
+        "title:robotmorphologybridgestaskintentandrobotnativeactionforembodiedintelligence"
+      ]
     }
   ]
 }
