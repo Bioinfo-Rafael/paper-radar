@@ -48461,6 +48461,90 @@
         "doi:10.52842/conf.acadia.2025.2.724",
         "title:agamifiedframeworkforconflictdrivendesigndiscoveringstrategiesforcollaborativeresiliencewithmultiagentlearning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11675",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T10:43:03.852891+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hivegraphvaluedprobabilisticlatentmemoryforcooperativemultiagentlanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.11675",
+        "title:hivegraphvaluedprobabilisticlatentmemoryforcooperativemultiagentlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11310",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T10:43:04.406093+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "decompiletolearnselfimproving3dagentsviaskilldistillationfromlonghorizontrajectories",
+      "identity_keys": [
+        "arxiv:2612.11310",
+        "title:decompiletolearnselfimproving3dagentsviaskilldistillationfromlonghorizontrajectories"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11333",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T10:43:04.527397+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "streamapdselfimprovingofflinevideollmsforonlineinteractionviaagenticpolicydistillation",
+      "identity_keys": [
+        "arxiv:2612.11333",
+        "title:streamapdselfimprovingofflinevideollmsforonlineinteractionviaagenticpolicydistillation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11483",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T10:43:04.769575+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "placingthebottleneckspatiallatentscenerepresentationsforworldmodels",
+      "identity_keys": [
+        "arxiv:2612.11483",
+        "title:placingthebottleneckspatiallatentscenerepresentationsforworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11606",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T10:43:04.896821+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "shorthopslongplanstrainingfreelonghorizonplanningwithjepaworldmodels",
+      "identity_keys": [
+        "arxiv:2612.11606",
+        "title:shorthopslongplanstrainingfreelonghorizonplanningwithjepaworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11498",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T10:43:50.273973+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "humanoidworldacomprehensivebenchmarkforhumanoidlocomanipulationfromsimulationtotherealworld",
+      "identity_keys": [
+        "arxiv:2612.11498",
+        "title:humanoidworldacomprehensivebenchmarkforhumanoidlocomanipulationfromsimulationtotherealworld"
+      ]
     }
   ]
 }
