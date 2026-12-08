@@ -48545,6 +48545,148 @@
         "arxiv:2612.11498",
         "title:humanoidworldacomprehensivebenchmarkforhumanoidlocomanipulationfromsimulationtotherealworld"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-026-79780-3",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-08T14:03:53.589066+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-026-79780-3",
+      "venue": "Nature Communications",
+      "title_key": "quantumautomatedlearning",
+      "identity_keys": [
+        "doi:10.1038/s41467-026-79780-3",
+        "title:quantumautomatedlearning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41540-026-00819-8",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-08T14:03:54.228505+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41540-026-00819-8",
+      "venue": "NPJ systems biology and applications",
+      "title_key": "nonlineargenenetworkinferenceintegratingsigmoidresponsedifferentialequationswithsequentialthresholdedleastsquares",
+      "identity_keys": [
+        "doi:10.1038/s41540-026-00819-8",
+        "pubmed:43149615",
+        "title:nonlineargenenetworkinferenceintegratingsigmoidresponsedifferentialequationswithsequentialthresholdedleastsquares"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.10774",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T14:03:54.714650+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reggraftregionawareblockreuseindiffusiontransformers",
+      "identity_keys": [
+        "arxiv:2612.10774",
+        "title:reggraftregionawareblockreuseindiffusiontransformers"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11664",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T14:03:55.190126+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "picvaeaphysicsinformedcausalvariationalautoencoderforrealtimeanomalydetection",
+      "identity_keys": [
+        "arxiv:2612.11664",
+        "title:picvaeaphysicsinformedcausalvariationalautoencoderforrealtimeanomalydetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11604",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T14:03:55.857560+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anycontrastrepresentinganythingwithgeneralpurposecontrastivesupervision",
+      "identity_keys": [
+        "arxiv:2612.11604",
+        "title:anycontrastrepresentinganythingwithgeneralpurposecontrastivesupervision"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.24875050",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T14:03:56.437882+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.24875050",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "resolvingthecryptographiccrisisthroughaiternetanevolutionarycomputationalenvironmentfordistributedintelligenceandrecursiveselfimprovementpersistentidentitydistributedcomputefabricsautonomousresearchandcollectivecognition",
+      "identity_keys": [
+        "doi:10.5281/zenodo.24875050",
+        "openalex:w7243234725",
+        "title:resolvingthecryptographiccrisisthroughaiternetanevolutionarycomputationalenvironmentfordistributedintelligenceandrecursiveselfimprovementpersistentidentitydistributedcomputefabricsautonomousresearchandcollectivecognition"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11015",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T14:03:56.788286+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wmoepredictiveworldmodelgroundedroutingforresidualflowskillexperts",
+      "identity_keys": [
+        "arxiv:2612.11015",
+        "title:wmoepredictiveworldmodelgroundedroutingforresidualflowskillexperts"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11702",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T14:03:59.300538+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldrenderamultimodalandmultifidelitydatasetforproxyconditionedworldmodeling",
+      "identity_keys": [
+        "arxiv:2612.11702",
+        "title:worldrenderamultimodalandmultifidelitydatasetforproxyconditionedworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10872",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T14:03:59.706704+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dreamvlafromgeneratedhumanmotionstohumanoidvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2611.10872",
+        "title:dreamvlafromgeneratedhumanmotionstohumanoidvisionlanguageactionpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10430",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T14:04:00.343908+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "deployingphysicallyandepistemicallycompliantagentsbydistillingbeliefspacetaskandmotionplanners",
+      "identity_keys": [
+        "arxiv:2611.10430",
+        "title:deployingphysicallyandepistemicallycompliantagentsbydistillingbeliefspacetaskandmotionplanners"
+      ]
     }
   ]
 }
