@@ -48687,6 +48687,119 @@
         "arxiv:2611.10430",
         "title:deployingphysicallyandepistemicallycompliantagentsbydistillingbeliefspacetaskandmotionplanners"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11379",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T21:19:07.322743+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfsupervisedcollapsepreventionwithscorebasedentropymaximization",
+      "identity_keys": [
+        "arxiv:2611.11379",
+        "title:selfsupervisedcollapsepreventionwithscorebasedentropymaximization"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.2312/pg.20261030",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T21:19:07.453688+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Zesen Chen, Youxuan Xu, Shigang Li. MG-Cache: Multi-Granularity Caching for Accelerating Diffusion Transformer Inference. Pacific Graphics 2026",
+      "title_key": "mgcachemultigranularitycachingforacceleratingdiffusiontransformerinference",
+      "identity_keys": [
+        "arxiv:2611.11365",
+        "doi:10.2312/pg.20261030",
+        "title:mgcachemultigranularitycachingforacceleratingdiffusiontransformerinference"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12975",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T21:19:07.801163+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "attributeevidencelearningwithmultimodalpromptforgeneralizedcategorydiscovery",
+      "identity_keys": [
+        "arxiv:2611.12975",
+        "title:attributeevidencelearningwithmultimodalpromptforgeneralizedcategorydiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11516",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T21:19:08.428027+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "breakingsurvivorshipbiasindrivingworldmodels",
+      "identity_keys": [
+        "arxiv:2611.11516",
+        "title:breakingsurvivorshipbiasindrivingworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11521",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T21:19:08.858362+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "kpwmcontrolorientedstructuredbilinearworldmodelsunderpartialobservation",
+      "identity_keys": [
+        "arxiv:2611.11521",
+        "title:kpwmcontrolorientedstructuredbilinearworldmodelsunderpartialobservation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11605",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T21:19:09.200507+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "scandreameramapgroundedworldmodelforquadrotornavigation",
+      "identity_keys": [
+        "arxiv:2611.11605",
+        "title:scandreameramapgroundedworldmodelforquadrotornavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11697",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T21:19:09.395563+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "surgtap3dalargescalecrosssurgeryvideodatasetwithcontactaware3dmotiontracking",
+      "identity_keys": [
+        "arxiv:2611.11697",
+        "title:surgtap3dalargescalecrosssurgeryvideodatasetwithcontactaware3dmotiontracking"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11098",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T21:19:09.807741+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "efficientvlainferenceviaretrievalbasedspeculationandhardwareacceleration",
+      "identity_keys": [
+        "arxiv:2611.11098",
+        "title:efficientvlainferenceviaretrievalbasedspeculationandhardwareacceleration"
+      ]
     }
   ]
 }
