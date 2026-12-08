@@ -48319,6 +48319,148 @@
         "arxiv:2611.10806",
         "title:warpjepaworldmodelintheloopamortizedrolloutplanningforfrozenhierarchicaljointembeddingpredictivearchitectures"
       ]
+    },
+    {
+      "canonical_id": "doi:10.5244/c.40.25",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T07:11:40.150072+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Proceedings of the 37th British Machine Vision Conference (BMVC), 2026",
+      "title_key": "signfmlglossfreesignlanguageproductionviamultiscalelatentflowmatching",
+      "identity_keys": [
+        "arxiv:2612.11238",
+        "doi:10.5244/c.40.25",
+        "title:signfmlglossfreesignlanguageproductionviamultiscalelatentflowmatching"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.10542",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T07:11:40.272741+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "s2tasemanticstructuraltopologyalignmentforbackdoordetectionintexttoimagediffusionmodels",
+      "identity_keys": [
+        "arxiv:2612.10542",
+        "title:s2tasemanticstructuraltopologyalignmentforbackdoordetectionintexttoimagediffusionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.09337",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T07:11:40.491986+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "minimaxoptimaltransformerclassificationforfunctionaldatawithadensesparsephasetransition",
+      "identity_keys": [
+        "arxiv:2612.09337",
+        "title:minimaxoptimaltransformerclassificationforfunctionaldatawithadensesparsephasetransition"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11260",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T07:11:42.841782+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lolalightweightvisionbackbonewithoverviewguidedcontextintegration",
+      "identity_keys": [
+        "arxiv:2612.11260",
+        "title:lolalightweightvisionbackbonewithoverviewguidedcontextintegration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.10663",
+      "category": "ml",
+      "first_sent_at": "2026-12-08T07:11:43.247726+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "asymmetrictemporalmodulationdistillationforstreamingmultiframeinfraredsmalltargetdetection",
+      "identity_keys": [
+        "arxiv:2612.10663",
+        "title:asymmetrictemporalmodulationdistillationforstreamingmultiframeinfraredsmalltargetdetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11203",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T07:11:43.916564+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "terminalbenchscienceatasklevelanalysis",
+      "identity_keys": [
+        "arxiv:2612.11203",
+        "title:terminalbenchscienceatasklevelanalysis"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.11135",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T07:11:44.227074+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anywmoneworldmodelreadsanyvlastrajectorytoanticipatehiddenmotion",
+      "identity_keys": [
+        "arxiv:2612.11135",
+        "title:anywmoneworldmodelreadsanyvlastrajectorytoanticipatehiddenmotion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.10888",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T07:11:44.584333+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "proxyeditorlearningtaskagnosticvideoeditingviaeditlocalexecutable3dproxies",
+      "identity_keys": [
+        "arxiv:2612.10888",
+        "title:proxyeditorlearningtaskagnosticvideoeditingviaeditlocalexecutable3dproxies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.10453",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T07:11:44.735048+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bunshinrlwholeworkspaceforkingforagenticreinforcementlearningrollouts",
+      "identity_keys": [
+        "arxiv:2611.10453",
+        "title:bunshinrlwholeworkspaceforkingforagenticreinforcementlearningrollouts"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.52842/conf.acadia.2025.2.724",
+      "category": "frontier",
+      "first_sent_at": "2026-12-08T07:12:29.915687+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "ACADIA 2025: Computing for Resilience, vol. 2, pp. 724-732 (ACADIA, 2025), Miami, USA",
+      "title_key": "agamifiedframeworkforconflictdrivendesigndiscoveringstrategiesforcollaborativeresiliencewithmultiagentlearning",
+      "identity_keys": [
+        "arxiv:2611.10841",
+        "doi:10.52842/conf.acadia.2025.2.724",
+        "title:agamifiedframeworkforconflictdrivendesigndiscoveringstrategiesforcollaborativeresiliencewithmultiagentlearning"
+      ]
     }
   ]
 }
