@@ -49193,6 +49193,77 @@
         "arxiv:2611.12324",
         "title:howmanyexposuresdoesaworldmodelneedlearningmechanicsinunseengamesattesttime"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13043",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T19:46:34.920559+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "raymemrayindexedmemoryforconsistentvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2612.13043",
+        "title:raymemrayindexedmemoryforconsistentvideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12818",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T19:46:35.125337+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "roboactworldvlareinforcingactiongenerationwithalatentactionunderstandingworldmodel",
+      "identity_keys": [
+        "arxiv:2612.12818",
+        "title:roboactworldvlareinforcingactiongenerationwithalatentactionunderstandingworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13504",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T19:46:35.308568+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whatmemorydoworldmodelsneed",
+      "identity_keys": [
+        "arxiv:2612.13504",
+        "title:whatmemorydoworldmodelsneed"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12732",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T19:46:35.543550+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lewmlearningworldmodelsviasinformationforrobotcontrol",
+      "identity_keys": [
+        "arxiv:2611.12732",
+        "title:lewmlearningworldmodelsviasinformationforrobotcontrol"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.media.2026.104391",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T19:46:35.919888+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Medical Image Analysis (2026), 104391",
+      "title_key": "qccwmlinkingmacrostatedynamicsandvisualgenerationviaquotientcausalconstruction",
+      "identity_keys": [
+        "arxiv:2611.12353",
+        "doi:10.1016/j.media.2026.104391",
+        "title:qccwmlinkingmacrostatedynamicsandvisualgenerationviaquotientcausalconstruction"
+      ]
     }
   ]
 }
