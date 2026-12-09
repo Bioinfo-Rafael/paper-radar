@@ -49038,6 +49038,161 @@
         "doi:10.1038/d41586-026-02994-4",
         "title:dailybriefinghowtoturnapaperintoanaiagent"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.11.693589",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-09T15:54:59.079648+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.11.693589",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "sccotagdiagonalintegrationofsinglecellmultiomicsdataviapriorinformedcooptimaltransportandregularizedbarycentricmapping",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.11.693589",
+        "title:sccotagdiagonalintegrationofsinglecellmultiomicsdataviapriorinformedcooptimaltransportandregularizedbarycentricmapping"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.26.769387",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-09T15:54:59.280488+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.26.769387",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "cardcausalrepresentationandcontinuousdynamicsforgeneralizablecellularperturbationresponseprediction",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769387",
+        "title:cardcausalrepresentationandcontinuousdynamicsforgeneralizablecellularperturbationresponseprediction"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.03.763968",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-09T15:54:59.492030+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.03.763968",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "wheresinglecellfoundationmodelshelpapublicdatabenchmarkofannotationinsilicoperturbationandgeneregulatoryinference",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.03.763968",
+        "title:wheresinglecellfoundationmodelshelpapublicdatabenchmarkofannotationinsilicoperturbationandgeneregulatoryinference"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.11.693725",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-09T15:54:59.778584+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.11.693725",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "campcoresetacceleratedmetacellpartitioningenablesscalableanalysisofsinglecelldata",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.11.693725",
+        "title:campcoresetacceleratedmetacellpartitioningenablesscalableanalysisofsinglecelldata"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1049/syb2.70096",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-09T15:54:59.954185+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1049/syb2.70096",
+      "venue": "IET systems biology",
+      "title_key": "amultimodalcomputationalstrategyfordissectingliverdiseaseprogressionviacausalinferenceandexplainableartificialintelligence",
+      "identity_keys": [
+        "doi:10.1049/syb2.70096",
+        "pubmed:43155892",
+        "title:amultimodalcomputationalstrategyfordissectingliverdiseaseprogressionviacausalinferenceandexplainableartificialintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.14097",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T15:55:01.131530+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stylizationasgeodesicnavigationondiffusionmanifolds",
+      "identity_keys": [
+        "arxiv:2611.14097",
+        "title:stylizationasgeodesicnavigationondiffusionmanifolds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13113",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T15:55:02.058758+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "buildingworldmodelsfromintrinsicmotivation",
+      "identity_keys": [
+        "arxiv:2611.13113",
+        "title:buildingworldmodelsfromintrinsicmotivation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13192",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T15:55:02.253963+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "graphgitaroboticmanipulationsystemwithscenegraphmemoryandcheckableworldmodeling",
+      "identity_keys": [
+        "arxiv:2612.13192",
+        "title:graphgitaroboticmanipulationsystemwithscenegraphmemoryandcheckableworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12812",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T15:55:02.720043+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "integratingsymbolicandworldmodelplanningvialearnedabstractionandconcretization",
+      "identity_keys": [
+        "arxiv:2612.12812",
+        "title:integratingsymbolicandworldmodelplanningvialearnedabstractionandconcretization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13205",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T15:55:03.170923+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "janusworldyourworldgeneratorisalsoaworldmemorizer",
+      "identity_keys": [
+        "arxiv:2612.13205",
+        "title:janusworldyourworldgeneratorisalsoaworldmemorizer"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12324",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T15:55:03.368056+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "howmanyexposuresdoesaworldmodelneedlearningmechanicsinunseengamesattesttime",
+      "identity_keys": [
+        "arxiv:2611.12324",
+        "title:howmanyexposuresdoesaworldmodelneedlearningmechanicsinunseengamesattesttime"
+      ]
     }
   ]
 }
