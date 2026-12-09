@@ -48940,6 +48940,104 @@
         "arxiv:2611.11330",
         "title:whencreditturnsagainsttoolstransitionawarecreditassignmentinagenticreinforcementlearning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12872",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T10:48:40.378600+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "altersunifyingremotesensinggenerationanddensepredictionviaimageediting",
+      "identity_keys": [
+        "arxiv:2612.12872",
+        "title:altersunifyingremotesensinggenerationanddensepredictionviaimageediting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12846",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T10:48:41.109064+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "topolearnertopologicalcontinuallearningforlargelanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.12846",
+        "title:topolearnertopologicalcontinuallearningforlargelanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13474",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T10:48:41.898569+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coevodaggeraselfimprovingagenticdaggerframeworkforrobotmanipulation",
+      "identity_keys": [
+        "arxiv:2612.13474",
+        "title:coevodaggeraselfimprovingagenticdaggerframeworkforrobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13170",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T10:48:42.390419+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "actrefinerspatiallygroundedactionconditioningforpreciseactionfollowinginworldmodels",
+      "identity_keys": [
+        "arxiv:2612.13170",
+        "title:actrefinerspatiallygroundedactionconditioningforpreciseactionfollowinginworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12760",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T10:48:42.754736+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vitacdexvisuotactilepolicylearningfordexterousinhandobjectreorientation",
+      "identity_keys": [
+        "arxiv:2612.12760",
+        "title:vitacdexvisuotactilepolicylearningfordexterousinhandobjectreorientation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11489",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T10:48:43.055237+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondmemorylimitsahierarchicalspatiotemporalmaprepresentationforlargescale3dautonomousexploration",
+      "identity_keys": [
+        "arxiv:2611.11489",
+        "title:beyondmemorylimitsahierarchicalspatiotemporalmaprepresentationforlargescale3dautonomousexploration"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/d41586-026-02994-4",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T10:48:43.420980+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/d41586-026-02994-4",
+      "venue": "Nature",
+      "title_key": "dailybriefinghowtoturnapaperintoanaiagent",
+      "identity_keys": [
+        "doi:10.1038/d41586-026-02994-4",
+        "title:dailybriefinghowtoturnapaperintoanaiagent"
+      ]
     }
   ]
 }
