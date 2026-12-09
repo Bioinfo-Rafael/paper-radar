@@ -48800,6 +48800,146 @@
         "arxiv:2611.11098",
         "title:efficientvlainferenceviaretrievalbasedspeculationandhardwareacceleration"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13358",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T05:25:03.813705+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sparsityforstreamingtowardsrealtimevideoeditingonminimaxh3",
+      "identity_keys": [
+        "arxiv:2612.13358",
+        "title:sparsityforstreamingtowardsrealtimevideoeditingonminimaxh3"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13104",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T05:25:04.402489+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "noisefeaturesasaregularizationmechanisminrandomforestsapopulationanalysisoftreecomplexityandmdi",
+      "identity_keys": [
+        "arxiv:2612.13104",
+        "title:noisefeaturesasaregularizationmechanisminrandomforestsapopulationanalysisoftreecomplexityandmdi"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12396",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T05:25:04.742369+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptivesamplinggradienttrackingalgorithmsfordecentralizedstochasticoptimization",
+      "identity_keys": [
+        "arxiv:2612.12396",
+        "title:adaptivesamplinggradienttrackingalgorithmsfordecentralizedstochasticoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12975",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T05:25:04.942907+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "convergenceofgradientdescentforwideshallownetworksinaninversewavesourceproblemwithinteriorobservations",
+      "identity_keys": [
+        "arxiv:2612.12975",
+        "title:convergenceofgradientdescentforwideshallownetworksinaninversewavesourceproblemwithinteriorobservations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12897",
+      "category": "ml",
+      "first_sent_at": "2026-12-09T05:25:05.222945+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whatdoesitcosttogoonlinedepthscaleconsistencyincausal3dpointtracking",
+      "identity_keys": [
+        "arxiv:2612.12897",
+        "title:whatdoesitcosttogoonlinedepthscaleconsistencyincausal3dpointtracking"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13611",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T05:25:07.023419+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vagatowardsscalablesubtasksupervisionforrobotfoundationmodels",
+      "identity_keys": [
+        "arxiv:2612.13611",
+        "title:vagatowardsscalablesubtasksupervisionforrobotfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13168",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T05:25:07.409818+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldrehearsalatrainingfreeagentsystemforcontrolandmemoryinvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2612.13168",
+        "title:worldrehearsalatrainingfreeagentsystemforcontrolandmemoryinvideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.12981",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T05:25:11.764009+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aerowamprogressawareworldactionmodelforlonghorizonaerialvisionlanguagenavigation",
+      "identity_keys": [
+        "arxiv:2612.12981",
+        "title:aerowamprogressawareworldactionmodelforlonghorizonaerialvisionlanguagenavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11532",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T05:25:12.009292+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "drivefoundrycoevolvingdataandmodelforefficientclosedloopiterationinautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.11532",
+        "title:drivefoundrycoevolvingdataandmodelforefficientclosedloopiterationinautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.11330",
+      "category": "frontier",
+      "first_sent_at": "2026-12-09T05:25:12.187038+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whencreditturnsagainsttoolstransitionawarecreditassignmentinagenticreinforcementlearning",
+      "identity_keys": [
+        "arxiv:2611.11330",
+        "title:whencreditturnsagainsttoolstransitionawarecreditassignmentinagenticreinforcementlearning"
+      ]
     }
   ]
 }
