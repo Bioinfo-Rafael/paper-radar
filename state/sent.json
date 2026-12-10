@@ -49591,6 +49591,104 @@
         "arxiv:2611.13355",
         "title:deputybenchevaluatingcontextualauthorizationinenterpriseagents"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-025-66778-6",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T17:42:39.281325+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-025-66778-6",
+      "venue": "Nature Communications",
+      "title_key": "apooledcellpaintingcrisprscreeningplatformenablesdenovoinferenceofgenefunctionbyselfsuperviseddeeplearning",
+      "identity_keys": [
+        "doi:10.1038/s41467-025-66778-6",
+        "title:apooledcellpaintingcrisprscreeningplatformenablesdenovoinferenceofgenefunctionbyselfsuperviseddeeplearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.14750",
+      "category": "ml",
+      "first_sent_at": "2026-12-10T17:42:40.373888+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "NeurIPS 2026",
+      "title_key": "fromnodestopixelstopologicalandstructuraltwoviewgraphimaging",
+      "identity_keys": [
+        "arxiv:2611.14750",
+        "title:fromnodestopixelstopologicalandstructuraltwoviewgraphimaging"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.14777",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T17:42:41.194753+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mach2scientificdiscoveryplatformwithdeterministicexecutionconstraints",
+      "identity_keys": [
+        "arxiv:2611.14777",
+        "title:mach2scientificdiscoveryplatformwithdeterministicexecutionconstraints"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00978",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T17:42:41.750027+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "kairos32steerabilitycentricscalingofworldactionpretrainingforreliableembodiedagents",
+      "identity_keys": [
+        "arxiv:2612.00978",
+        "title:kairos32steerabilitycentricscalingofworldactionpretrainingforreliableembodiedagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.14607",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T17:42:42.198791+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spatialrtover200xaccelerationforphotorealisticembodiedsimulation",
+      "identity_keys": [
+        "arxiv:2612.14607",
+        "title:spatialrtover200xaccelerationforphotorealisticembodiedsimulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.14682",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T17:42:42.344505+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lossgoesdowntherobotpicksthewrongbowlembodiedpriorsmakecodingagentslifelongrobotlearners",
+      "identity_keys": [
+        "arxiv:2612.14682",
+        "title:lossgoesdowntherobotpicksthewrongbowlembodiedpriorsmakecodingagentslifelongrobotlearners"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.14846",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T17:42:42.744512+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "openchallengesandopportunitiesinhumanagentsystems",
+      "identity_keys": [
+        "arxiv:2611.14846",
+        "title:openchallengesandopportunitiesinhumanagentsystems"
+      ]
     }
   ]
 }
