@@ -49689,6 +49689,76 @@
         "arxiv:2611.14846",
         "title:openchallengesandopportunitiesinhumanagentsystems"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15352",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T21:44:00.618459+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "robotdailyexambenchmarkingselfimprovingrobotuseagentsindailywork",
+      "identity_keys": [
+        "arxiv:2612.15352",
+        "title:robotdailyexambenchmarkingselfimprovingrobotuseagentsindailywork"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15307",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T21:44:00.966401+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldscape30realitygroundedagenticworldmodelsforopenendedinteraction",
+      "identity_keys": [
+        "arxiv:2612.15307",
+        "title:worldscape30realitygroundedagenticworldmodelsforopenendedinteraction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15424",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T21:44:01.951506+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "omnisyntaxcodeasaunifiedmultimodalrepresentationforagents",
+      "identity_keys": [
+        "arxiv:2612.15424",
+        "title:omnisyntaxcodeasaunifiedmultimodalrepresentationforagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15347",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T21:44:02.405259+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "evohintevolvingagentharnessesthroughalearnablehintgenerator",
+      "identity_keys": [
+        "arxiv:2612.15347",
+        "title:evohintevolvingagentharnessesthroughalearnablehintgenerator"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13946",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T21:44:02.579659+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "treeagentstructureawarememoryagentforprocessinglonghierarchicaldata",
+      "identity_keys": [
+        "arxiv:2611.13946",
+        "title:treeagentstructureawarememoryagentforprocessinglonghierarchicaldata"
+      ]
     }
   ]
 }
