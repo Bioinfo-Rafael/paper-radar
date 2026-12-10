@@ -49520,6 +49520,77 @@
         "arxiv:2611.12269",
         "title:agent4cryptoadualreflectiveandmarketfeedbackalignedllmbasedmultiagentsystemforcryptocurrencytrading"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15328",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T13:58:02.590452+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aiasanepistemicenhanceranditsroleinscientificunderstanding",
+      "identity_keys": [
+        "arxiv:2612.15328",
+        "title:aiasanepistemicenhanceranditsroleinscientificunderstanding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15230",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T13:58:03.470684+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rethinkingsearchagentsbeyondweightsharnessevolutionviarecursiveselfimprovement",
+      "identity_keys": [
+        "arxiv:2612.15230",
+        "title:rethinkingsearchagentsbeyondweightsharnessevolutionviarecursiveselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12409",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T13:58:04.425732+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bridgingtaskplanningandexecutionforlanguageconditionedbimanualmanipulation",
+      "identity_keys": [
+        "arxiv:2611.12409",
+        "title:bridgingtaskplanningandexecutionforlanguageconditionedbimanualmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.3724/j.issn.1000-3045.20260718001",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T13:58:04.935879+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Bulletin of Chinese Academy of Sciences, 41(11), 2305-2313 (2026)",
+      "title_key": "fromaireadytoagentreadytowardsnewparadigmofscientificdatasharinginagenticaiera",
+      "identity_keys": [
+        "arxiv:2612.14701",
+        "doi:10.3724/j.issn.1000-3045.20260718001",
+        "title:fromaireadytoagentreadytowardsnewparadigmofscientificdatasharinginagenticaiera"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13355",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T13:58:05.171847+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "deputybenchevaluatingcontextualauthorizationinenterpriseagents",
+      "identity_keys": [
+        "arxiv:2611.13355",
+        "title:deputybenchevaluatingcontextualauthorizationinenterpriseagents"
+      ]
     }
   ]
 }
