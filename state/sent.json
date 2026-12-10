@@ -49264,6 +49264,150 @@
         "doi:10.1016/j.media.2026.104391",
         "title:qccwmlinkingmacrostatedynamicsandvisualgenerationviaquotientcausalconstruction"
       ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2604.25062",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T00:18:12.319928+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningbiophysicalmodelsofgeneregulationwithprobabilityflowmatching",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2604.25062",
+        "openalex:w7158136707",
+        "title:learningbiophysicalmodelsofgeneregulationwithprobabilityflowmatching"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.07.771939",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T00:18:12.477807+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.07.771939",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "grnbenchfromrawcountstoheldoutevaluationofgeneregulatorynetworkinferenceinsinglecellrnaseq",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.07.771939",
+        "title:grnbenchfromrawcountstoheldoutevaluationofgeneregulatorynetworkinferenceinsinglecellrnaseq"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.64898/2026.10.28.762359",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T00:18:12.687166+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.64898/2026.10.28.762359",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "title_key": "lotuslineageawareoptimaltransportreconstructscontinuousclonalfatedynamics",
+      "identity_keys": [
+        "doi:10.64898/2026.10.28.762359",
+        "openalex:w7225144624",
+        "title:lotuslineageawareoptimaltransportreconstructscontinuousclonalfatedynamics"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1371/journal.pcbi.1015009",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T00:18:12.926463+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1371/journal.pcbi.1015009",
+      "venue": "PLoS computational biology",
+      "title_key": "gcbmcdrpgraphcontrastivebilinearinteractiveattentionframeworkformultiomicscancerdrugresponseprediction",
+      "identity_keys": [
+        "doi:10.1371/journal.pcbi.1015009",
+        "pubmed:43159440",
+        "title:gcbmcdrpgraphcontrastivebilinearinteractiveattentionframeworkformultiomicscancerdrugresponseprediction"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.20073945",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-10T00:18:13.089604+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.20073945",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "regulatorynetworkstabilitygeneexpressionplasticityandadaptivecellularresponsesineukaryoticsystems",
+      "identity_keys": [
+        "doi:10.5281/zenodo.20073945",
+        "openalex:w7160537563",
+        "title:regulatorynetworkstabilitygeneexpressionplasticityandadaptivecellularresponsesineukaryoticsystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13034",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T00:18:14.398738+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "roboaceadversarialcoevolutionforrobotselfimprovement",
+      "identity_keys": [
+        "arxiv:2611.13034",
+        "title:roboaceadversarialcoevolutionforrobotselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13675",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T00:18:14.858100+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "oscporderedstatechangepredictionforreinforcementlearningofagents",
+      "identity_keys": [
+        "arxiv:2612.13675",
+        "title:oscporderedstatechangepredictionforreinforcementlearningofagents"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.ael2794",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T00:18:15.366028+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.ael2794",
+      "venue": "Science Robotics",
+      "title_key": "efficientsamplingbasedkinodynamicplanningemergingopportunitiesforrobotics",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.ael2794",
+        "title:efficientsamplingbasedkinodynamicplanningemergingopportunitiesforrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13161",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T00:18:15.542403+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cognitivemultiagentsearchandrescuelanguagegroundedhierarchicalreinforcementlearningforcollaborativerobotics",
+      "identity_keys": [
+        "arxiv:2611.13161",
+        "title:cognitivemultiagentsearchandrescuelanguagegroundedhierarchicalreinforcementlearningforcollaborativerobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.13599",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T00:18:16.097852+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "eventpiloteventcamerasfordynamicdrivingreasoningandplanning",
+      "identity_keys": [
+        "arxiv:2612.13599",
+        "title:eventpiloteventcamerasfordynamicdrivingreasoningandplanning"
+      ]
     }
   ]
 }
