@@ -49408,6 +49408,118 @@
         "arxiv:2612.13599",
         "title:eventpiloteventcamerasfordynamicdrivingreasoningandplanning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.14551",
+      "category": "ml",
+      "first_sent_at": "2026-12-10T09:20:29.553062+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rigattentiontrainingfreemulticameravideogeneration",
+      "identity_keys": [
+        "arxiv:2612.14551",
+        "title:rigattentiontrainingfreemulticameravideogeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15310",
+      "category": "ml",
+      "first_sent_at": "2026-12-10T09:20:29.997290+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "activationsteeringandthedynamicsoflanguagemodelsampling",
+      "identity_keys": [
+        "arxiv:2612.15310",
+        "title:activationsteeringandthedynamicsoflanguagemodelsampling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15448",
+      "category": "ml",
+      "first_sent_at": "2026-12-10T09:20:30.605786+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pretraininggeneralizableoptimizersforconstrainedmultiobjectiveoptimization",
+      "identity_keys": [
+        "arxiv:2612.15448",
+        "title:pretraininggeneralizableoptimizersforconstrainedmultiobjectiveoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15008",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T09:20:31.473533+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "amodeactiongroundedmotiondecompositionforefficientvisualworldmodels",
+      "identity_keys": [
+        "arxiv:2612.15008",
+        "title:amodeactiongroundedmotiondecompositionforefficientvisualworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15210",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T09:20:32.452048+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "geoautooutputlevelgeometrysupervisionfordrivingvlas",
+      "identity_keys": [
+        "arxiv:2612.15210",
+        "title:geoautooutputlevelgeometrysupervisionfordrivingvlas"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.13114",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T09:20:33.136421+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aspireanagenticsystemidentificationplatformforiterativereasoningandexploration",
+      "identity_keys": [
+        "arxiv:2611.13114",
+        "title:aspireanagenticsystemidentificationplatformforiterativereasoningandexploration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15482",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T09:20:33.623201+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningtoreasonoverlonghorizonpersonalvisualdata",
+      "identity_keys": [
+        "arxiv:2612.15482",
+        "title:learningtoreasonoverlonghorizonpersonalvisualdata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.12269",
+      "category": "frontier",
+      "first_sent_at": "2026-12-10T09:20:33.823681+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agent4cryptoadualreflectiveandmarketfeedbackalignedllmbasedmultiagentsystemforcryptocurrencytrading",
+      "identity_keys": [
+        "arxiv:2611.12269",
+        "title:agent4cryptoadualreflectiveandmarketfeedbackalignedllmbasedmultiagentsystemforcryptocurrencytrading"
+      ]
     }
   ]
 }
