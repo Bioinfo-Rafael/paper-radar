@@ -50012,6 +50012,206 @@
         "arxiv:2612.16576",
         "title:openendedautonomousmodelresearchforrecommendationsystems"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-025-67481-2",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-11T19:01:23.997579+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-025-67481-2",
+      "venue": "Nature communications",
+      "title_key": "scdrugmapbenchmarkinglargefoundationmodelsfordrugresponseprediction",
+      "identity_keys": [
+        "doi:10.1038/s41467-025-67481-2",
+        "pubmed:41381537",
+        "title:scdrugmapbenchmarkinglargefoundationmodelsfordrugresponseprediction"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41592-025-02980-0",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-11T19:01:24.219231+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41592-025-02980-0",
+      "venue": "Nature methods",
+      "title_key": "benchmarkingalgorithmsforgeneralizablesinglecellperturbationresponseprediction",
+      "identity_keys": [
+        "doi:10.1038/s41592-025-02980-0",
+        "pubmed:41381899",
+        "title:benchmarkingalgorithmsforgeneralizablesinglecellperturbationresponseprediction"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s13059-025-03887-x",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-11T19:01:24.400587+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s13059-025-03887-x",
+      "venue": "Genome biology",
+      "title_key": "asystematicevaluationofhighlyvariablegeneselectionmethodsforsinglecellrnasequencing",
+      "identity_keys": [
+        "doi:10.1186/s13059-025-03887-x",
+        "openalex:w4417241661",
+        "pubmed:41382205",
+        "title:asystematicevaluationofhighlyvariablegeneselectionmethodsforsinglecellrnasequencing"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.16.694747",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-11T19:01:25.618834+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.16.694747",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "dinocelllearninggeneralizableperturbationeffectsthroughselfdistillation",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.16.694747",
+        "title:dinocelllearninggeneralizableperturbationeffectsthroughselfdistillation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15238",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T19:01:26.844340+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardsrobustvisionlanguagereasoningamultistageoptimizationpipelinewithmaskeddiffusionmodel",
+      "identity_keys": [
+        "arxiv:2611.15238",
+        "title:towardsrobustvisionlanguagereasoningamultistageoptimizationpipelinewithmaskeddiffusionmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16747",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T19:01:27.168961+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptivedigitaltwinsofsocialmediausersareflectivellmframeworkforlonghorizonbehaviormodeling",
+      "identity_keys": [
+        "arxiv:2612.16747",
+        "title:adaptivedigitaltwinsofsocialmediausersareflectivellmframeworkforlonghorizonbehaviormodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15039",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T19:01:27.750401+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "backtothequestiontracingvisualdistractionthroughtexttokens",
+      "identity_keys": [
+        "arxiv:2611.15039",
+        "title:backtothequestiontracingvisualdistractionthroughtexttokens"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16701",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T19:01:28.425175+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dovlmsseespacebeyondtheirownviewpoint",
+      "identity_keys": [
+        "arxiv:2612.16701",
+        "title:dovlmsseespacebeyondtheirownviewpoint"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16386",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T19:01:28.863803+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondreconstructionamultilevelbenchmarkwithsvgspecificqualitymetricsforimagetosvggeneration",
+      "identity_keys": [
+        "arxiv:2612.16386",
+        "title:beyondreconstructionamultilevelbenchmarkwithsvgspecificqualitymetricsforimagetosvggeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15049",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T19:01:29.584964+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sciencepredictionuniverse",
+      "identity_keys": [
+        "arxiv:2611.15049",
+        "title:sciencepredictionuniverse"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15700",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T19:01:29.904052+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "askalcfaselfimprovingagenticsystemforintelligenthpcusersupport",
+      "identity_keys": [
+        "arxiv:2611.15700",
+        "title:askalcfaselfimprovingagenticsystemforintelligenthpcusersupport"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17317",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T19:01:30.281584+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "canonmimicacanonicalinterfaceforzeroshotmotiontrackingonunseenhumanoids",
+      "identity_keys": [
+        "arxiv:2612.17317",
+        "title:canonmimicacanonicalinterfaceforzeroshotmotiontrackingonunseenhumanoids"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16977",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T19:01:30.942937+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningvacancyflowfieldsforclearanceawareonline3dnavigationwithdirectionalcontinuity",
+      "identity_keys": [
+        "arxiv:2612.16977",
+        "title:learningvacancyflowfieldsforclearanceawareonline3dnavigationwithdirectionalcontinuity"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17324",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T19:01:31.337620+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physhowgroundingproceduralknowledgeintophysicalexperience",
+      "identity_keys": [
+        "arxiv:2612.17324",
+        "title:physhowgroundingproceduralknowledgeintophysicalexperience"
+      ]
     }
   ]
 }
