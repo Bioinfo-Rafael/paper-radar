@@ -49872,6 +49872,146 @@
         "arxiv:2612.15769",
         "title:portableunitsofknowledgeforframeworkfreescientificagentsystems"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16449",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T10:48:34.965101+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "generativesearchstepsforblackboxoptimization",
+      "identity_keys": [
+        "arxiv:2612.16449",
+        "title:generativesearchstepsforblackboxoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17166",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T10:48:35.243736+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whatcanmyrobotdorevealingpolicymodesthroughguideddiffusionforsharedautonomy",
+      "identity_keys": [
+        "arxiv:2612.17166",
+        "title:whatcanmyrobotdorevealingpolicymodesthroughguideddiffusionforsharedautonomy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17065",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T10:48:35.401252+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "curlscorenonconservativegeometryforooddetectionindiffusionmodels",
+      "identity_keys": [
+        "arxiv:2612.17065",
+        "title:curlscorenonconservativegeometryforooddetectionindiffusionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17197",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T10:48:36.502322+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "membraneintelligenceheartqcanddiwerarchitecturelevelhallucinationcontrolthroughdeterministicgovernanceevidencereasoningandauditablelargelanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.17197",
+        "title:membraneintelligenceheartqcanddiwerarchitecturelevelhallucinationcontrolthroughdeterministicgovernanceevidencereasoningandauditablelargelanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16780",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T10:48:37.027582+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spatiallyawarecontrastiverepresentationlearningforrobustlvlmbasedimagegeolocation",
+      "identity_keys": [
+        "arxiv:2612.16780",
+        "title:spatiallyawarecontrastiverepresentationlearningforrobustlvlmbasedimagegeolocation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17246",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T10:48:37.476922+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "understandingandharnessinglatentknowledgeinlargefoundationmodels",
+      "identity_keys": [
+        "arxiv:2612.17246",
+        "title:understandingandharnessinglatentknowledgeinlargefoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16633",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T10:48:37.855384+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "phailrealrobotpolicybenchmarkingfromfirstprinciples",
+      "identity_keys": [
+        "arxiv:2612.16633",
+        "title:phailrealrobotpolicybenchmarkingfromfirstprinciples"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17172",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T10:48:38.368105+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pyruacoder10towardsarealtimeopenworldrobotuseagent",
+      "identity_keys": [
+        "arxiv:2612.17172",
+        "title:pyruacoder10towardsarealtimeopenworldrobotuseagent"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16579",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T10:48:38.581036+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reuseregraspingforuseintaskconditionedinhandmanipulation",
+      "identity_keys": [
+        "arxiv:2612.16579",
+        "title:reuseregraspingforuseintaskconditionedinhandmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16576",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T10:49:23.980912+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "openendedautonomousmodelresearchforrecommendationsystems",
+      "identity_keys": [
+        "arxiv:2612.16576",
+        "title:openendedautonomousmodelresearchforrecommendationsystems"
+      ]
     }
   ]
 }
