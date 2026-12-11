@@ -50212,6 +50212,118 @@
         "arxiv:2612.17324",
         "title:physhowgroundingproceduralknowledgeintophysicalexperience"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16430",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T22:47:15.781546+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardsrobustcontinuallearningwithsemanticgradientcoherence",
+      "identity_keys": [
+        "arxiv:2612.16430",
+        "title:towardsrobustcontinuallearningwithsemanticgradientcoherence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15155",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T22:47:15.974024+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "preludeseparatingcommoncomponentsfromtargetspecificdependenciesformultivariatetimeseriesforecasting",
+      "identity_keys": [
+        "arxiv:2611.15155",
+        "title:preludeseparatingcommoncomponentsfromtargetspecificdependenciesformultivariatetimeseriesforecasting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15493",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T22:47:16.150534+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theillusionofdiversityaligningllmexplorationviaeffectiveentropy",
+      "identity_keys": [
+        "arxiv:2611.15493",
+        "title:theillusionofdiversityaligningllmexplorationviaeffectiveentropy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17181",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T22:47:17.201049+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "3dcodingfoundationsrepresentationsmethodsbenchmarksandapplications",
+      "identity_keys": [
+        "arxiv:2612.17181",
+        "title:3dcodingfoundationsrepresentationsmethodsbenchmarksandapplications"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16566",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T22:47:17.481706+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physcodermonocularvideotosimulationviaagenticalgorithmdiscovery",
+      "identity_keys": [
+        "arxiv:2612.16566",
+        "title:physcodermonocularvideotosimulationviaagenticalgorithmdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15011",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T22:47:17.871550+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fastinferencetimepolicyrefinementviaactionaffineworldmodels",
+      "identity_keys": [
+        "arxiv:2611.15011",
+        "title:fastinferencetimepolicyrefinementviaactionaffineworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18761",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T22:47:18.066276+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "framefirstdecodeonceobjectcentriccoordinatesandsinglepassdecodingforsystem1worldmodels",
+      "identity_keys": [
+        "arxiv:2611.18761",
+        "title:framefirstdecodeonceobjectcentriccoordinatesandsinglepassdecodingforsystem1worldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16444",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T22:47:18.486071+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "focalroutewheretofocuswhattopreserveforvisualtokencompressioninvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.16444",
+        "title:focalroutewheretofocuswhattopreserveforvisualtokencompressioninvisionlanguageactionmodels"
+      ]
     }
   ]
 }
