@@ -49759,6 +49759,119 @@
         "arxiv:2611.13946",
         "title:treeagentstructureawarememoryagentforprocessinglonghierarchicaldata"
       ]
+    },
+    {
+      "canonical_id": "doi:10.2196/107274",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-11T02:35:29.370759+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.2196/107274",
+      "venue": "JMIR AI",
+      "title_key": "anunbalancedoptimaltransportframeworkforaibasedsurgicalplanninginrhinoplastydevelopmentandproofofconceptstudy",
+      "identity_keys": [
+        "doi:10.2196/107274",
+        "pubmed:43165613",
+        "title:anunbalancedoptimaltransportframeworkforaibasedsurgicalplanninginrhinoplastydevelopmentandproofofconceptstudy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15965",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T02:35:30.521970+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "latentattentionmodelsselfsupervisedrepresentationlearningforgeometryfoundationmodels",
+      "identity_keys": [
+        "arxiv:2612.15965",
+        "title:latentattentionmodelsselfsupervisedrepresentationlearningforgeometryfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15755",
+      "category": "ml",
+      "first_sent_at": "2026-12-11T02:35:31.032160+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "interdomaininferenceforgaussianprocessvariationalautoencoders",
+      "identity_keys": [
+        "arxiv:2612.15755",
+        "title:interdomaininferenceforgaussianprocessvariationalautoencoders"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15943",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T02:35:31.953194+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lookaheadspeakoncelatentreasoningdistilledfromprivilegedsolverplansforlonghorizonvisualpuzzles",
+      "identity_keys": [
+        "arxiv:2612.15943",
+        "title:lookaheadspeakoncelatentreasoningdistilledfromprivilegedsolverplansforlonghorizonvisualpuzzles"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16041",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T02:35:32.362545+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bodyharnessanefficientpathtowardgeneralpurposehumanoidautonomy",
+      "identity_keys": [
+        "arxiv:2612.16041",
+        "title:bodyharnessanefficientpathtowardgeneralpurposehumanoidautonomy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16079",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T02:35:32.503461+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "exflowlearningexecutablecontrolplansthroughrolloutgroundedtrainingacrossdiverseworldmodels",
+      "identity_keys": [
+        "arxiv:2612.16079",
+        "title:exflowlearningexecutablecontrolplansthroughrolloutgroundedtrainingacrossdiverseworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16033",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T02:35:32.748618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theanswerlieswithininferringhiddenphysicsfromaworldmodelsownjacobian",
+      "identity_keys": [
+        "arxiv:2612.16033",
+        "title:theanswerlieswithininferringhiddenphysicsfromaworldmodelsownjacobian"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.15769",
+      "category": "frontier",
+      "first_sent_at": "2026-12-11T02:35:33.097417+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "portableunitsofknowledgeforframeworkfreescientificagentsystems",
+      "identity_keys": [
+        "arxiv:2612.15769",
+        "title:portableunitsofknowledgeforframeworkfreescientificagentsystems"
+      ]
     }
   ]
 }
