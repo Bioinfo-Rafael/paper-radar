@@ -50509,6 +50509,76 @@
         "arxiv:2611.15389",
         "title:aphysicsconstraineddeepreinforcementlearningmethodforautonomousmissionplanningoftitandeepspaceprobes"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17024",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T14:23:35.332304+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dosvladistillingoptimizedsafetypoliciesintovisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.17024",
+        "title:dosvladistillingoptimizedsafetypoliciesintovisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15296",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T14:23:35.519742+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "apgplannerlearningvisionbasedhighspeedtrajectoryplanningviaanalyticpolicygradient",
+      "identity_keys": [
+        "arxiv:2611.15296",
+        "title:apgplannerlearningvisionbasedhighspeedtrajectoryplanningviaanalyticpolicygradient"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/science.aeo8982",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T14:23:36.711705+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/science.aeo8982",
+      "venue": "Science",
+      "title_key": "humanancestorsbutcheredanelephant26millionyearsago",
+      "identity_keys": [
+        "doi:10.1126/science.aeo8982",
+        "title:humanancestorsbutcheredanelephant26millionyearsago"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17213",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T14:23:36.915967+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "encodingbestfirstsearchfortemporalplanningintoreinforcementlearningextendedversion",
+      "identity_keys": [
+        "arxiv:2612.17213",
+        "title:encodingbestfirstsearchfortemporalplanningintoreinforcementlearningextendedversion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.16073",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T14:23:37.073475+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agenticcomputationalalgebra",
+      "identity_keys": [
+        "arxiv:2611.16073",
+        "title:agenticcomputationalalgebra"
+      ]
     }
   ]
 }
