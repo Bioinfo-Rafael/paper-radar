@@ -50394,6 +50394,121 @@
         "arxiv:2612.16456",
         "title:adaptivefastslowuavnavigationwithscenecomplexityawareness"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.xgen.2026.101458",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-12T10:57:56.751516+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.xgen.2026.101458",
+      "venue": "Cell genomics",
+      "title_key": "heimdalldisentanglingtokenizerdesigninsinglecellfoundationmodels",
+      "identity_keys": [
+        "doi:10.1016/j.xgen.2026.101458",
+        "pubmed:43172223",
+        "title:heimdalldisentanglingtokenizerdesigninsinglecellfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.jgg.2026.12.003",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-12T10:57:57.421042+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.jgg.2026.12.003",
+      "venue": "Journal of genetics and genomics = Yi chuan xue bao",
+      "title_key": "spatialfuseraunifiedframeworkforintegrativeanalysisofunpairedspatialmultiomicsdata",
+      "identity_keys": [
+        "doi:10.1016/j.jgg.2026.12.003",
+        "pubmed:43172549",
+        "title:spatialfuseraunifiedframeworkforintegrativeanalysisofunpairedspatialmultiomicsdata"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.3390/ijms272310567",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-12T10:57:57.603981+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.3390/ijms272310567",
+      "venue": "International journal of molecular sciences",
+      "title_key": "improvingsinglecellgeneregulatorynetworkinferencethroughadaptivebiologicalknowledgefusion",
+      "identity_keys": [
+        "doi:10.3390/ijms272310567",
+        "pubmed:43176008",
+        "title:improvingsinglecellgeneregulatorynetworkinferencethroughadaptivebiologicalknowledgefusion"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/d41586-026-03849-8",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T10:57:58.658980+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/d41586-026-03849-8",
+      "venue": "Nature",
+      "title_key": "whytheincominguscongressshouldbanthedevelopmentofselfimprovingai",
+      "identity_keys": [
+        "doi:10.1038/d41586-026-03849-8",
+        "title:whytheincominguscongressshouldbanthedevelopmentofselfimprovingai"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16773",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T10:57:59.082815+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cogscheduleragenticllmintheloopmultiuavschedulingforcriticalinfrastructureprotectioninwildfires",
+      "identity_keys": [
+        "arxiv:2612.16773",
+        "title:cogscheduleragenticllmintheloopmultiuavschedulingforcriticalinfrastructureprotectioninwildfires"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17067",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T10:57:59.437588+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "consensusgatedlateralpromptingformathematicaldiscovery",
+      "identity_keys": [
+        "arxiv:2612.17067",
+        "title:consensusgatedlateralpromptingformathematicaldiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15238",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T10:57:59.717675+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardsrobustvisionlanguagereasoningamultistageoptimizationpipelinewithmaskeddiffusionmodel",
+      "identity_keys": [
+        "arxiv:2611.15238",
+        "title:towardsrobustvisionlanguagereasoningamultistageoptimizationpipelinewithmaskeddiffusionmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15389",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T10:57:59.899942+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aphysicsconstraineddeepreinforcementlearningmethodforautonomousmissionplanningoftitandeepspaceprobes",
+      "identity_keys": [
+        "arxiv:2611.15389",
+        "title:aphysicsconstraineddeepreinforcementlearningmethodforautonomousmissionplanningoftitandeepspaceprobes"
+      ]
     }
   ]
 }
