@@ -50663,6 +50663,76 @@
         "arxiv:2612.16973",
         "title:reinforcementlearningformemoryawareequivalencecheckingofquantumcircuits"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17206",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T21:24:58.733781+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "warpyourviewrethinkyouractiongeometrypredictivevlaforfinegraineduavnavigation",
+      "identity_keys": [
+        "arxiv:2612.17206",
+        "title:warpyourviewrethinkyouractiongeometrypredictivevlaforfinegraineduavnavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16723",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T21:24:59.009343+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sopanturningsceneunderstandingintoaerialobjectnavigation",
+      "identity_keys": [
+        "arxiv:2612.16723",
+        "title:sopanturningsceneunderstandingintoaerialobjectnavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16751",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T21:24:59.200796+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theknowledgecontextprotocolforchemistry",
+      "identity_keys": [
+        "arxiv:2612.16751",
+        "title:theknowledgecontextprotocolforchemistry"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16829",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T21:24:59.374036+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whatmakesagoodrubricrewardreinforcementlearningforcodingagentsbeyondcorrectness",
+      "identity_keys": [
+        "arxiv:2612.16829",
+        "title:whatmakesagoodrubricrewardreinforcementlearningforcodingagentsbeyondcorrectness"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746088",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T21:24:59.558625+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746088",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "hapticsorteraunifiedplanningframeworkforonlineshapeestimationandrealtimeposeinference",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746088",
+        "title:hapticsorteraunifiedplanningframeworkforonlineshapeestimationandrealtimeposeinference"
+      ]
     }
   ]
 }
