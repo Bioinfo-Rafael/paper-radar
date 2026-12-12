@@ -50324,6 +50324,76 @@
         "arxiv:2612.16444",
         "title:focalroutewheretofocuswhattopreserveforvisualtokencompressioninvisionlanguageactionmodels"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17132",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T02:31:50.869446+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "realtimevlaswithworldmodelforesight",
+      "identity_keys": [
+        "arxiv:2612.17132",
+        "title:realtimevlaswithworldmodelforesight"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15082",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T02:31:51.152486+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "predictionorpersistencewhatfuturepredictionscoresmissaboutworldmodels",
+      "identity_keys": [
+        "arxiv:2611.15082",
+        "title:predictionorpersistencewhatfuturepredictionscoresmissaboutworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15381",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T02:31:51.691246+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lowcostmobilebimanualmanipulationforlonghorizontoiletcleaning",
+      "identity_keys": [
+        "arxiv:2611.15381",
+        "title:lowcostmobilebimanualmanipulationforlonghorizontoiletcleaning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.15600",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T02:31:52.087293+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "memcreditfromrelevancetoutilityfordecisiontimememoryinlonghorizonwebagents",
+      "identity_keys": [
+        "arxiv:2611.15600",
+        "title:memcreditfromrelevancetoutilityfordecisiontimememoryinlonghorizonwebagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16456",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T02:31:52.278605+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptivefastslowuavnavigationwithscenecomplexityawareness",
+      "identity_keys": [
+        "arxiv:2612.16456",
+        "title:adaptivefastslowuavnavigationwithscenecomplexityawareness"
+      ]
     }
   ]
 }
