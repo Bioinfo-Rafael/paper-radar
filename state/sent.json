@@ -50579,6 +50579,90 @@
         "arxiv:2611.16073",
         "title:agenticcomputationalalgebra"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.17.694956",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-12T17:46:58.104252+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.17.694956",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "trioaihybridtemporalgraphodeandvaemodelingforhighresolutioncellulartrajectoryinferenceinliverinjury",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.17.694956",
+        "title:trioaihybridtemporalgraphodeandvaemodelingforhighresolutioncellulartrajectoryinferenceinliverinjury"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.17549",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T17:47:00.800164+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "talktoactasyntheticmultiturndialoguebenchmarkforhumanintentextractionandactionplanninginrobotics",
+      "identity_keys": [
+        "arxiv:2611.17549",
+        "title:talktoactasyntheticmultiturndialoguebenchmarkforhumanintentextractionandactionplanninginrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16809",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T17:47:01.306058+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fleetclawanllmintegratedcoordinationlayertoincreaseoperatorsituationalawarenessforheterogeneousroboticfleetswithmultimodaldatasources",
+      "identity_keys": [
+        "arxiv:2612.16809",
+        "title:fleetclawanllmintegratedcoordinationlayertoincreaseoperatorsituationalawarenessforheterogeneousroboticfleetswithmultimodaldatasources"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17197",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T17:47:01.759845+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "membraneintelligenceheartqcanddiwerarchitecturelevelhallucinationcontrolthroughdeterministicgovernanceevidencereasoningandauditablelargelanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.17197",
+        "title:membraneintelligenceheartqcanddiwerarchitecturelevelhallucinationcontrolthroughdeterministicgovernanceevidencereasoningandauditablelargelanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.17347",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T17:47:01.958770+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mimmsearchmultiimagevisioncentricbenchmarkformultimodalagenticsearch",
+      "identity_keys": [
+        "arxiv:2612.17347",
+        "title:mimmsearchmultiimagevisioncentricbenchmarkformultimodalagenticsearch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.16973",
+      "category": "frontier",
+      "first_sent_at": "2026-12-12T17:47:02.181917+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reinforcementlearningformemoryawareequivalencecheckingofquantumcircuits",
+      "identity_keys": [
+        "arxiv:2612.16973",
+        "title:reinforcementlearningformemoryawareequivalencecheckingofquantumcircuits"
+      ]
     }
   ]
 }
