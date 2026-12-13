@@ -50832,6 +50832,62 @@
         "arxiv:2611.18859",
         "title:exstillthemostefficientsinglechipprocessorforthenexttoken"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18298",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T20:46:30.713265+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "objectivesaspoliciesvisionlanguagemodelcostprogramsforcontactrichmanipulation",
+      "identity_keys": [
+        "arxiv:2611.18298",
+        "title:objectivesaspoliciesvisionlanguagemodelcostprogramsforcontactrichmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.17821",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T20:46:30.940220+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sceneagentamultiagentframeworkforportablegamescenegeneration",
+      "identity_keys": [
+        "arxiv:2611.17821",
+        "title:sceneagentamultiagentframeworkforportablegamescenegeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18887",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T20:46:31.149066+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wehaveallthecardssecuringagentcardsattheoperationaltrustboundaryoftheagent2agentprotocol",
+      "identity_keys": [
+        "arxiv:2611.18887",
+        "title:wehaveallthecardssecuringagentcardsattheoperationaltrustboundaryoftheagent2agentprotocol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18199",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T20:46:31.516653+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "t2stdataefficientspatiotemporalfoundationmodelsviatemporaldataandknowledgetransfer",
+      "identity_keys": [
+        "arxiv:2611.18199",
+        "title:t2stdataefficientspatiotemporalfoundationmodelsviatemporaldataandknowledgetransfer"
+      ]
     }
   ]
 }
