@@ -50733,6 +50733,35 @@
         "doi:10.1109/lra.2026.3746088",
         "title:hapticsorteraunifiedplanningframeworkforonlineshapeestimationandrealtimeposeinference"
       ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25036022",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T12:43:09.763256+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25036022",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "agenticaiandautonomousmultiagentsystemsfrompassivelanguagemodelstocollaborativeautonomousagents",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25036022",
+        "openalex:w7250210880",
+        "title:agenticaiandautonomousmultiagentsystemsfrompassivelanguagemodelstocollaborativeautonomousagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04759",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T12:43:11.499978+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nostostowardsplacepermanenceininteractiveworldgeneration",
+      "identity_keys": [
+        "arxiv:2612.04759",
+        "title:nostostowardsplacepermanenceininteractiveworldgeneration"
+      ]
     }
   ]
 }
