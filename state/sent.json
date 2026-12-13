@@ -50762,6 +50762,76 @@
         "arxiv:2612.04759",
         "title:nostostowardsplacepermanenceininteractiveworldgeneration"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18176",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T17:02:21.395387+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "esianembodiedselfimprovementflywheelforllmvlaagents",
+      "identity_keys": [
+        "arxiv:2611.18176",
+        "title:esianembodiedselfimprovementflywheelforllmvlaagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.17910",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T17:02:21.906201+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adversariallyattackingsymbolicvocabularyvulnerabilitiesinllmplanners",
+      "identity_keys": [
+        "arxiv:2611.17910",
+        "title:adversariallyattackingsymbolicvocabularyvulnerabilitiesinllmplanners"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18067",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T17:02:22.437872+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agentasajudge",
+      "identity_keys": [
+        "arxiv:2611.18067",
+        "title:agentasajudge"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.17784",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T17:02:22.805954+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "directionormagnitudelearningscalarsovertaskcalibrateddirections",
+      "identity_keys": [
+        "arxiv:2611.17784",
+        "title:directionormagnitudelearningscalarsovertaskcalibrateddirections"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.18859",
+      "category": "frontier",
+      "first_sent_at": "2026-12-13T17:02:23.273842+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "exstillthemostefficientsinglechipprocessorforthenexttoken",
+      "identity_keys": [
+        "arxiv:2611.18859",
+        "title:exstillthemostefficientsinglechipprocessorforthenexttoken"
+      ]
     }
   ]
 }
