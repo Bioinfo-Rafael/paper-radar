@@ -50888,6 +50888,147 @@
         "arxiv:2611.18199",
         "title:t2stdataefficientspatiotemporalfoundationmodelsviatemporaldataandknowledgetransfer"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18908",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T13:35:14.732318+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cnodeacontinuoustimeneuralodetransformerforearlysepsisprediction",
+      "identity_keys": [
+        "arxiv:2612.18908",
+        "title:cnodeacontinuoustimeneuralodetransformerforearlysepsisprediction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18040",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T13:35:14.902394+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningstablevisualtokensforpredictiverobotcontrol",
+      "identity_keys": [
+        "arxiv:2612.18040",
+        "title:learningstablevisualtokensforpredictiverobotcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18943",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T13:35:15.145892+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "qwenimage21ageneralfastandstrongopenimagegenerationfoundationmodel",
+      "identity_keys": [
+        "arxiv:2612.18943",
+        "title:qwenimage21ageneralfastandstrongopenimagegenerationfoundationmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18668",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T13:35:15.457568+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thinkerrsiaselfimprovingagenticharnessforhumanoidrobot",
+      "identity_keys": [
+        "arxiv:2612.18668",
+        "title:thinkerrsiaselfimprovingagenticharnessforhumanoidrobot"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18494",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T13:35:15.818083+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lastiteratecentrallimittheoremsforstochasticextragradientwithvariablestepsizescalinginbilinearsaddlepointoptimization",
+      "identity_keys": [
+        "arxiv:2612.18494",
+        "title:lastiteratecentrallimittheoremsforstochasticextragradientwithvariablestepsizescalinginbilinearsaddlepointoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18769",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T13:35:16.832640+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rsicompassanextensibleframeworkforevaluatingautonomousresearchselfimprovementandrecursiveselfimprovement",
+      "identity_keys": [
+        "arxiv:2612.18769",
+        "title:rsicompassanextensibleframeworkforevaluatingautonomousresearchselfimprovementandrecursiveselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18668",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T13:35:17.322411+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thinkerrsiaselfimprovingagenticharnessforhumanoidrobot",
+      "identity_keys": [
+        "arxiv:2612.18668",
+        "title:thinkerrsiaselfimprovingagenticharnessforhumanoidrobot"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25117182",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T13:35:17.480492+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25117182",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "thefutureofaianddatascienceexploringquantumcomputinggenerativeaiandautonomousknowledgeecosystems",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25117182",
+        "openalex:w7250745156",
+        "title:thefutureofaianddatascienceexploringquantumcomputinggenerativeaiandautonomousknowledgeecosystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18550",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T13:35:17.831768+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "embodichaingenerativesimulationandmodellearningforphysicalai",
+      "identity_keys": [
+        "arxiv:2612.18550",
+        "title:embodichaingenerativesimulationandmodellearningforphysicalai"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18243",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T13:35:18.027264+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "imaginebeyondplanthenextfuturecontextplanningwithlatentworldmodels",
+      "identity_keys": [
+        "arxiv:2612.18243",
+        "title:imaginebeyondplanthenextfuturecontextplanningwithlatentworldmodels"
+      ]
     }
   ]
 }
