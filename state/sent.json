@@ -51029,6 +51029,106 @@
         "arxiv:2612.18243",
         "title:imaginebeyondplanthenextfuturecontextplanningwithlatentworldmodels"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-025-67479-w",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-14T18:30:13.864892+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-025-67479-w",
+      "venue": "Nature communications",
+      "title_key": "phenoprofileradvancingphenotypiclearningforimagebaseddrugdiscovery",
+      "identity_keys": [
+        "doi:10.1038/s41467-025-67479-w",
+        "pubmed:41392045",
+        "title:phenoprofileradvancingphenotypiclearningforimagebaseddrugdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19511",
+      "category": "ml",
+      "first_sent_at": "2026-12-14T18:30:14.635530+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dbhicodualbranchhierarchicalcontrastivelearningformriimageclassification",
+      "identity_keys": [
+        "arxiv:2611.19511",
+        "title:dbhicodualbranchhierarchicalcontrastivelearningformriimageclassification"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19227",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T18:30:15.712788+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cananagentrethinkwhatitknowsselectivescenememoryupdatesinachangingworld",
+      "identity_keys": [
+        "arxiv:2611.19227",
+        "title:cananagentrethinkwhatitknowsselectivescenememoryupdatesinachangingworld"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.19032",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T18:30:16.909309+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "visualthoughtactionmodelgroundingvideofoundationmodelsforgeneralizablerobotmanipulation",
+      "identity_keys": [
+        "arxiv:2612.19032",
+        "title:visualthoughtactionmodelgroundingvideofoundationmodelsforgeneralizablerobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.24455480",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T18:30:17.315374+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.24455480",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "aisecurityandtrustsecuringgenerativeandagenticaisystems",
+      "identity_keys": [
+        "doi:10.5281/zenodo.24455480",
+        "openalex:w7238773785",
+        "title:aisecurityandtrustsecuringgenerativeandagenticaisystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18534",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T18:30:17.478062+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agenticartificialintelligencefordistributedlargemultimodalmodels",
+      "identity_keys": [
+        "arxiv:2612.18534",
+        "title:agenticartificialintelligencefordistributedlargemultimodalmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19359",
+      "category": "frontier",
+      "first_sent_at": "2026-12-14T18:30:17.664719+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "onerunisnotenoughremindingasmallgemma4codingagentofitslastfindingmadenomeasurabledifferenceinapairedtest",
+      "identity_keys": [
+        "arxiv:2611.19359",
+        "title:onerunisnotenoughremindingasmallgemma4codingagentofitslastfindingmadenomeasurabledifferenceinapairedtest"
+      ]
     }
   ]
 }
