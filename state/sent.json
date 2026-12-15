@@ -51213,6 +51213,221 @@
         "arxiv:2612.18688",
         "title:artificialintelligencefordecisionsupportincommandandcontrolsystems"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s42003-026-09758-w",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T06:38:33.866162+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s42003-026-09758-w",
+      "venue": null,
+      "title_key": "generativemodelsofcelldynamicsfromneuralodestoflowmatching",
+      "identity_keys": [
+        "doi:10.1038/s42003-026-09758-w",
+        "pubmed:41760720",
+        "title:generativemodelsofcelldynamicsfromneuralodestoflowmatching"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s44320-026-00213-w",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T06:38:34.124518+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s44320-026-00213-w",
+      "venue": null,
+      "title_key": "dissectingandsteeringcelldynamicsusingspatiallyinformedrnavelocitywithveloagent",
+      "identity_keys": [
+        "doi:10.1038/s44320-026-00213-w",
+        "pubmed:42092184",
+        "title:dissectingandsteeringcelldynamicsusingspatiallyinformedrnavelocitywithveloagent"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.64898/2026.05.23.727175",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T06:38:34.340484+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.05.23.727175",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "atlasapackageformultiomicsinglecelltrajectoryinference",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.05.23.727175",
+        "doi:10.64898/2026.05.23.727175",
+        "title:atlasapackageformultiomicsinglecelltrajectoryinference"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bioinformatics/btag270",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T06:38:34.550748+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bioinformatics/btag270",
+      "venue": null,
+      "title_key": "adependencyawaredeepgenerativemodelforinferringrnavelocityfromspatialtranscriptomics",
+      "identity_keys": [
+        "doi:10.1093/bioinformatics/btag270",
+        "pubmed:42412830",
+        "title:adependencyawaredeepgenerativemodelforinferringrnavelocityfromspatialtranscriptomics"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.64898/2026.04.09.717458",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T06:38:34.712138+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.04.09.717458",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "velotracereconcilesdivergentvelocityandtrajectoryinsinglecelltranscriptomicswithdeepneuralode",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.04.09.717458",
+        "doi:10.64898/2026.04.09.717458",
+        "title:velotracereconcilesdivergentvelocityandtrajectoryinsinglecelltranscriptomicswithdeepneuralode"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22110",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T06:38:35.479659+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "seeattnsimpleeffectiveandefficientattentionforminimaxh3videogeneration",
+      "identity_keys": [
+        "arxiv:2612.22110",
+        "title:seeattnsimpleeffectiveandefficientattentionforminimaxh3videogeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22002",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T06:38:35.669067+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dmriagentanllmdrivenintelligentagentforautomatingcomputationaldiffusionmriworkflows",
+      "identity_keys": [
+        "arxiv:2612.22002",
+        "title:dmriagentanllmdrivenintelligentagentforautomatingcomputationaldiffusionmriworkflows"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21456",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T06:38:35.859411+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pointlutpointconditionedflowmatchingfor3dlutbasedphotorealisticstyletransfer",
+      "identity_keys": [
+        "arxiv:2612.21456",
+        "title:pointlutpointconditionedflowmatchingfor3dlutbasedphotorealisticstyletransfer"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21777",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T06:38:36.421755+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reshapingropephaseofsinkframesforconsistentautoregressivevideogeneration",
+      "identity_keys": [
+        "arxiv:2612.21777",
+        "title:reshapingropephaseofsinkframesforconsistentautoregressivevideogeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21514",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T06:38:36.613077+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ofmafoundationmodelforblackboxoptimization",
+      "identity_keys": [
+        "arxiv:2612.21514",
+        "title:ofmafoundationmodelforblackboxoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21970",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T06:38:37.613924+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "artrladaptivelyrewritingtasksonlineforagenticrl",
+      "identity_keys": [
+        "arxiv:2612.21970",
+        "title:artrladaptivelyrewritingtasksonlineforagenticrl"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21257",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T06:38:37.796228+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "innovatorvlv2amultimodallargelanguagemodelforscientificdiscoveryandindustry",
+      "identity_keys": [
+        "arxiv:2612.21257",
+        "title:innovatorvlv2amultimodallargelanguagemodelforscientificdiscoveryandindustry"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21380",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T06:38:38.162852+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "drivedistillaunifieddistillationframeworkforrealtimeautonomousdrivingwithvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.21380",
+        "title:drivedistillaunifieddistillationframeworkforrealtimeautonomousdrivingwithvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19200",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T06:38:38.525913+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "logtlogicallythinkwithimagesforvisualsearch",
+      "identity_keys": [
+        "arxiv:2611.19200",
+        "title:logtlogicallythinkwithimagesforvisualsearch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19341",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T06:38:38.706921+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "athinkblockisconditioningnotaplan",
+      "identity_keys": [
+        "arxiv:2611.19341",
+        "title:athinkblockisconditioningnotaplan"
+      ]
     }
   ]
 }
