@@ -51129,6 +51129,90 @@
         "arxiv:2611.19359",
         "title:onerunisnotenoughremindingasmallgemma4codingagentofitslastfindingmadenomeasurabledifferenceinapairedtest"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1101/gr.282229.126",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T00:06:19.736080+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1101/gr.282229.126",
+      "venue": "Genome Research",
+      "title_key": "modelingdiseaseassociatedtopologicalevolutionofbrainconnectomesviagraphdiffusionoptimaltransportnetwork",
+      "identity_keys": [
+        "doi:10.1101/gr.282229.126",
+        "title:modelingdiseaseassociatedtopologicalevolutionofbrainconnectomesviagraphdiffusionoptimaltransportnetwork"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19466",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T00:06:20.701042+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "successiveconvexificationinlearnedworldmodelsforsafeofflineplanning",
+      "identity_keys": [
+        "arxiv:2611.19466",
+        "title:successiveconvexificationinlearnedworldmodelsforsafeofflineplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19183",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T00:06:20.884215+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wajepagoalawarepredictivefeedbackactionrefinementforaworldactionmodel",
+      "identity_keys": [
+        "arxiv:2611.19183",
+        "title:wajepagoalawarepredictivefeedbackactionrefinementforaworldactionmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.19038",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T00:06:21.471412+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "archeone3dgroundingany3dobjectinthewild",
+      "identity_keys": [
+        "arxiv:2612.19038",
+        "title:archeone3dgroundingany3dobjectinthewild"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18312",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T00:06:21.948878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptivetirmitigatingtooloveruseintoolintegratedreasoningthroughlatentknowledgeprobing",
+      "identity_keys": [
+        "arxiv:2612.18312",
+        "title:adaptivetirmitigatingtooloveruseintoolintegratedreasoningthroughlatentknowledgeprobing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.18688",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T00:06:22.312068+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "artificialintelligencefordecisionsupportincommandandcontrolsystems",
+      "identity_keys": [
+        "arxiv:2612.18688",
+        "title:artificialintelligencefordecisionsupportincommandandcontrolsystems"
+      ]
     }
   ]
 }
