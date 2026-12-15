@@ -51428,6 +51428,161 @@
         "arxiv:2611.19341",
         "title:athinkblockisconditioningnotaplan"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bioadv/vbaf319",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-15T15:27:15.844851+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bioadv/vbaf319",
+      "venue": "Bioinformatics Advances",
+      "title_key": "beyondsyntheticlethalityinlargescalemetabolicandregulatorynetworkmodelsviageneticminimalinterventionsets",
+      "identity_keys": [
+        "doi:10.1093/bioadv/vbaf319",
+        "title:beyondsyntheticlethalityinlargescalemetabolicandregulatorynetworkmodelsviageneticminimalinterventionsets"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.59275/j.melba.2026-84cc",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T15:27:16.634844+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Machine.Learning.for.Biomedical.Imaging. 2026 (2026)",
+      "title_key": "bayesianvariationaldeeplearningwithstochasticperturbationsandlangevinexpectationmaximizationforunsupervisedimagequalityenhancement",
+      "identity_keys": [
+        "arxiv:2612.22266",
+        "doi:10.59275/j.melba.2026-84cc",
+        "title:bayesianvariationaldeeplearningwithstochasticperturbationsandlangevinexpectationmaximizationforunsupervisedimagequalityenhancement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19768",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T15:27:16.825782+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pisgconstraintalignedsignalamplificationfordiffusionbasedcombinatorialoptimization",
+      "identity_keys": [
+        "arxiv:2611.19768",
+        "title:pisgconstraintalignedsignalamplificationfordiffusionbasedcombinatorialoptimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20307",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T15:27:17.296225+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pocoattnpositioncontentcollaborativesparseattentionforfastandhighfidelityvideogeneration",
+      "identity_keys": [
+        "arxiv:2611.20307",
+        "title:pocoattnpositioncontentcollaborativesparseattentionforfastandhighfidelityvideogeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22580",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T15:27:17.595982+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "utrmarbridgingcontinuousguidanceandlocalcontrolfor5utrdesign",
+      "identity_keys": [
+        "arxiv:2612.22580",
+        "title:utrmarbridgingcontinuousguidanceandlocalcontrolfor5utrdesign"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22256",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T15:27:18.672884+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "amodelagnosticrandomizedlearningframeworkbasedonrandommodelensemble",
+      "identity_keys": [
+        "arxiv:2612.22256",
+        "title:amodelagnosticrandomizedlearningframeworkbasedonrandommodelensemble"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19794",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T15:27:20.110767+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "elicitingresearchtasteinllmsthroughfutureresearchdirectionchoice",
+      "identity_keys": [
+        "arxiv:2611.19794",
+        "title:elicitingresearchtasteinllmsthroughfutureresearchdirectionchoice"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20031",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T15:27:20.489839+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardsagenticscientificdiscoveryindistributedsystems",
+      "identity_keys": [
+        "arxiv:2611.20031",
+        "title:towardsagenticscientificdiscoveryindistributedsystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22006",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T15:27:20.883690+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aworldmodellingaccountoflongtermtheoryofmindinhumansandmachines",
+      "identity_keys": [
+        "arxiv:2612.22006",
+        "title:aworldmodellingaccountoflongtermtheoryofmindinhumansandmachines"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22959",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T15:27:21.368057+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "atomharnessatomiclevelharnessingforefficientagenticrobots",
+      "identity_keys": [
+        "arxiv:2612.22959",
+        "title:atomharnessatomiclevelharnessingforefficientagenticrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22208",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T15:27:21.565519+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "kavlaakinematicsawarevisionlanguageactionmodelforcrossembodimenttransfer",
+      "identity_keys": [
+        "arxiv:2612.22208",
+        "title:kavlaakinematicsawarevisionlanguageactionmodelforcrossembodimenttransfer"
+      ]
     }
   ]
 }
