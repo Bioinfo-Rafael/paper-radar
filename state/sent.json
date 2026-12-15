@@ -51583,6 +51583,20 @@
         "arxiv:2612.22208",
         "title:kavlaakinematicsawarevisionlanguageactionmodelforcrossembodimenttransfer"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3741771",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T19:18:27.096770+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3741771",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "colosseumv2benchmarkinggeneralizationforvisionlanguageactionmodels",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3741771",
+        "title:colosseumv2benchmarkinggeneralizationforvisionlanguageactionmodels"
+      ]
     }
   ]
 }
