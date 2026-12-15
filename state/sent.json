@@ -51597,6 +51597,132 @@
         "doi:10.1109/lra.2026.3741771",
         "title:colosseumv2benchmarkinggeneralizationforvisionlanguageactionmodels"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22716",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T22:42:25.862796+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "solidslotorientedlearningwithinstancedenoisingforvehicleroutingproblems",
+      "identity_keys": [
+        "arxiv:2612.22716",
+        "title:solidslotorientedlearningwithinstancedenoisingforvehicleroutingproblems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21795",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T22:42:26.391328+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "scalinginversedesignwithgraphenergyminimization",
+      "identity_keys": [
+        "arxiv:2612.21795",
+        "title:scalinginversedesignwithgraphenergyminimization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19756",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T22:42:26.636347+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "driftconditionedstructuralreplayforcontinualcardiacultrasoundsegmentation",
+      "identity_keys": [
+        "arxiv:2611.19756",
+        "title:driftconditionedstructuralreplayforcontinualcardiacultrasoundsegmentation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19812",
+      "category": "ml",
+      "first_sent_at": "2026-12-15T22:42:26.815103+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reasoningintheloopantibodyleadoptimizationbyprobingmechanismandmeasurement",
+      "identity_keys": [
+        "arxiv:2611.19812",
+        "title:reasoningintheloopantibodyleadoptimizationbyprobingmechanismandmeasurement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22331",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T22:42:28.099080+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "driftjepadriftawarejointembeddingpredictiveworldmodelsforlonghorizonvisualplanning",
+      "identity_keys": [
+        "arxiv:2612.22331",
+        "title:driftjepadriftawarejointembeddingpredictiveworldmodelsforlonghorizonvisualplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19771",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T22:42:28.301745+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "jepa4rembodiedjepaworldmodelswith4dpointplanning",
+      "identity_keys": [
+        "arxiv:2611.19771",
+        "title:jepa4rembodiedjepaworldmodelswith4dpointplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20107",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T22:42:28.494778+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "safernavigatingtheexplorationexploitationdilemmainworldmodelbasedplanningforautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.20107",
+        "title:safernavigatingtheexplorationexploitationdilemmainworldmodelbasedplanningforautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22083",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T22:42:29.123250+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cananoptimizeragentreplacealearningratesweepadiagnosticstudyofagentintheloopoptimizationforvlaposttraining",
+      "identity_keys": [
+        "arxiv:2612.22083",
+        "title:cananoptimizeragentreplacealearningratesweepadiagnosticstudyofagentintheloopoptimizationforvlaposttraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22954",
+      "category": "frontier",
+      "first_sent_at": "2026-12-15T22:42:29.401194+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dontretrainreframekinematicreanchoringasageometricinterfaceforspatialgeneralizationoffrozenvlas",
+      "identity_keys": [
+        "arxiv:2612.22954",
+        "title:dontretrainreframekinematicreanchoringasageometricinterfaceforspatialgeneralizationoffrozenvlas"
+      ]
     }
   ]
 }
