@@ -52202,6 +52202,118 @@
         "arxiv:2611.19933",
         "title:sagevqaatrainingfreeselfevolvingagenticframeworkwithgroundedevidenceforknowledgebasedvisualquestionanswering"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.1101/2023.04.19.537364",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-16T16:39:26.768642+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.1101/2023.04.19.537364",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "dspinconstructsgeneregulatorynetworkmodelsfrommultiplexedscrnaseqdatarevealingorganizingprinciplesofcellularperturbationresponse",
+      "identity_keys": [
+        "biorxiv:10.1101/2023.04.19.537364",
+        "title:dspinconstructsgeneregulatorynetworkmodelsfrommultiplexedscrnaseqdatarevealingorganizingprinciplesofcellularperturbationresponse"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21925",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T16:39:27.420030+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dneoyourparalleldraftmodelneedsbettertargetfeatureencoding",
+      "identity_keys": [
+        "arxiv:2611.21925",
+        "title:dneoyourparalleldraftmodelneedsbettertargetfeatureencoding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21935",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T16:39:27.863031+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "higherorderinteractionreconstructionviaintegralphysicsinformedneuralnetworks",
+      "identity_keys": [
+        "arxiv:2611.21935",
+        "title:higherorderinteractionreconstructionviaintegralphysicsinformedneuralnetworks"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24873",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T16:39:28.485156+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "memoryenabledaiagentsachievecontinualimprovementinbiomedicalscience",
+      "identity_keys": [
+        "arxiv:2612.24873",
+        "title:memoryenabledaiagentsachievecontinualimprovementinbiomedicalscience"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24874",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T16:39:29.031638+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "resolvingrotationalambiguityinjepaworldmodelswithanisotropicpredictors",
+      "identity_keys": [
+        "arxiv:2612.24874",
+        "title:resolvingrotationalambiguityinjepaworldmodelswithanisotropicpredictors"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21882",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T16:39:29.279656+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wmquantrolloutawareposttrainingquantizationforjepastyleworldmodels",
+      "identity_keys": [
+        "arxiv:2611.21882",
+        "title:wmquantrolloutawareposttrainingquantizationforjepastyleworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24688",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T16:39:30.116110+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thinksteeractandverifyorchestratingintentdrivenrobotsystemsinrealtime",
+      "identity_keys": [
+        "arxiv:2612.24688",
+        "title:thinksteeractandverifyorchestratingintentdrivenrobotsystemsinrealtime"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21791",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T16:39:30.657395+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "regularizedscorecentering",
+      "identity_keys": [
+        "arxiv:2611.21791",
+        "title:regularizedscorecentering"
+      ]
     }
   ]
 }
