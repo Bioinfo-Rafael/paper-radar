@@ -51933,6 +51933,119 @@
         "arxiv:2611.19871",
         "title:interactivestructuredenvironmentscalingforlargelanguagemodelagenticreasoning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.23991",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T09:42:14.217949+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "separatechangesfromdifferencescommonfeaturelearningformultimodalremotesensingchangedetection",
+      "identity_keys": [
+        "arxiv:2612.23991",
+        "title:separatechangesfromdifferencescommonfeaturelearningformultimodalremotesensingchangedetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.23954",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T09:42:15.466115+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "foamrsiduallevelharnessevolutionforagenticcfdsimulationinopenfoam",
+      "identity_keys": [
+        "arxiv:2612.23954",
+        "title:foamrsiduallevelharnessevolutionforagenticcfdsimulationinopenfoam"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24363",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T09:42:15.654891+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "differentiallyprivatelearningwithcorrelatednoisemechanismsanddynamicclipping",
+      "identity_keys": [
+        "arxiv:2612.24363",
+        "title:differentiallyprivatelearningwithcorrelatednoisemechanismsanddynamicclipping"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24319",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T09:42:16.614878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "frompredictiontodiscoverylearningclimateteleconnectionswithgraphguidedstatespacemodels",
+      "identity_keys": [
+        "arxiv:2612.24319",
+        "title:frompredictiontodiscoverylearningclimateteleconnectionswithgraphguidedstatespacemodels"
+      ]
+    },
+    {
+      "canonical_id": "openalex:w7252495797",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T09:42:17.001433+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "biomedicalaiagentefficiencybenchmarkingandimprovementwithtracecoach",
+      "identity_keys": [
+        "openalex:w7252495797",
+        "title:biomedicalaiagentefficiencybenchmarkingandimprovementwithtracecoach"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25182126",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T09:42:17.273337+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25182126",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "aicybersecuritybeyondguardrailsprotectedexecutionauthoritycompromiseresponsivesemiconductorarchitecturesandindependenteffectverificationforautonomousaiagents",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25182126",
+        "openalex:w7251903895",
+        "title:aicybersecuritybeyondguardrailsprotectedexecutionauthoritycompromiseresponsivesemiconductorarchitecturesandindependenteffectverificationforautonomousaiagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20268",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T09:42:17.731064+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gnnbaseddeepreinforcementlearningforcoastalemergencyresponseunderextremewaterlevels",
+      "identity_keys": [
+        "arxiv:2611.20268",
+        "title:gnnbaseddeepreinforcementlearningforcoastalemergencyresponseunderextremewaterlevels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20106",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T09:42:17.952987+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "makingpreemptionproductiveinlongoutputllmserving",
+      "identity_keys": [
+        "arxiv:2611.20106",
+        "title:makingpreemptionproductiveinlongoutputllmserving"
+      ]
     }
   ]
 }
