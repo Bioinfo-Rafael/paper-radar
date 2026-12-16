@@ -52314,6 +52314,76 @@
         "arxiv:2611.21791",
         "title:regularizedscorecentering"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.25140",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T19:32:10.361094+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tourtheworldusinginternetphotos",
+      "identity_keys": [
+        "arxiv:2612.25140",
+        "title:tourtheworldusinginternetphotos"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.23990",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T19:32:10.618375+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "uwevolvefailuredrivenrecursiveevolutionforunderwaterperceptionandcontrol",
+      "identity_keys": [
+        "arxiv:2612.23990",
+        "title:uwevolvefailuredrivenrecursiveevolutionforunderwaterperceptionandcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24587",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T19:32:10.803134+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldmodelsforvisualfusionpersistentsceneestimationundersensordegradation",
+      "identity_keys": [
+        "arxiv:2612.24587",
+        "title:worldmodelsforvisualfusionpersistentsceneestimationundersensordegradation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21879",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T19:32:11.804753+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptivememoryforonlinereinforcementlearningundersparsemodelchanges",
+      "identity_keys": [
+        "arxiv:2611.21879",
+        "title:adaptivememoryforonlinereinforcementlearningundersparsemodelchanges"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21974",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T19:32:11.945157+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondbitwidthdeploymentconstrainedmixedprecisionquantizationformultilingualllminferenceonnvidiablackwell",
+      "identity_keys": [
+        "arxiv:2611.21974",
+        "title:beyondbitwidthdeploymentconstrainedmixedprecisionquantizationformultilingualllminferenceonnvidiablackwell"
+      ]
     }
   ]
 }
