@@ -52132,6 +52132,76 @@
         "doi:10.1016/j.jbi.2026.105075",
         "title:multimodalaiinhealthcarereviewofvisionlanguagefoundationmodelsforrealworldmedicalapplications"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24422",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T14:07:19.352627+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cofaplancompactfactorizedworldmodelsforgenerativevisualplanning",
+      "identity_keys": [
+        "arxiv:2612.24422",
+        "title:cofaplancompactfactorizedworldmodelsforgenerativevisualplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24269",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T14:07:19.702702+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dreamexploitationinworldmodelcontrollersacontrolledstudyofrecurrentandcontinuoustimememoriesoncarracing",
+      "identity_keys": [
+        "arxiv:2612.24269",
+        "title:dreamexploitationinworldmodelcontrollersacontrolledstudyofrecurrentandcontinuoustimememoriesoncarracing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24279",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T14:07:19.967999+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agentguidedensembleplanningnureasoningchallenge20261stplacesolution",
+      "identity_keys": [
+        "arxiv:2612.24279",
+        "title:agentguidedensembleplanningnureasoningchallenge20261stplacesolution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19812",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T14:07:20.295287+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reasoningintheloopantibodyleadoptimizationbyprobingmechanismandmeasurement",
+      "identity_keys": [
+        "arxiv:2611.19812",
+        "title:reasoningintheloopantibodyleadoptimizationbyprobingmechanismandmeasurement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19933",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T14:08:05.564503+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sagevqaatrainingfreeselfevolvingagenticframeworkwithgroundedevidenceforknowledgebasedvisualquestionanswering",
+      "identity_keys": [
+        "arxiv:2611.19933",
+        "title:sagevqaatrainingfreeselfevolvingagenticframeworkwithgroundedevidenceforknowledgebasedvisualquestionanswering"
+      ]
     }
   ]
 }
