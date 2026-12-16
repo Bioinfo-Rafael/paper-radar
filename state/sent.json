@@ -52046,6 +52046,92 @@
         "arxiv:2611.20106",
         "title:makingpreemptionproductiveinlongoutputllmserving"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s12859-026-06764-x",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-16T11:39:03.920433+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s12859-026-06764-x",
+      "venue": "BMC bioinformatics",
+      "title_key": "externalbiologicalvalidationoffoundationmodelgeneregulatorynetworksperturbationbridgingchipseqbindingsupportandessentialgeneagreement",
+      "identity_keys": [
+        "doi:10.1186/s12859-026-06764-x",
+        "pubmed:43193895",
+        "title:externalbiologicalvalidationoffoundationmodelgeneregulatorynetworksperturbationbridgingchipseqbindingsupportandessentialgeneagreement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19803",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T11:39:04.936679+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pros4dmodelingevolving4dworldsinlatentspacefordynamicspatialreasoning",
+      "identity_keys": [
+        "arxiv:2611.19803",
+        "title:pros4dmodelingevolving4dworldsinlatentspacefordynamicspatialreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24470",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T11:39:05.328154+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "knowingwheretogogeneralizingmobilemanipulationtounseenenvironmentsfromasinglevideo",
+      "identity_keys": [
+        "arxiv:2612.24470",
+        "title:knowingwheretogogeneralizingmobilemanipulationtounseenenvironmentsfromasinglevideo"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24820",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T11:39:05.598433+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "smokebeforefiresequentialvlafailuredetectionfortimelyrobotuseagentintervention",
+      "identity_keys": [
+        "arxiv:2612.24820",
+        "title:smokebeforefiresequentialvlafailuredetectionfortimelyrobotuseagentintervention"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24736",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T11:39:05.972270+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "leveraginglifelonglearningforautomatedvehicleswithbiologicalintelligenceparadigmandvalidationinmotionforecasting",
+      "identity_keys": [
+        "arxiv:2612.24736",
+        "title:leveraginglifelonglearningforautomatedvehicleswithbiologicalintelligenceparadigmandvalidationinmotionforecasting"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.jbi.2026.105075",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T11:39:06.110392+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "2026 Sep:181:105075",
+      "title_key": "multimodalaiinhealthcarereviewofvisionlanguagefoundationmodelsforrealworldmedicalapplications",
+      "identity_keys": [
+        "arxiv:2611.19958",
+        "doi:10.1016/j.jbi.2026.105075",
+        "title:multimodalaiinhealthcarereviewofvisionlanguagefoundationmodelsforrealworldmedicalapplications"
+      ]
     }
   ]
 }
