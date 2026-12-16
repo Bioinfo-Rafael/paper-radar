@@ -51723,6 +51723,76 @@
         "arxiv:2612.22954",
         "title:dontretrainreframekinematicreanchoringasageometricinterfaceforspatialgeneralizationoffrozenvlas"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21930",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T01:57:46.613669+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "inspatior2s2ranopensourcerealtosimtorealsystemforlearningrobotmanipulationfromsimulation",
+      "identity_keys": [
+        "arxiv:2612.21930",
+        "title:inspatior2s2ranopensourcerealtosimtorealsystemforlearningrobotmanipulationfromsimulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.22322",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T01:57:46.780512+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "planningfromimitationslowfeaturesandonpolicydataforjepaworldmodels",
+      "identity_keys": [
+        "arxiv:2612.22322",
+        "title:planningfromimitationslowfeaturesandonpolicydataforjepaworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19822",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T01:57:47.016149+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thefliptestvideoworldmodelsfailtolearntheworldstate",
+      "identity_keys": [
+        "arxiv:2611.19822",
+        "title:thefliptestvideoworldmodelsfailtolearntheworldstate"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19796",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T01:57:47.421480+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thesenseparadigmforworldmodels",
+      "identity_keys": [
+        "arxiv:2611.19796",
+        "title:thesenseparadigmforworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.21875",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T01:57:47.819205+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "itersimrethinkingtrainingsimulationintheagentera",
+      "identity_keys": [
+        "arxiv:2612.21875",
+        "title:itersimrethinkingtrainingsimulationintheagentera"
+      ]
     }
   ]
 }
