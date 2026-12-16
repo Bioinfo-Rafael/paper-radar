@@ -51793,6 +51793,146 @@
         "arxiv:2612.21875",
         "title:itersimrethinkingtrainingsimulationintheagentera"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.23806",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T04:29:42.010239+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaelfadaptivesamplingforefficientembeddedlanguageflowsviaconvergenceawareearlystoppingandhatx0decoding",
+      "identity_keys": [
+        "arxiv:2612.23806",
+        "title:adaelfadaptivesamplingforefficientembeddedlanguageflowsviaconvergenceawareearlystoppingandhatx0decoding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24557",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T04:29:42.149644+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gamenhancerefficientdiffusionbasedcontinuousspacetimevideosuperresolutionwithcontentadaptivegaussianmodeling",
+      "identity_keys": [
+        "arxiv:2612.24557",
+        "title:gamenhancerefficientdiffusionbasedcontinuousspacetimevideosuperresolutionwithcontentadaptivegaussianmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24030",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T04:29:42.796242+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "haveahierarchicalandfinegrainedevaluationframeworkfortexttoaudiovisualgeneration",
+      "identity_keys": [
+        "arxiv:2612.24030",
+        "title:haveahierarchicalandfinegrainedevaluationframeworkfortexttoaudiovisualgeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.23803",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T04:29:42.921654+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "instancewiseaccelerationoftheheavyballmethodvianegativegradientnormregularization",
+      "identity_keys": [
+        "arxiv:2612.23803",
+        "title:instancewiseaccelerationoftheheavyballmethodvianegativegradientnormregularization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24108",
+      "category": "ml",
+      "first_sent_at": "2026-12-16T04:29:43.087138+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "regularizedmeanfieldoptimizationproblemsaconditionalgradientapproachintheflatgeometry",
+      "identity_keys": [
+        "arxiv:2612.24108",
+        "title:regularizedmeanfieldoptimizationproblemsaconditionalgradientapproachintheflatgeometry"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24283",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T04:29:43.528906+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "orderbenchaunifiedbenchmarkfortemporalandcausalreasoningacrossmultimodalworldmodelandembodiedaisystems",
+      "identity_keys": [
+        "arxiv:2612.24283",
+        "title:orderbenchaunifiedbenchmarkfortemporalandcausalreasoningacrossmultimodalworldmodelandembodiedaisystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24579",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T04:29:43.947534+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "phasehistoryawareperceptionformemorydependentrobotmanipulation",
+      "identity_keys": [
+        "arxiv:2612.24579",
+        "title:phasehistoryawareperceptionformemorydependentrobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24612",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T04:29:44.100786+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "chimeracompacthybridintelligenceforpreciselonghorizonroboticassembly",
+      "identity_keys": [
+        "arxiv:2612.24612",
+        "title:chimeracompacthybridintelligenceforpreciselonghorizonroboticassembly"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20273",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T04:29:44.217008+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dexformer20towardsacrossembodimentfoundationpolicyfordexterousgrasping",
+      "identity_keys": [
+        "arxiv:2611.20273",
+        "title:dexformer20towardsacrossembodimentfoundationpolicyfordexterousgrasping"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.19871",
+      "category": "frontier",
+      "first_sent_at": "2026-12-16T04:30:29.618412+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "interactivestructuredenvironmentscalingforlargelanguagemodelagenticreasoning",
+      "identity_keys": [
+        "arxiv:2611.19871",
+        "title:interactivestructuredenvironmentscalingforlargelanguagemodelagenticreasoning"
+      ]
     }
   ]
 }
