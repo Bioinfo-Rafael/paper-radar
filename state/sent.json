@@ -52651,6 +52651,133 @@
         "arxiv:2611.20936",
         "title:reaccesslookoncestayfocusedwithefficienttesttimememory"
       ]
+    },
+    {
+      "canonical_id": "doi:10.21203/rs.3.rs-12018687/v1",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-17T15:58:54.384728+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.21203/rs.3.rs-12018687/v1",
+      "venue": "Research square",
+      "title_key": "scmavericsasnakemakeframeworkforintegratingandanalyzinglargesinglenucleimultiomedatasets",
+      "identity_keys": [
+        "doi:10.21203/rs.3.rs-12018687/v1",
+        "pubmed:43200875",
+        "title:scmavericsasnakemakeframeworkforintegratingandanalyzinglargesinglenucleimultiomedatasets"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28107",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T15:58:54.800563+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cyclicdiscretediffusionanovelmulticlasssegmentationrefinementtechnique",
+      "identity_keys": [
+        "arxiv:2611.28107",
+        "title:cyclicdiscretediffusionanovelmulticlasssegmentationrefinementtechnique"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.22903",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T15:58:54.935877+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "brepagraphbasedbreppretrainingforunifiedcadunderstandingandgeneration",
+      "identity_keys": [
+        "arxiv:2611.22903",
+        "title:brepagraphbasedbreppretrainingforunifiedcadunderstandingandgeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.33200",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T15:58:55.385292+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptiveattentionroutingmultimodalexpertgraphneuralnetworkfordrugdruginteractionprediction",
+      "identity_keys": [
+        "arxiv:2611.33200",
+        "title:adaptiveattentionroutingmultimodalexpertgraphneuralnetworkfordrugdruginteractionprediction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23620",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T15:58:56.150326+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "howuncertainismyactionselfcorrectingvisualplanningwithfrozenworldmodels",
+      "identity_keys": [
+        "arxiv:2611.23620",
+        "title:howuncertainismyactionselfcorrectingvisualplanningwithfrozenworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.22761",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T15:58:56.381952+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "networkexposedconfigurationattacksonllmcontrolledsocialrobots",
+      "identity_keys": [
+        "arxiv:2611.22761",
+        "title:networkexposedconfigurationattacksonllmcontrolledsocialrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23070",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T15:58:56.541781+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pairbringinghouseholdrobotsintothesmarthome",
+      "identity_keys": [
+        "arxiv:2611.23070",
+        "title:pairbringinghouseholdrobotsintothesmarthome"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.22981",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T15:58:56.698643+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spikwmefficientendtoendspikingworldmodelingforvisualplanning",
+      "identity_keys": [
+        "arxiv:2611.22981",
+        "title:spikwmefficientendtoendspikingworldmodelingforvisualplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23578",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T15:58:57.008011+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dockdualstreaminspiredselfsupervisedobjectcentricrepresentationsgroundedinrobotkinematics",
+      "identity_keys": [
+        "arxiv:2611.23578",
+        "title:dockdualstreaminspiredselfsupervisedobjectcentricrepresentationsgroundedinrobotkinematics"
+      ]
     }
   ]
 }
