@@ -52454,6 +52454,91 @@
         "arxiv:2611.21608",
         "title:latentlatticelanguagemodels"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.crmeth.2026.101696",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-17T05:35:02.520602+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.crmeth.2026.101696",
+      "venue": "Cell reports methods",
+      "title_key": "avirtualcellenginefordissectingdynamicgeneregulatorynetworkandinsilicoperturbation",
+      "identity_keys": [
+        "doi:10.1016/j.crmeth.2026.101696",
+        "pubmed:43198529",
+        "title:avirtualcellenginefordissectingdynamicgeneregulatorynetworkandinsilicoperturbation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26477",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T05:35:03.361684+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "inertialjepaefficientobjectcentricworldmodelingbasedoninertialresiduals",
+      "identity_keys": [
+        "arxiv:2612.26477",
+        "title:inertialjepaefficientobjectcentricworldmodelingbasedoninertialresiduals"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26579",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T05:35:03.541283+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "samplingbasedmodelpredictivecontroloverlatentworldmodelsforinteractionawareplanning",
+      "identity_keys": [
+        "arxiv:2612.26579",
+        "title:samplingbasedmodelpredictivecontroloverlatentworldmodelsforinteractionawareplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26742",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T05:35:04.486918+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "canastraguideavlatosolverobommeaselfevolvingharnessformemorydependentmanipulation",
+      "identity_keys": [
+        "arxiv:2612.26742",
+        "title:canastraguideavlatosolverobommeaselfevolvingharnessformemorydependentmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21485",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T05:35:04.927669+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lostinthehallwaybenchmarkingpersistentspatialmemoryacrossrevisits",
+      "identity_keys": [
+        "arxiv:2611.21485",
+        "title:lostinthehallwaybenchmarkingpersistentspatialmemoryacrossrevisits"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21598",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T05:35:05.210740+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mitigatingcatastrophicforgettingwithphysicsindexedspecialistmemorytheevolutionaryneuroplasticagent",
+      "identity_keys": [
+        "arxiv:2611.21598",
+        "title:mitigatingcatastrophicforgettingwithphysicsindexedspecialistmemorytheevolutionaryneuroplasticagent"
+      ]
     }
   ]
 }
