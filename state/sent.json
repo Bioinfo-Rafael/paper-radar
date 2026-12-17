@@ -52384,6 +52384,76 @@
         "arxiv:2611.21974",
         "title:beyondbitwidthdeploymentconstrainedmixedprecisionquantizationformultilingualllminferenceonnvidiablackwell"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s42256-026-01350-5",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T02:03:08.024972+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s42256-026-01350-5",
+      "venue": "Nature Machine Intelligence",
+      "title_key": "cumulativeagenticskillcreationthroughautonomousdevelopmentandevolution",
+      "identity_keys": [
+        "doi:10.1038/s42256-026-01350-5",
+        "title:cumulativeagenticskillcreationthroughautonomousdevelopmentandevolution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24687",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T02:03:08.187584+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "breakingtheorchestrationmonoculturetraininggeneralizablellmagentsviamultiorchestrationrl",
+      "identity_keys": [
+        "arxiv:2612.24687",
+        "title:breakingtheorchestrationmonoculturetraininggeneralizablellmagentsviamultiorchestrationrl"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.24136",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T02:03:08.342489+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reasoninggeometryguidesagenticreinforcementlearning",
+      "identity_keys": [
+        "arxiv:2612.24136",
+        "title:reasoninggeometryguidesagenticreinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21924",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T02:03:08.553388+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "griddriveronboardbevbasedlanguageplanningandreasoning",
+      "identity_keys": [
+        "arxiv:2611.21924",
+        "title:griddriveronboardbevbasedlanguageplanningandreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.21608",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T02:03:08.716544+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "latentlatticelanguagemodels",
+      "identity_keys": [
+        "arxiv:2611.21608",
+        "title:latentlatticelanguagemodels"
+      ]
     }
   ]
 }
