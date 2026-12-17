@@ -52539,6 +52539,118 @@
         "arxiv:2611.21598",
         "title:mitigatingcatastrophicforgettingwithphysicsindexedspecialistmemorytheevolutionaryneuroplasticagent"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26137",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T09:28:25.380722+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tidecachetrainingfreekvcachingforinsertiondeletioneditingindiffusionlanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.26137",
+        "title:tidecachetrainingfreekvcachingforinsertiondeletioneditingindiffusionlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26899",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T09:28:25.588699+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fastblockdiffusiontrainingviamultimaskcontextsharing",
+      "identity_keys": [
+        "arxiv:2612.26899",
+        "title:fastblockdiffusiontrainingviamultimaskcontextsharing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26913",
+      "category": "ml",
+      "first_sent_at": "2026-12-17T09:28:26.074875+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learnyourgeometrycamerageometryawaremultiviewtransformersforviewrobustrobotimitationpolicies",
+      "identity_keys": [
+        "arxiv:2612.26913",
+        "title:learnyourgeometrycamerageometryawaremultiviewtransformersforviewrobustrobotimitationpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.27063",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T09:28:27.129767+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "developingairesearchsystemsthroughscientificdiscoverythecosmologicalwavefunctionasalaboratory",
+      "identity_keys": [
+        "arxiv:2612.27063",
+        "title:developingairesearchsystemsthroughscientificdiscoverythecosmologicalwavefunctionasalaboratory"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26213",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T09:28:27.595351+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "digitalworldmodelsforesightoncloudbylearningthephysicsofinfrastructure",
+      "identity_keys": [
+        "arxiv:2612.26213",
+        "title:digitalworldmodelsforesightoncloudbylearningthephysicsofinfrastructure"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.27115",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T09:28:29.262324+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mindandhandunifyingvisualimaginationandtooluseforvisualreasoning",
+      "identity_keys": [
+        "arxiv:2612.27115",
+        "title:mindandhandunifyingvisualimaginationandtooluseforvisualreasoning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tro.2026.3726670",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T09:28:29.559952+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tro.2026.3726670",
+      "venue": "IEEE Transactions on Robotics",
+      "title_key": "temporalcascadingofplanningandcontrolforquadrotormpc",
+      "identity_keys": [
+        "doi:10.1109/tro.2026.3726670",
+        "title:temporalcascadingofplanningandcontrolforquadrotormpc"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.20936",
+      "category": "frontier",
+      "first_sent_at": "2026-12-17T09:28:29.939456+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reaccesslookoncestayfocusedwithefficienttesttimememory",
+      "identity_keys": [
+        "arxiv:2611.20936",
+        "title:reaccesslookoncestayfocusedwithefficienttesttimememory"
+      ]
     }
   ]
 }
