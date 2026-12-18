@@ -53017,6 +53017,90 @@
         "arxiv:2611.23106",
         "title:naturallanguageprogrammingrethinkinglanguagememoryandcognitionintheeraofgenerativeai"
       ]
+    },
+    {
+      "canonical_id": "pubmed:43208266",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-18T12:08:34.320918+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "Transactions on machine learning research",
+      "title_key": "largescaleempiricalbayesiancausaldiscoveryusingtotaleffectestimatesfrominterventiondata",
+      "identity_keys": [
+        "pubmed:43208266",
+        "title:largescaleempiricalbayesiancausaldiscoveryusingtotaleffectestimatesfrominterventiondata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28519",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T12:08:35.046048+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cowmbudgetadaptivelatentplanningwithactioncoherentworldmodel",
+      "identity_keys": [
+        "arxiv:2612.28519",
+        "title:cowmbudgetadaptivelatentplanningwithactioncoherentworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28582",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T12:08:35.304142+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "decoupledlatentdynamicsforreconstructionfreeworldmodels",
+      "identity_keys": [
+        "arxiv:2612.28582",
+        "title:decoupledlatentdynamicsforreconstructionfreeworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28941",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T12:08:35.512951+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lotusteabenchbenchmarkinginteractioninducedstatememoryinvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2612.28941",
+        "title:lotusteabenchbenchmarkinginteractioninducedstatememoryinvideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.22878",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T12:08:36.096516+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "obpfroutcomebalancedppoandpolicyinducedflowrectificationforflowbasedvlapolicies",
+      "identity_keys": [
+        "arxiv:2611.22878",
+        "title:obpfroutcomebalancedppoandpolicyinducedflowrectificationforflowbasedvlapolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23010",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T12:08:36.580637+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physscopeagenticmultimodalphysicsreasoningwithgroundedvisualmemory",
+      "identity_keys": [
+        "arxiv:2611.23010",
+        "title:physscopeagenticmultimodalphysicsreasoningwithgroundedvisualmemory"
+      ]
     }
   ]
 }
