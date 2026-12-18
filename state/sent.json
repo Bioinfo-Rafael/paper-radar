@@ -53101,6 +53101,104 @@
         "arxiv:2611.23010",
         "title:physscopeagenticmultimodalphysicsreasoningwithgroundedvisualmemory"
       ]
+    },
+    {
+      "canonical_id": "doi:10.3390/biology15010062",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-18T15:51:20.145925+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.3390/biology15010062",
+      "venue": "Biology",
+      "title_key": "lazynetinterpretableodemodelingofsparsecrisprsinglecellscreensrevealsnewbiologicalinsights",
+      "identity_keys": [
+        "doi:10.3390/biology15010062",
+        "title:lazynetinterpretableodemodelingofsparsecrisprsinglecellscreensrevealsnewbiologicalinsights"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.23.696316",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-18T15:51:20.610001+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.23.696316",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "acomputationalpipelineforglioblastomavaccinedevelopmentintegratingnovelomicsdrivenoip5targetdiscoverytocreateadeeplearningbasedimmunogenicityframeworkforpersonalizedimmunotherapy",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.23.696316",
+        "title:acomputationalpipelineforglioblastomavaccinedevelopmentintegratingnovelomicsdrivenoip5targetdiscoverytocreateadeeplearningbasedimmunogenicityframeworkforpersonalizedimmunotherapy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.25214",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T15:51:21.707935+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "steeringautomatedscientificdiscoveryviaauditedepistemicexploration",
+      "identity_keys": [
+        "arxiv:2611.25214",
+        "title:steeringautomatedscientificdiscoveryviaauditedepistemicexploration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.25251",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T15:51:22.166039+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wevoworldmodelenabledvlaoptimizationforwholebodylocomanipulation",
+      "identity_keys": [
+        "arxiv:2611.25251",
+        "title:wevoworldmodelenabledvlaoptimizationforwholebodylocomanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29441",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T15:51:22.485227+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "meowmmultiviewefficiencyorientedworldmodelforbetterzeroshotroboticplanning",
+      "identity_keys": [
+        "arxiv:2612.29441",
+        "title:meowmmultiviewefficiencyorientedworldmodelforbetterzeroshotroboticplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28983",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T15:51:22.656741+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pelicansim20aunifiedworldmodelsimulatorforopenworldembodiedinteraction",
+      "identity_keys": [
+        "arxiv:2612.28983",
+        "title:pelicansim20aunifiedworldmodelsimulatorforopenworldembodiedinteraction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28804",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T15:51:22.842020+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spikewamspikingworldactionmodelforefficientclosedloopplanning",
+      "identity_keys": [
+        "arxiv:2612.28804",
+        "title:spikewamspikingworldactionmodelforefficientclosedloopplanning"
+      ]
     }
   ]
 }
