@@ -52863,6 +52863,90 @@
         "arxiv:2611.23045",
         "title:forecastgymalivecontrolledandreplayablebenchmarkforforecastingagents"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.16.774672",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-18T04:54:05.521512+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.16.774672",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "learningcellularstatedynamicsthroughstructuredperturbationoperators",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.16.774672",
+        "title:learningcellularstatedynamicsthroughstructuredperturbationoperators"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23476",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T04:54:07.396436+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "guardstabilizingrecursiveselfimprovementwithregretguidance",
+      "identity_keys": [
+        "arxiv:2611.23476",
+        "title:guardstabilizingrecursiveselfimprovementwithregretguidance"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.aee2921",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T04:54:08.089158+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.aee2921",
+      "venue": "Science Robotics",
+      "title_key": "physicalaiisenabledbymechanicalhardware",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.aee2921",
+        "title:physicalaiisenabledbymechanicalhardware"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.patcog.2026.114060",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T04:54:08.558799+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1016/j.patcog.2026.114060",
+      "venue": "Pattern Recognition",
+      "title_key": "implicitchainofthoughtreasoningviataskawarelatentmotionfortransferablevla",
+      "identity_keys": [
+        "doi:10.1016/j.patcog.2026.114060",
+        "title:implicitchainofthoughtreasoningviataskawarelatentmotionfortransferablevla"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tro.2025.3548528",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T04:54:08.967269+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tro.2025.3548528",
+      "venue": "IEEE Transactions on Robotics",
+      "title_key": "inspectionplanningunderexecutionuncertainty",
+      "identity_keys": [
+        "doi:10.1109/tro.2025.3548528",
+        "title:inspectionplanningunderexecutionuncertainty"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23564",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T04:54:09.273476+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lproppropagatinglatentuncertaintythroughevidenceconditionedbeliefrevisioninllmagents",
+      "identity_keys": [
+        "arxiv:2611.23564",
+        "title:lproppropagatinglatentuncertaintythroughevidenceconditionedbeliefrevisioninllmagents"
+      ]
     }
   ]
 }
