@@ -52778,6 +52778,91 @@
         "arxiv:2611.23578",
         "title:dockdualstreaminspiredselfsupervisedobjectcentricrepresentationsgroundedinrobotkinematics"
       ]
+    },
+    {
+      "canonical_id": "doi:10.3389/fimmu.2026.2013001",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-18T00:19:53.147899+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.3389/fimmu.2026.2013001",
+      "venue": "Frontiers in immunology",
+      "title_key": "immunemediatedvascularremodelinginintracranialaneurysmsinsightsfromcrossancestrymultiomics",
+      "identity_keys": [
+        "doi:10.3389/fimmu.2026.2013001",
+        "pubmed:43201743",
+        "title:immunemediatedvascularremodelinginintracranialaneurysmsinsightsfromcrossancestrymultiomics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23067",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T00:19:54.010286+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "valuesshapewhatselfimprovingcodingagentsbuild",
+      "identity_keys": [
+        "arxiv:2611.23067",
+        "title:valuesshapewhatselfimprovingcodingagentsbuild"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26362",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T00:19:54.344732+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "eventgatehandobjectinteractionweightedeventgatingforproactiveroboticassistance",
+      "identity_keys": [
+        "arxiv:2612.26362",
+        "title:eventgatehandobjectinteractionweightedeventgatingforproactiveroboticassistance"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26279",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T00:19:55.426468+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anatomyinthelooppriorguidedmultiagentvisionlanguagereasoningforcomplexpancreasandincidentalcystassessmentonmri",
+      "identity_keys": [
+        "arxiv:2612.26279",
+        "title:anatomyinthelooppriorguidedmultiagentvisionlanguagereasoningforcomplexpancreasandincidentalcystassessmentonmri"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.26268",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T00:19:55.717104+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "eviloomquerytimeevidenceweavingfrommultimodalmemory",
+      "identity_keys": [
+        "arxiv:2612.26268",
+        "title:eviloomquerytimeevidenceweavingfrommultimodalmemory"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23045",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T00:19:55.866185+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "forecastgymalivecontrolledandreplayablebenchmarkforforecastingagents",
+      "identity_keys": [
+        "arxiv:2611.23045",
+        "title:forecastgymalivecontrolledandreplayablebenchmarkforforecastingagents"
+      ]
     }
   ]
 }
