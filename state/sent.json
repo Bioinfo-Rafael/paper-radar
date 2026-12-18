@@ -52947,6 +52947,76 @@
         "arxiv:2611.23564",
         "title:lproppropagatinglatentuncertaintythroughevidenceconditionedbeliefrevisioninllmagents"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28879",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T09:23:26.542103+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nativerualearningtouserobotsbeyondactionpolicies",
+      "identity_keys": [
+        "arxiv:2612.28879",
+        "title:nativerualearningtouserobotsbeyondactionpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28528",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T09:23:26.734253+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "a2jepafromcontinuationtoconsequenceslearningactiondynamicsinjepaworldmodels",
+      "identity_keys": [
+        "arxiv:2612.28528",
+        "title:a2jepafromcontinuationtoconsequenceslearningactiondynamicsinjepaworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.22691",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T09:23:26.975602+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "makingtheworldreactrealisticallyaclosedloopinteractiveworldmodelforautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.22691",
+        "title:makingtheworldreactrealisticallyaclosedloopinteractiveworldmodelforautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29351",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T09:23:27.714189+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "egocraftarecipeforturninghumanexperienceintorobotskills",
+      "identity_keys": [
+        "arxiv:2612.29351",
+        "title:egocraftarecipeforturninghumanexperienceintorobotskills"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.23106",
+      "category": "frontier",
+      "first_sent_at": "2026-12-18T09:23:28.104338+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "naturallanguageprogrammingrethinkinglanguagememoryandcognitionintheeraofgenerativeai",
+      "identity_keys": [
+        "arxiv:2611.23106",
+        "title:naturallanguageprogrammingrethinkinglanguagememoryandcognitionintheeraofgenerativeai"
+      ]
     }
   ]
 }
