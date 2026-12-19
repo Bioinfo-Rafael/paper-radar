@@ -53592,6 +53592,90 @@
         "arxiv:2611.24443",
         "title:nativesegnativevisionlanguagesegmentationof3dcomputedtomographyviaspatialvisualtokensandverifiedlocalzoom"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.22.768440",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-19T23:45:57.751566+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.22.768440",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "multiomicscausaldeeplearningrevealsregulatorystructurewhileinterventionsrefineperturbationpredictions",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.22.768440",
+        "title:multiomicscausaldeeplearningrevealsregulatorystructurewhileinterventionsrefineperturbationpredictions"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26706",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T23:45:59.023738+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "latentspaceplanningwithsequentialmontecarlo",
+      "identity_keys": [
+        "arxiv:2611.26706",
+        "title:latentspaceplanningwithsequentialmontecarlo"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26825",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T23:45:59.182197+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "skilljepalearningplanneralignedactionspacesforworldmodels",
+      "identity_keys": [
+        "arxiv:2611.26825",
+        "title:skilljepalearningplanneralignedactionspacesforworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26745",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T23:45:59.601704+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "momentmemmemorizingkeymomentsforrobotmanipulation",
+      "identity_keys": [
+        "arxiv:2611.26745",
+        "title:momentmemmemorizingkeymomentsforrobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26744",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T23:45:59.774365+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "forthgroundingtactilevlaexecutionviaforwardonlyproxycontrolpairing",
+      "identity_keys": [
+        "arxiv:2611.26744",
+        "title:forthgroundingtactilevlaexecutionviaforwardonlyproxycontrolpairing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26807",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T23:46:00.626073+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nitrogenobservationsontheactiondynamicsvisualinstructionfollowingandspatialexploration",
+      "identity_keys": [
+        "arxiv:2611.26807",
+        "title:nitrogenobservationsontheactiondynamicsvisualinstructionfollowingandspatialexploration"
+      ]
     }
   ]
 }
