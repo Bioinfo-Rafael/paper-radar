@@ -53367,6 +53367,76 @@
         "arxiv:2612.29148",
         "title:clintracebenchmarkingclinicalreasoningasevidenceaccumulates"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29267",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T08:56:40.853414+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mabpttscalingmultiagentreinforcementlearningwithdifferentiableworldmodels",
+      "identity_keys": [
+        "arxiv:2612.29267",
+        "title:mabpttscalingmultiagentreinforcementlearningwithdifferentiableworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24940",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T08:56:41.110808+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "zsightunifyingvisionlanguageactionandlatentworldmodeling",
+      "identity_keys": [
+        "arxiv:2611.24940",
+        "title:zsightunifyingvisionlanguageactionandlatentworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28717",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T08:56:41.932047+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mitigatingearlyturncreditfailureinagenticrlviarolloutfreereattribution",
+      "identity_keys": [
+        "arxiv:2612.28717",
+        "title:mitigatingearlyturncreditfailureinagenticrlviarolloutfreereattribution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28975",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T08:56:42.166251+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nearoptimalpaclearningforlowrankmdps",
+      "identity_keys": [
+        "arxiv:2612.28975",
+        "title:nearoptimalpaclearningforlowrankmdps"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24565",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T08:56:42.299389+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondappearanceevidenceguidedprogrammatic3dscenereconstructionwithagenticlightingreasoning",
+      "identity_keys": [
+        "arxiv:2611.24565",
+        "title:beyondappearanceevidenceguidedprogrammatic3dscenereconstructionwithagenticlightingreasoning"
+      ]
     }
   ]
 }
