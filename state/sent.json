@@ -53199,6 +53199,90 @@
         "arxiv:2612.28804",
         "title:spikewamspikingworldactionmodelforefficientclosedloopplanning"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.17.775012",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-19T00:17:05.337266+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.17.775012",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "probabilisticinferenceofhighmagnificationsinglecellimagesforliquidbiopsymicroscopywithgenerativeconditionalflowmatching",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.17.775012",
+        "title:probabilisticinferenceofhighmagnificationsinglecellimagesforliquidbiopsymicroscopywithgenerativeconditionalflowmatching"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.25134",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T00:17:06.080170+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gemsgenerationandexperiencememoryforsubgoalguidedlonghorizonworldmodelplanning",
+      "identity_keys": [
+        "arxiv:2611.25134",
+        "title:gemsgenerationandexperiencememoryforsubgoalguidedlonghorizonworldmodelplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24229",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T00:17:06.221516+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "probeshareprobingafewsharingacrossmanyforfastworldmodelplanning",
+      "identity_keys": [
+        "arxiv:2611.24229",
+        "title:probeshareprobingafewsharingacrossmanyforfastworldmodelplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.27404",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T00:17:06.540786+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cookebeyondsolotaskstowardshumanrobotcollaborationinlonghorizonkitchentasks",
+      "identity_keys": [
+        "arxiv:2612.27404",
+        "title:cookebeyondsolotaskstowardshumanrobotcollaborationinlonghorizonkitchentasks"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29342",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T00:17:06.673176+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "swiftwamrollingmultihorizonlatentworldactionmodelsfromscratchforrealtimemanipulation",
+      "identity_keys": [
+        "arxiv:2612.29342",
+        "title:swiftwamrollingmultihorizonlatentworldactionmodelsfromscratchforrealtimemanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28943",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T00:17:52.235765+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "codeweavecodedrivendatasynthesisforinterleavedreasoninginunifiedmultimodalmodels",
+      "identity_keys": [
+        "arxiv:2612.28943",
+        "title:codeweavecodedrivendatasynthesisforinterleavedreasoninginunifiedmultimodalmodels"
+      ]
     }
   ]
 }
