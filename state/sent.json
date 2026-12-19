@@ -53522,6 +53522,76 @@
         "arxiv:2611.24373",
         "title:canopykvrememberbeyondthecropforfastactivevisualreasoning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28897",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T15:01:51.210086+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "uxjepadensefeaturesandworldmodelingforvariablerateuserwebsessions",
+      "identity_keys": [
+        "arxiv:2612.28897",
+        "title:uxjepadensefeaturesandworldmodelingforvariablerateuserwebsessions"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24384",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T15:01:51.549809+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "enhancingactivelearningperformancewithinitialdataselectionbasedonfoundationmodels",
+      "identity_keys": [
+        "arxiv:2611.24384",
+        "title:enhancingactivelearningperformancewithinitialdataselectionbasedonfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24455",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T15:01:52.118061+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "homewardnoplacelikethetrainingview",
+      "identity_keys": [
+        "arxiv:2611.24455",
+        "title:homewardnoplacelikethetrainingview"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24719",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T15:01:53.139800+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "driftdetachablereasoningforruntimeflexibleandefficientendtoenddriving",
+      "identity_keys": [
+        "arxiv:2611.24719",
+        "title:driftdetachablereasoningforruntimeflexibleandefficientendtoenddriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24443",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T15:01:53.540281+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nativesegnativevisionlanguagesegmentationof3dcomputedtomographyviaspatialvisualtokensandverifiedlocalzoom",
+      "identity_keys": [
+        "arxiv:2611.24443",
+        "title:nativesegnativevisionlanguagesegmentationof3dcomputedtomographyviaspatialvisualtokensandverifiedlocalzoom"
+      ]
     }
   ]
 }
