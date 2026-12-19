@@ -53283,6 +53283,90 @@
         "arxiv:2612.28943",
         "title:codeweavecodedrivendatasynthesisforinterleavedreasoninginunifiedmultimodalmodels"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/nar/gkag1381",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-19T04:47:29.583214+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/nar/gkag1381",
+      "venue": "Nucleic Acids Research",
+      "title_key": "polarisaversatileandefficientframeworkforchromatinloopannotationfrombulkandsinglecellcontactmaps",
+      "identity_keys": [
+        "doi:10.1093/nar/gkag1381",
+        "title:polarisaversatileandefficientframeworkforchromatinloopannotationfrombulkandsinglecellcontactmaps"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24222",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T04:47:31.001788+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "targetconsistentactionguidanceviasemiunbalancedoptimaltransportfordriftingworldmodels",
+      "identity_keys": [
+        "arxiv:2611.24222",
+        "title:targetconsistentactionguidanceviasemiunbalancedoptimaltransportfordriftingworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28129",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T04:47:31.195501+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "urbanstaterepresentationforautonomousmobilityasurveyofmultimodalperceptionarchitecturesdatasetsandbenchmarks",
+      "identity_keys": [
+        "arxiv:2611.28129",
+        "title:urbanstaterepresentationforautonomousmobilityasurveyofmultimodalperceptionarchitecturesdatasetsandbenchmarks"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.25243",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T04:47:31.438708+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "verify2actcriticguidedlatentworldmodelsforverifyinglanguageconditionedmanipulationplans",
+      "identity_keys": [
+        "arxiv:2611.25243",
+        "title:verify2actcriticguidedlatentworldmodelsforverifyinglanguageconditionedmanipulationplans"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24470",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T04:47:31.657529+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whentorefineselectivesearchforfrozenvisualworldmodels",
+      "identity_keys": [
+        "arxiv:2611.24470",
+        "title:whentorefineselectivesearchforfrozenvisualworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29148",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T04:47:32.150567+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "clintracebenchmarkingclinicalreasoningasevidenceaccumulates",
+      "identity_keys": [
+        "arxiv:2612.29148",
+        "title:clintracebenchmarkingclinicalreasoningasevidenceaccumulates"
+      ]
     }
   ]
 }
