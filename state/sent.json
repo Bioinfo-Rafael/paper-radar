@@ -53437,6 +53437,91 @@
         "arxiv:2611.24565",
         "title:beyondappearanceevidenceguidedprogrammatic3dscenereconstructionwithagenticlightingreasoning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s13040-026-00629-y",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-19T11:25:43.845658+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s13040-026-00629-y",
+      "venue": "BioData Mining",
+      "title_key": "transflowatransformerenhancedflowmatchingmethodforinsilicosinglecelltranscriptomicdatageneration",
+      "identity_keys": [
+        "doi:10.1186/s13040-026-00629-y",
+        "openalex:w7252940112",
+        "title:transflowatransformerenhancedflowmatchingmethodforinsilicosinglecelltranscriptomicdatageneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24836",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T11:25:44.594923+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "diwalidiffusionpolicylearninginworldmodelsvialatentactioninferencefromhumanandrobotplay",
+      "identity_keys": [
+        "arxiv:2611.24836",
+        "title:diwalidiffusionpolicylearninginworldmodelsvialatentactioninferencefromhumanandrobotplay"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.29012",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T11:25:45.681356+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tethercausalplugandplayrefinementforfrozensurgicalstereoestimators",
+      "identity_keys": [
+        "arxiv:2612.29012",
+        "title:tethercausalplugandplayrefinementforfrozensurgicalstereoestimators"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28911",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T11:25:46.583516+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "projectalicizationtechnicalreportbuildingaliceamodularfullduplexaicompanionwithlongtermmemoryandexpressivespeech",
+      "identity_keys": [
+        "arxiv:2612.28911",
+        "title:projectalicizationtechnicalreportbuildingaliceamodularfullduplexaicompanionwithlongtermmemoryandexpressivespeech"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.28845",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T11:25:46.806591+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theevolutionoffoundationmodelsforpowersystemsfromcrossdomainfoundationmodelstogridnativeintelligence",
+      "identity_keys": [
+        "arxiv:2612.28845",
+        "title:theevolutionoffoundationmodelsforpowersystemsfromcrossdomainfoundationmodelstogridnativeintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.24373",
+      "category": "frontier",
+      "first_sent_at": "2026-12-19T11:25:47.019847+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "canopykvrememberbeyondthecropforfastactivevisualreasoning",
+      "identity_keys": [
+        "arxiv:2611.24373",
+        "title:canopykvrememberbeyondthecropforfastactivevisualreasoning"
+      ]
     }
   ]
 }
