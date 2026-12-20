@@ -53733,6 +53733,160 @@
         "arxiv:2611.26776",
         "title:whathelpslanguagemodelagentsreviewviolentvideoacontrolledcomparisonwithahumanevidencereference"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-026-80303-3",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-20T15:17:49.876922+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-026-80303-3",
+      "venue": "Nature Communications",
+      "title_key": "mvcbenchamultimodalbenchmarkfordruginducedvirtualcellphenotypes",
+      "identity_keys": [
+        "doi:10.1038/s41467-026-80303-3",
+        "title:mvcbenchamultimodalbenchmarkfordruginducedvirtualcellphenotypes"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1186/s12859-025-06354-3",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-20T15:17:50.448290+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1186/s12859-025-06354-3",
+      "venue": "BMC Bioinformatics",
+      "title_key": "danseapipelinefordynamicmodellingoftimeseriesmultiomicsdata",
+      "identity_keys": [
+        "doi:10.1186/s12859-025-06354-3",
+        "title:danseapipelinefordynamicmodellingoftimeseriesmultiomicsdata"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.24.768868",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-20T15:17:50.616856+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.24.768868",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "nichefatenicheawareinferenceofcellstatetransitionsfromspatiotemporaldata",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.24.768868",
+        "title:nichefatenicheawareinferenceofcellstatetransitionsfromspatiotemporaldata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28198",
+      "category": "ml",
+      "first_sent_at": "2026-12-20T15:17:51.536925+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "eidnetendoscopicilluminationawaredegradationcorrectionnetwork",
+      "identity_keys": [
+        "arxiv:2611.28198",
+        "title:eidnetendoscopicilluminationawaredegradationcorrectionnetwork"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28393",
+      "category": "ml",
+      "first_sent_at": "2026-12-20T15:17:51.898022+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "expressiveshallownetworksforphysicsinformedlearningwhycurvatureawareoptimizationandfp64arenotenough",
+      "identity_keys": [
+        "arxiv:2611.28393",
+        "title:expressiveshallownetworksforphysicsinformedlearningwhycurvatureawareoptimizationandfp64arenotenough"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28321",
+      "category": "ml",
+      "first_sent_at": "2026-12-20T15:17:52.063355+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "clickandcountmultimodalprototypeadaptationforclassagnosticobjectcounting",
+      "identity_keys": [
+        "arxiv:2611.28321",
+        "title:clickandcountmultimodalprototypeadaptationforclassagnosticobjectcounting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28356",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T15:17:54.352961+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "engrammultistagememoryforagentictuningofheterogeneousmodels",
+      "identity_keys": [
+        "arxiv:2611.28356",
+        "title:engrammultistagememoryforagentictuningofheterogeneousmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28256",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T15:17:54.878574+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "flowpacflowguidedvisualpruningandactioncachingforefficientvlainference",
+      "identity_keys": [
+        "arxiv:2611.28256",
+        "title:flowpacflowguidedvisualpruningandactioncachingforefficientvlainference"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28387",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T15:17:55.070201+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "knowingwhatyoucarryscalablephysicsanchoredworldmodelsforroboticplanningwithliquidpayloads",
+      "identity_keys": [
+        "arxiv:2611.28387",
+        "title:knowingwhatyoucarryscalablephysicsanchoredworldmodelsforroboticplanningwithliquidpayloads"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28319",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T15:17:55.815878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningafoodworldmodelthatpredictsthenextstatefromproductiondata",
+      "identity_keys": [
+        "arxiv:2611.28319",
+        "title:learningafoodworldmodelthatpredictsthenextstatefromproductiondata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28345",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T15:17:56.143159+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardadversariallyrobustworldmodels",
+      "identity_keys": [
+        "arxiv:2611.28345",
+        "title:towardadversariallyrobustworldmodels"
+      ]
     }
   ]
 }
