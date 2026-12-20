@@ -53676,6 +53676,63 @@
         "arxiv:2611.26807",
         "title:nitrogenobservationsontheactiondynamicsvisualinstructionfollowingandspatialexploration"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26858",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T09:06:26.957959+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stalenessdeadlinesformotionplansduringonboardreasoning",
+      "identity_keys": [
+        "arxiv:2611.26858",
+        "title:stalenessdeadlinesformotionplansduringonboardreasoning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25376732",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T09:06:27.453629+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25376732",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "theriseofautonomousintelligencegenerativeaiagenticsystemsandthetransformationofdigitalbusiness",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25376732",
+        "openalex:w7252870034",
+        "title:theriseofautonomousintelligencegenerativeaiagenticsystemsandthetransformationofdigitalbusiness"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26754",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T09:06:27.626519+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfverifiablellmdrivenscienceandwhyitneedshumanresearchers",
+      "identity_keys": [
+        "arxiv:2611.26754",
+        "title:selfverifiablellmdrivenscienceandwhyitneedshumanresearchers"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.26776",
+      "category": "frontier",
+      "first_sent_at": "2026-12-20T09:06:27.798992+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whathelpslanguagemodelagentsreviewviolentvideoacontrolledcomparisonwithahumanevidencereference",
+      "identity_keys": [
+        "arxiv:2611.26776",
+        "title:whathelpslanguagemodelagentsreviewviolentvideoacontrolledcomparisonwithahumanevidencereference"
+      ]
     }
   ]
 }
