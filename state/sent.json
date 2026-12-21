@@ -54196,6 +54196,104 @@
         "arxiv:2612.30686",
         "title:flowgroaconditionedsourceactionheadforflowmatchingvisionlanguageactionmodels"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29002",
+      "category": "ml",
+      "first_sent_at": "2026-12-21T18:55:27.515944+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "demystifyingclassifierfreeguidanceforautoregressiveimagegeneration",
+      "identity_keys": [
+        "arxiv:2611.29002",
+        "title:demystifyingclassifierfreeguidanceforautoregressiveimagegeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28855",
+      "category": "ml",
+      "first_sent_at": "2026-12-21T18:55:28.111305+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dynamicmodelmergingwithmultilayeraggregatedroutingevidence",
+      "identity_keys": [
+        "arxiv:2611.28855",
+        "title:dynamicmodelmergingwithmultilayeraggregatedroutingevidence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28509",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T18:55:28.835424+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alpasaferiskawaretrajectoryselectionforvisionlanguageactionmodelsinautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.28509",
+        "title:alpasaferiskawaretrajectoryselectionforvisionlanguageactionmodelsinautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28660",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T18:55:29.003227+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "persuasionfromwithinmodelbasedinsiderattacksinmultiagentllmdebateandconsensus",
+      "identity_keys": [
+        "arxiv:2611.28660",
+        "title:persuasionfromwithinmodelbasedinsiderattacksinmultiagentllmdebateandconsensus"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28551",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T18:55:29.668879+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physppflearningroboticmanipulationwithpastpresentandfuturephysicalrepresentations",
+      "identity_keys": [
+        "arxiv:2611.28551",
+        "title:physppflearningroboticmanipulationwithpastpresentandfuturephysicalrepresentations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30630",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T18:55:29.957697+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "solisstreamingunifiedworldmodelsforroboticinteraction",
+      "identity_keys": [
+        "arxiv:2612.30630",
+        "title:solisstreamingunifiedworldmodelsforroboticinteraction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30564",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T18:55:31.076900+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theteachablerobottactileprocessmemoryandstructuretransferexpertiseviaasenseofsuccess",
+      "identity_keys": [
+        "arxiv:2612.30564",
+        "title:theteachablerobottactileprocessmemoryandstructuretransferexpertiseviaasenseofsuccess"
+      ]
     }
   ]
 }
