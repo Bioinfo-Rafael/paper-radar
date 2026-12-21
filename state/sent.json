@@ -53887,6 +53887,76 @@
         "arxiv:2611.28345",
         "title:towardadversariallyrobustworldmodels"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28350",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T00:22:57.803201+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "twoactionsfromonestateforkfuturesteachjepaworldmodelstocompare",
+      "identity_keys": [
+        "arxiv:2611.28350",
+        "title:twoactionsfromonestateforkfuturesteachjepaworldmodelstocompare"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27804",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T00:22:58.237028+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "generalistactioncriticharnessingfrontiermodelsinautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.27804",
+        "title:generalistactioncriticharnessingfrontiermodelsinautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27443",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T00:22:58.456972+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningwhentoaskadvisorawareposttrainingforslmagents",
+      "identity_keys": [
+        "arxiv:2611.27443",
+        "title:learningwhentoaskadvisorawareposttrainingforslmagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27646",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T00:22:58.824040+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mohamodelconditionedharnessadaptationforlongvideoagents",
+      "identity_keys": [
+        "arxiv:2611.27646",
+        "title:mohamodelconditionedharnessadaptationforlongvideoagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28368",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T00:22:59.195854+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "schedulerankprofilecontinuousevaluationofllmagentsingames",
+      "identity_keys": [
+        "arxiv:2611.28368",
+        "title:schedulerankprofilecontinuousevaluationofllmagentsingames"
+      ]
     }
   ]
 }
