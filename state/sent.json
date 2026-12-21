@@ -53957,6 +53957,90 @@
         "arxiv:2611.28368",
         "title:schedulerankprofilecontinuousevaluationofllmagentsingames"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31108",
+      "category": "ml",
+      "first_sent_at": "2026-12-21T04:52:47.504263+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningeegstructureinitsnativecoordinatesoperatorpreconditionedmultiviewpretraining",
+      "identity_keys": [
+        "arxiv:2612.31108",
+        "title:learningeegstructureinitsnativecoordinatesoperatorpreconditionedmultiviewpretraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30682",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T04:52:48.049723+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "strategydiscoveryapesystemsandprovableseparationfromplanlessllms",
+      "identity_keys": [
+        "arxiv:2612.30682",
+        "title:strategydiscoveryapesystemsandprovableseparationfromplanlessllms"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30223",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T04:52:48.412780+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lsmvlmcombininglongandshorttermmemorywithaworldmodelfor3dspatialreasoning",
+      "identity_keys": [
+        "arxiv:2612.30223",
+        "title:lsmvlmcombininglongandshorttermmemorywithaworldmodelfor3dspatialreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30215",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T04:52:48.631368+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldwalkerembodiednavigationasasubtaskforgeneralpurposeagents",
+      "identity_keys": [
+        "arxiv:2612.30215",
+        "title:worldwalkerembodiednavigationasasubtaskforgeneralpurposeagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27638",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T04:52:48.927015+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "seeingisnotsteeringwhereverifiablereasoningcanenteranendtoenddrivingplanner",
+      "identity_keys": [
+        "arxiv:2611.27638",
+        "title:seeingisnotsteeringwhereverifiablereasoningcanenteranendtoenddrivingplanner"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28285",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T04:53:34.099284+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "specializedlargelanguagemodelsformarkovianreasoningstructuralcachecompressiontransitionpretrainingandduallooptransformers",
+      "identity_keys": [
+        "arxiv:2611.28285",
+        "title:specializedlargelanguagemodelsformarkovianreasoningstructuralcachecompressiontransitionpretrainingandduallooptransformers"
+      ]
     }
   ]
 }
