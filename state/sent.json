@@ -54041,6 +54041,91 @@
         "arxiv:2611.28285",
         "title:specializedlargelanguagemodelsformarkovianreasoningstructuralcachecompressiontransitionpretrainingandduallooptransformers"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31221",
+      "category": "ml",
+      "first_sent_at": "2026-12-21T10:12:12.116540+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "jinaembeddingsv51omniimprovingembeddingsacrosstasksandmodalities",
+      "identity_keys": [
+        "arxiv:2612.31221",
+        "title:jinaembeddingsv51omniimprovingembeddingsacrosstasksandmodalities"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30271",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T10:12:12.637617+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "charmbenchmarkingcapabilitytoharmgeneralizationingeneralistrobotpolicies",
+      "identity_keys": [
+        "arxiv:2612.30271",
+        "title:charmbenchmarkingcapabilitytoharmgeneralizationingeneralistrobotpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30380",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T10:12:13.102763+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "executablebutnotcomposablediagnosingcompositionalgeneralizationfailuresinvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.30380",
+        "title:executablebutnotcomposablediagnosingcompositionalgeneralizationfailuresinvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25417779",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T10:12:13.440070+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25417779",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "theagentisnotthemodelauthorityseparationandpermissiontofailinaliveautonomousaiagent",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25417779",
+        "openalex:w7253022402",
+        "title:theagentisnotthemodelauthorityseparationandpermissiontofailinaliveautonomousaiagent"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27381",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T10:12:14.302165+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vmsavideomemoryskillagentforlongvideounderstanding",
+      "identity_keys": [
+        "arxiv:2611.27381",
+        "title:vmsavideomemoryskillagentforlongvideounderstanding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.27915",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T10:12:14.603739+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stereovlmbinocularvisionlanguagemodelsformetric3dspatialreasoning",
+      "identity_keys": [
+        "arxiv:2611.27915",
+        "title:stereovlmbinocularvisionlanguagemodelsformetric3dspatialreasoning"
+      ]
     }
   ]
 }
