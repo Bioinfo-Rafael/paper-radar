@@ -54126,6 +54126,76 @@
         "arxiv:2611.27915",
         "title:stereovlmbinocularvisionlanguagemodelsformetric3dspatialreasoning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31136",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T14:07:28.496925+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "designingjepasforcontrolspectralgeometryandcontrollableaffinedynamics",
+      "identity_keys": [
+        "arxiv:2612.31136",
+        "title:designingjepasforcontrolspectralgeometryandcontrollableaffinedynamics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30937",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T14:07:29.212543+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "propagationawarerollintrainingforlonghorizonworldmodelprediction",
+      "identity_keys": [
+        "arxiv:2612.30937",
+        "title:propagationawarerollintrainingforlonghorizonworldmodelprediction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30832",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T14:07:30.176879+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "resjeparesidualpredictionforlatentworldmodeling",
+      "identity_keys": [
+        "arxiv:2612.30832",
+        "title:resjeparesidualpredictionforlatentworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30283",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T14:07:31.007900+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "crossmemvlaanchoreventmemorycouplingforvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.30283",
+        "title:crossmemvlaanchoreventmemorycouplingforvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.30686",
+      "category": "frontier",
+      "first_sent_at": "2026-12-21T14:07:31.201645+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "flowgroaconditionedsourceactionheadforflowmatchingvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.30686",
+        "title:flowgroaconditionedsourceactionheadforflowmatchingvisionlanguageactionmodels"
+      ]
     }
   ]
 }
