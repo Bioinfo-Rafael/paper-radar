@@ -54548,6 +54548,146 @@
         "arxiv:2611.28666",
         "title:recallworldepisodicmemoryforpersistentembodiedvideoworldmodels"
       ]
+    },
+    {
+      "canonical_id": "openalex:w7253927840",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T10:09:41.598780+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "specializeddiffusionmodelsoutperformlargelanguagemodelsinquantitativefooddesign",
+      "identity_keys": [
+        "openalex:w7253927840",
+        "title:specializeddiffusionmodelsoutperformlargelanguagemodelsinquantitativefooddesign"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34654",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T10:09:42.044742+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "attentionmeetsartifactsbileveltemporalrealignmentforaigvdetection",
+      "identity_keys": [
+        "arxiv:2612.34654",
+        "title:attentionmeetsartifactsbileveltemporalrealignmentforaigvdetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35168",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T10:09:42.187647+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whenvisualsignalsfadedetectingfailuresinvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.35168",
+        "title:whenvisualsignalsfadedetectingfailuresinvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34548",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T10:09:42.319868+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "medroamimprovingrolloutrobustnessandinterventionsensitivityinmedicallanguageworldmodels",
+      "identity_keys": [
+        "arxiv:2612.34548",
+        "title:medroamimprovingrolloutrobustnessandinterventionsensitivityinmedicallanguageworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34982",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T10:10:27.810123+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fromdatatophysicstoemergenceathreetiertaxonomyofartificialintelligence",
+      "identity_keys": [
+        "arxiv:2612.34982",
+        "title:fromdatatophysicstoemergenceathreetiertaxonomyofartificialintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35514",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T10:10:29.495358+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "doassimonsaysagenticselfimprovingmotionsynthesisforhumanoidrobots",
+      "identity_keys": [
+        "arxiv:2612.35514",
+        "title:doassimonsaysagenticselfimprovingmotionsynthesisforhumanoidrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35038",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T10:10:29.661270+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "measuringprogressinembodiedaiforautonomousscientificexperimentation",
+      "identity_keys": [
+        "arxiv:2612.35038",
+        "title:measuringprogressinembodiedaiforautonomousscientificexperimentation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34691",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T10:10:29.900069+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "livegenebenchevaluatingautonomousaiagentsonprospectivehumangeneticdiscoveryandmechanistictranslation",
+      "identity_keys": [
+        "arxiv:2612.34691",
+        "title:livegenebenchevaluatingautonomousaiagentsonprospectivehumangeneticdiscoveryandmechanistictranslation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28919",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T10:10:30.261473+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whendobettervisualworldmodelsmakebetterplansdecisionalignedselectionforlatentplanning",
+      "identity_keys": [
+        "arxiv:2611.28919",
+        "title:whendobettervisualworldmodelsmakebetterplansdecisionalignedselectionforlatentplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28978",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T10:10:30.432246+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldmodelsforoceanengineeringacriticalreviewofmaritimeautonomyadaptivelatentpredictiondigitaltwinsandbiodiversitymonitoring",
+      "identity_keys": [
+        "arxiv:2611.28978",
+        "title:worldmodelsforoceanengineeringacriticalreviewofmaritimeautonomyadaptivelatentpredictiondigitaltwinsandbiodiversitymonitoring"
+      ]
     }
   ]
 }
