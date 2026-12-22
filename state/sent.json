@@ -54408,6 +54408,146 @@
         "arxiv:2611.28873",
         "title:natscalingcausalneuralactiontokenizersacrossembodiments"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.33929",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T06:29:37.696648+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spikingintegrateddiffusiondistillationwithmemoryconsolidationenhancement",
+      "identity_keys": [
+        "arxiv:2612.33929",
+        "title:spikingintegrateddiffusiondistillationwithmemoryconsolidationenhancement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34255",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T06:29:37.857485+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vscodebenchevaluatingcodingagentsasgeneralpurposevisualproblemsolvers",
+      "identity_keys": [
+        "arxiv:2612.34255",
+        "title:vscodebenchevaluatingcodingagentsasgeneralpurposevisualproblemsolvers"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.33823",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T06:29:38.048049+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "agenticmllmcentricvideogenerationoperatingsystemagenticvideoosunifiedcognitiveorchestrationcompositehiddenstatetrajectoriesanddecoupledprojectionrendering",
+      "identity_keys": [
+        "arxiv:2612.33823",
+        "title:agenticmllmcentricvideogenerationoperatingsystemagenticvideoosunifiedcognitiveorchestrationcompositehiddenstatetrajectoriesanddecoupledprojectionrendering"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.33829",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T06:29:38.476740+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "linearattentionisnotallyouneedrethinkingfieldmemoryforstochasticpdes",
+      "identity_keys": [
+        "arxiv:2612.33829",
+        "title:linearattentionisnotallyouneedrethinkingfieldmemoryforstochasticpdes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.33810",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T06:29:38.895929+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hosafcadaptivestructureattributefusionwithcutguidedlearningforattributedbipartitegraphclustering",
+      "identity_keys": [
+        "arxiv:2612.33810",
+        "title:hosafcadaptivestructureattributefusionwithcutguidedlearningforattributedbipartitegraphclustering"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.33746",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T06:29:39.761473+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "recursiveautonomoussciencethroughselfimprovingagentharnessing",
+      "identity_keys": [
+        "arxiv:2612.33746",
+        "title:recursiveautonomoussciencethroughselfimprovingagentharnessing"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34244",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T06:29:39.981347+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "arecursiveselfimprovingharnessfortrainingfreegeneralistnavigation",
+      "identity_keys": [
+        "arxiv:2612.34244",
+        "title:arecursiveselfimprovingharnessfortrainingfreegeneralistnavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34257",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T06:29:40.634637+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rehearsalscalableworldmodelbasedreinforcementlearningforembodiedintelligence",
+      "identity_keys": [
+        "arxiv:2612.34257",
+        "title:rehearsalscalableworldmodelbasedreinforcementlearningforembodiedintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28779",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T06:29:40.814371+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "imaginesmarterdrivefasterefficientworldmodelingfordecisionawareautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.28779",
+        "title:imaginesmarterdrivefasterefficientworldmodelingfordecisionawareautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28666",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T06:29:41.026354+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "recallworldepisodicmemoryforpersistentembodiedvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2611.28666",
+        "title:recallworldepisodicmemoryforpersistentembodiedvideoworldmodels"
+      ]
     }
   ]
 }
