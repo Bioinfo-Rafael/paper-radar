@@ -54772,6 +54772,90 @@
         "arxiv:2611.28574",
         "title:evovimrecursivelyselfevolvingvisualagentsforexplorationwithdeferredqueries"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29236",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T16:51:32.837744+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "complementarygeometryingaussiansplatting",
+      "identity_keys": [
+        "arxiv:2611.29236",
+        "title:complementarygeometryingaussiansplatting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35193",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T16:51:33.934275+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "drjepadeadreckoningwithjepaworldmodelsforlonghorizonmanipulationunderunreliablevision",
+      "identity_keys": [
+        "arxiv:2612.35193",
+        "title:drjepadeadreckoningwithjepaworldmodelsforlonghorizonmanipulationunderunreliablevision"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35269",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T16:51:34.148449+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "loopsynckinematicsalignedretrievalandzeroleakagekvattentionforpersistentvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2612.35269",
+        "title:loopsynckinematicsalignedretrievalandzeroleakagekvattentionforpersistentvideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29553",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T16:51:34.335878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "detectingisnotchoosingwhataworldmodelneedstokeepavlapolicysafe",
+      "identity_keys": [
+        "arxiv:2611.29553",
+        "title:detectingisnotchoosingwhataworldmodelneedstokeepavlapolicysafe"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29275",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T16:51:34.524621+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "driveoddsbencharedrivingvideoworldmodelsalignedwithrealworldodds",
+      "identity_keys": [
+        "arxiv:2611.29275",
+        "title:driveoddsbencharedrivingvideoworldmodelsalignedwithrealworldodds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35054",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T16:51:35.133544+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "actionerrorisnotconsequenceclosedloopmemoryallocationforvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2612.35054",
+        "title:actionerrorisnotconsequenceclosedloopmemoryallocationforvisionlanguageactionpolicies"
+      ]
     }
   ]
 }
