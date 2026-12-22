@@ -54294,6 +54294,120 @@
         "arxiv:2612.30564",
         "title:theteachablerobottactileprocessmemoryandstructuretransferexpertiseviaasenseofsuccess"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bib/bbag701",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-22T02:50:54.044173+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bib/bbag701",
+      "venue": "Briefings in bioinformatics",
+      "title_key": "adiscretedynamicalmodelforactivatingenhancerdrivengeneregulatorynetworkinferencefromsinglecellmatchedmultiomicsdata",
+      "identity_keys": [
+        "doi:10.1093/bib/bbag701",
+        "pubmed:43222541",
+        "title:adiscretedynamicalmodelforactivatingenhancerdrivengeneregulatorynetworkinferencefromsinglecellmatchedmultiomicsdata"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1371/journal.pone.0364597",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-22T02:50:54.363518+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1371/journal.pone.0364597",
+      "venue": "PloS one",
+      "title_key": "ultrasonicphysicsconstrainedneuralodesforstateofhealthestimationofsolidstatelithiumbatterieswithconformaluncertaintyquantification",
+      "identity_keys": [
+        "doi:10.1371/journal.pone.0364597",
+        "pubmed:43222396",
+        "title:ultrasonicphysicsconstrainedneuralodesforstateofhealthestimationofsolidstatelithiumbatterieswithconformaluncertaintyquantification"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31906",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T02:50:55.311827+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "glimtowardsgeneralizablelearningrepresentationformilp",
+      "identity_keys": [
+        "arxiv:2612.31906",
+        "title:glimtowardsgeneralizablelearningrepresentationformilp"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31641",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T02:50:56.123868+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "planningwithvalueawarelearnedgoalsforhierarchicalreinforcementlearning",
+      "identity_keys": [
+        "arxiv:2612.31641",
+        "title:planningwithvalueawarelearnedgoalsforhierarchicalreinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31771",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T02:50:56.362213+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cadencekvefficientlonghorizonroboticworldmodelingviapredictivekvcacheoffloading",
+      "identity_keys": [
+        "arxiv:2612.31771",
+        "title:cadencekvefficientlonghorizonroboticworldmodelingviapredictivekvcacheoffloading"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.31529",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T02:50:56.524878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stateflowmodelingoutofsightstateevolutionofvideoworldmodel",
+      "identity_keys": [
+        "arxiv:2612.31529",
+        "title:stateflowmodelingoutofsightstateevolutionofvideoworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28878",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T02:50:56.693265+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "eideticcodeworldmodel",
+      "identity_keys": [
+        "arxiv:2611.28878",
+        "title:eideticcodeworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28873",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T02:50:57.217017+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "natscalingcausalneuralactiontokenizersacrossembodiments",
+      "identity_keys": [
+        "arxiv:2611.28873",
+        "title:natscalingcausalneuralactiontokenizersacrossembodiments"
+      ]
     }
   ]
 }
