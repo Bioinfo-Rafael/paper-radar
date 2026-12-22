@@ -54688,6 +54688,90 @@
         "arxiv:2611.28978",
         "title:worldmodelsforoceanengineeringacriticalreviewofmaritimeautonomyadaptivelatentpredictiondigitaltwinsandbiodiversitymonitoring"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34496",
+      "category": "ml",
+      "first_sent_at": "2026-12-22T13:38:32.211810+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physicsinspiredspatiotemporalgraphforecastingofmonthlyno2acrosseuropeanmonitoringstations",
+      "identity_keys": [
+        "arxiv:2612.34496",
+        "title:physicsinspiredspatiotemporalgraphforecastingofmonthlyno2acrosseuropeanmonitoringstations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35114",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T13:38:33.064542+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "clsrsicomplementarylearningsystemsforrecursiveselfimprovingagents",
+      "identity_keys": [
+        "arxiv:2612.35114",
+        "title:clsrsicomplementarylearningsystemsforrecursiveselfimprovingagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35332",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T13:38:34.159660+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "languagereasoningjepaalatentworldmodelforplanningoverlanguage",
+      "identity_keys": [
+        "arxiv:2612.35332",
+        "title:languagereasoningjepaalatentworldmodelforplanningoverlanguage"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35352",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T13:38:34.333911+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "robovifdorobotsfollowwhattheyareshown",
+      "identity_keys": [
+        "arxiv:2612.35352",
+        "title:robovifdorobotsfollowwhattheyareshown"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28558",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T13:38:34.677115+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fromrewardengineeringtodatacentricreinforcementlearningforeffectiveagenticvisualtooluse",
+      "identity_keys": [
+        "arxiv:2611.28558",
+        "title:fromrewardengineeringtodatacentricreinforcementlearningforeffectiveagenticvisualtooluse"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.28574",
+      "category": "frontier",
+      "first_sent_at": "2026-12-22T13:38:34.831087+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "evovimrecursivelyselfevolvingvisualagentsforexplorationwithdeferredqueries",
+      "identity_keys": [
+        "arxiv:2611.28574",
+        "title:evovimrecursivelyselfevolvingvisualagentsforexplorationwithdeferredqueries"
+      ]
     }
   ]
 }
