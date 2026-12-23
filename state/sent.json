@@ -54941,6 +54941,132 @@
         "arxiv:2611.29230",
         "title:infofield3ddifferentiableinformationfieldforembodiedtaskorientedviewplanning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.36432",
+      "category": "ml",
+      "first_sent_at": "2026-12-23T05:50:15.629943+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "saxadvancingvideodiffusionmodelsforsequentialactionexecution",
+      "identity_keys": [
+        "arxiv:2612.36432",
+        "title:saxadvancingvideodiffusionmodelsforsequentialactionexecution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37707",
+      "category": "ml",
+      "first_sent_at": "2026-12-23T05:50:16.044665+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "outofviewstillinmotiondynamicentityreentryinvideoworldmodels",
+      "identity_keys": [
+        "arxiv:2612.37707",
+        "title:outofviewstillinmotiondynamicentityreentryinvideoworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37084",
+      "category": "ml",
+      "first_sent_at": "2026-12-23T05:50:16.478701+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "multigenerationaldynamicsofsafetymechanismcontaminationincrossborderaidistillation",
+      "identity_keys": [
+        "arxiv:2612.37084",
+        "title:multigenerationaldynamicsofsafetymechanismcontaminationincrossborderaidistillation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37660",
+      "category": "ml",
+      "first_sent_at": "2026-12-23T05:50:17.640878+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "towardslightweightfederateddistillationviaposthocoutofdistributiondetection",
+      "identity_keys": [
+        "arxiv:2612.37660",
+        "title:towardslightweightfederateddistillationviaposthocoutofdistributiondetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.36600",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T05:50:18.267581+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bbmbrainbodymodelsforrealtimeembodiedintelligence",
+      "identity_keys": [
+        "arxiv:2612.36600",
+        "title:bbmbrainbodymodelsforrealtimeembodiedintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29125",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T05:50:18.596017+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "silentwamplanninginthemaskedstateofadiffusionworldmodel",
+      "identity_keys": [
+        "arxiv:2611.29125",
+        "title:silentwamplanninginthemaskedstateofadiffusionworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29759",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T05:50:18.877303+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whatshouldworldmodelsplanoverlearninggeometryalignedrepresentationsofbodymotion",
+      "identity_keys": [
+        "arxiv:2611.29759",
+        "title:whatshouldworldmodelsplanoverlearninggeometryalignedrepresentationsofbodymotion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.36513",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T05:50:19.353472+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tempoplanprogrammatictaskplanningwithonlinesceneadaptationforlaboratoryrobotics",
+      "identity_keys": [
+        "arxiv:2612.36513",
+        "title:tempoplanprogrammatictaskplanningwithonlinesceneadaptationforlaboratoryrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37227",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T05:50:19.608260+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningtogeneralizeacrossvisualdomainsforvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.37227",
+        "title:learningtogeneralizeacrossvisualdomainsforvisionlanguageactionmodels"
+      ]
     }
   ]
 }
