@@ -54856,6 +54856,91 @@
         "arxiv:2612.35054",
         "title:actionerrorisnotconsequenceclosedloopmemoryallocationforvisionlanguageactionpolicies"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1093/bioinformatics/btag883",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-23T01:10:38.996199+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1093/bioinformatics/btag883",
+      "venue": null,
+      "title_key": "scsagasinglecellsampledgromovwassersteinalignmentforscalableandmemoryefficientintegrationofmultimodalsinglecelldata",
+      "identity_keys": [
+        "doi:10.1093/bioinformatics/btag883",
+        "pubmed:43146817",
+        "title:scsagasinglecellsampledgromovwassersteinalignmentforscalableandmemoryefficientintegrationofmultimodalsinglecelldata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35034",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T01:10:40.137807+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mixtureofcomponentsmoccomposablemodelsandefficientservingforlonghorizonphysicalaiinference",
+      "identity_keys": [
+        "arxiv:2612.35034",
+        "title:mixtureofcomponentsmoccomposablemodelsandefficientservingforlonghorizonphysicalaiinference"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35051",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T01:10:40.337624+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "preparingforhumanoidrobotintegrationinconstructionsitesautonomyoperationalintegrationandsafetymanagement",
+      "identity_keys": [
+        "arxiv:2612.35051",
+        "title:preparingforhumanoidrobotintegrationinconstructionsitesautonomyoperationalintegrationandsafetymanagement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29609",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T01:10:40.544339+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "jepashieldsafediffusionplanningwithlatentworldmodelsviaconformalshielding",
+      "identity_keys": [
+        "arxiv:2611.29609",
+        "title:jepashieldsafediffusionplanningwithlatentworldmodelsviaconformalshielding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.34830",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T01:10:41.009552+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "parisaphysicalagentinthelooprecursiveimprovementsystemforhighprecisionroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.34830",
+        "title:parisaphysicalagentinthelooprecursiveimprovementsystemforhighprecisionroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.29230",
+      "category": "frontier",
+      "first_sent_at": "2026-12-23T01:10:41.203313+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "infofield3ddifferentiableinformationfieldforembodiedtaskorientedviewplanning",
+      "identity_keys": [
+        "arxiv:2611.29230",
+        "title:infofield3ddifferentiableinformationfieldforembodiedtaskorientedviewplanning"
+      ]
     }
   ]
 }
