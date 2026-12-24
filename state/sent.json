@@ -55446,6 +55446,104 @@
         "arxiv:2612.38897",
         "title:llavaonevision25towardscodecnativefullframeratestreamingintelligence"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.01.03.697314",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-24T16:37:29.142651+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.01.03.697314",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "benchmarkingalgorithmsforrnavelocityinference",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.01.03.697314",
+        "title:benchmarkingalgorithmsforrnavelocityinference"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.26.769378",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-24T16:37:29.906460+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.26.769378",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "reconstructingregulatoryhistoriesofcellfatedecisionsfromsinglecelllineageandmultiomics",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.26.769378",
+        "title:reconstructingregulatoryhistoriesofcellfatedecisionsfromsinglecelllineageandmultiomics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39254",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T16:37:31.511618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mvjepaaworldmodelforplanningacrossobservationconditions",
+      "identity_keys": [
+        "arxiv:2612.39254",
+        "title:mvjepaaworldmodelforplanningacrossobservationconditions"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38688",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T16:37:31.749566+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "predictingwhatmatterscalibratedactionriskforacceptinglatentforecastsindynamicrobotmanipulation",
+      "identity_keys": [
+        "arxiv:2612.38688",
+        "title:predictingwhatmatterscalibratedactionriskforacceptinglatentforecastsindynamicrobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.32654",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T16:37:31.950750+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dexwacaunifiedworldactorcriticmodelfordexterousrobotmanipulation",
+      "identity_keys": [
+        "arxiv:2611.32654",
+        "title:dexwacaunifiedworldactorcriticmodelfordexterousrobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.adt7329",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T16:37:32.608990+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.adt7329",
+      "venue": "Science Robotics",
+      "title_key": "aiintherapeuticandassistiveexoskeletonsandexosuitsinfluencesonperformanceandautonomy",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.adt7329",
+        "title:aiintherapeuticandassistiveexoskeletonsandexosuitsinfluencesonperformanceandautonomy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38929",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T16:37:32.850164+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "roboweaveaprobabilisticneuralskillgraphforcontinualdecoupledmanipulation",
+      "identity_keys": [
+        "arxiv:2612.38929",
+        "title:roboweaveaprobabilisticneuralskillgraphforcontinualdecoupledmanipulation"
+      ]
     }
   ]
 }
