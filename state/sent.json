@@ -55179,6 +55179,76 @@
         "arxiv:2612.37106",
         "title:catpawanagenticsystemforcomputationalcatalysisthroughgraphengineering"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39353",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T05:57:22.251055+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "multivacrsienablinggeneralrecursiveselfimprovementwithaunifiedloopandgate",
+      "identity_keys": [
+        "arxiv:2612.39353",
+        "title:multivacrsienablinggeneralrecursiveselfimprovementwithaunifiedloopandgate"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39173",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T05:57:22.663210+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dreamtamerfromluckysamplestoreliablefuturesinactionconditionedworldmodels",
+      "identity_keys": [
+        "arxiv:2612.39173",
+        "title:dreamtamerfromluckysamplestoreliablefuturesinactionconditionedworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31452",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T05:57:23.291921+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "groundguideactimprovingvlaspatialgeneralizationwithmultimodalfoundationmodels",
+      "identity_keys": [
+        "arxiv:2611.31452",
+        "title:groundguideactimprovingvlaspatialgeneralizationwithmultimodalfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39727",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T05:57:23.776496+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aharnessforevaluatingcodingagentsthatbuildsurrogatemodels",
+      "identity_keys": [
+        "arxiv:2612.39727",
+        "title:aharnessforevaluatingcodingagentsthatbuildsurrogatemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.30900",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T05:57:24.029218+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "glancenavefficientvisionandlanguagenavigationwithstreamingmemoryandcounterfactualrewind",
+      "identity_keys": [
+        "arxiv:2611.30900",
+        "title:glancenavefficientvisionandlanguagenavigationwithstreamingmemoryandcounterfactualrewind"
+      ]
     }
   ]
 }
