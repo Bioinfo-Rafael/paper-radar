@@ -55249,6 +55249,118 @@
         "arxiv:2611.30900",
         "title:glancenavefficientvisionandlanguagenavigationwithstreamingmemoryandcounterfactualrewind"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38485",
+      "category": "ml",
+      "first_sent_at": "2026-12-24T10:09:57.747297+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pastreepairwisescoredtreebasedspeculativedecodingforblockparalleldrafters",
+      "identity_keys": [
+        "arxiv:2612.38485",
+        "title:pastreepairwisescoredtreebasedspeculativedecodingforblockparalleldrafters"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39584",
+      "category": "ml",
+      "first_sent_at": "2026-12-24T10:09:58.837839+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whenthedatapipelinedecidesthearchitectureacontrolledstudyofmaskconditioningfordermoscopiclesionclassification",
+      "identity_keys": [
+        "arxiv:2612.39584",
+        "title:whenthedatapipelinedecidesthearchitectureacontrolledstudyofmaskconditioningfordermoscopiclesionclassification"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38825",
+      "category": "ml",
+      "first_sent_at": "2026-12-24T10:09:59.047759+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "conochainofneuraloperators",
+      "identity_keys": [
+        "arxiv:2612.38825",
+        "title:conochainofneuraloperators"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39083",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T10:09:59.702899+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "explainableaiforscientificdiscovery",
+      "identity_keys": [
+        "arxiv:2612.39083",
+        "title:explainableaiforscientificdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38998",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T10:10:00.268039+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dccwmdemaskingcausalconstructionforimageguidedactionplanninginmedicalrobotics",
+      "identity_keys": [
+        "arxiv:2612.38998",
+        "title:dccwmdemaskingcausalconstructionforimageguidedactionplanninginmedicalrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.39390",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T10:10:00.796750+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spmnavpersistentspaceportalmemoryforzeroshotobjectnavigation",
+      "identity_keys": [
+        "arxiv:2612.39390",
+        "title:spmnavpersistentspaceportalmemoryforzeroshotobjectnavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31166",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T10:10:00.988305+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "precisionawarelearningratetransferacrossblockcountinllmposttraining",
+      "identity_keys": [
+        "arxiv:2611.31166",
+        "title:precisionawarelearningratetransferacrossblockcountinllmposttraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31215",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T10:10:01.229153+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "seekinginspacebenchmarkingpurposefulactiveexplorationofvisionlanguagemodelsforspatialreasoning",
+      "identity_keys": [
+        "arxiv:2611.31215",
+        "title:seekinginspacebenchmarkingpurposefulactiveexplorationofvisionlanguagemodelsforspatialreasoning"
+      ]
     }
   ]
 }
