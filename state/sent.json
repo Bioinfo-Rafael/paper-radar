@@ -55067,6 +55067,118 @@
         "arxiv:2612.37227",
         "title:learningtogeneralizeacrossvisualdomainsforvisionlanguageactionmodels"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2025.12.30.692369",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-24T01:25:06.179015+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2025.12.30.692369",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "causalgrndecipheringcausalgeneregulatorynetworksfromsinglecellcrisprscreens",
+      "identity_keys": [
+        "biorxiv:10.64898/2025.12.30.692369",
+        "title:causalgrndecipheringcausalgeneregulatorynetworksfromsinglecellcrisprscreens"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31689",
+      "category": "ml",
+      "first_sent_at": "2026-12-24T01:25:06.845859+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "geomvgenjointappearancegeometrymodelingformultiviewvideogenerationinroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2611.31689",
+        "title:geomvgenjointappearancegeometrymodelingformultiviewvideogenerationinroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31492",
+      "category": "ml",
+      "first_sent_at": "2026-12-24T01:25:07.404296+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "trustregionoptimizationforperformativepredictionwithoutresponsemodeling",
+      "identity_keys": [
+        "arxiv:2611.31492",
+        "title:trustregionoptimizationforperformativepredictionwithoutresponsemodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31488",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T01:25:08.194109+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "embodiedneurosymbolicaimakingrobotbehaviorauditablesafeandscalable",
+      "identity_keys": [
+        "arxiv:2611.31488",
+        "title:embodiedneurosymbolicaimakingrobotbehaviorauditablesafeandscalable"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.30874",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T01:25:08.465903+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "bridgingcontinuoustimemapfandindustrialagvfleetcoordinationwithlazyprioritybasedsearch",
+      "identity_keys": [
+        "arxiv:2611.30874",
+        "title:bridgingcontinuoustimemapfandindustrialagvfleetcoordinationwithlazyprioritybasedsearch"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.35593",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T01:25:09.160379+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "miniskydiveexploringopensourcefullduplexagentsforrealtimecomputeruseandinteraction",
+      "identity_keys": [
+        "arxiv:2612.35593",
+        "title:miniskydiveexploringopensourcefullduplexagentsforrealtimecomputeruseandinteraction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.36899",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T01:25:09.370423+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "workxaprivacyfirstandcostefficientaiassistant",
+      "identity_keys": [
+        "arxiv:2612.36899",
+        "title:workxaprivacyfirstandcostefficientaiassistant"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37106",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T01:25:09.549587+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "catpawanagenticsystemforcomputationalcatalysisthroughgraphengineering",
+      "identity_keys": [
+        "arxiv:2612.37106",
+        "title:catpawanagenticsystemforcomputationalcatalysisthroughgraphengineering"
+      ]
     }
   ]
 }
