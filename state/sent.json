@@ -55361,6 +55361,91 @@
         "arxiv:2611.31215",
         "title:seekinginspacebenchmarkingpurposefulactiveexplorationofvisionlanguagemodelsforspatialreasoning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1002/imo2.70169",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-24T13:22:43.933626+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/imo2.70169",
+      "venue": "iMetaOmics",
+      "title_key": "biomatchadatadrivenframeworkforcomprehensivesampleidentificationandgeneticrelationshipinferenceindiploidmultiomicsstudies",
+      "identity_keys": [
+        "doi:10.1002/imo2.70169",
+        "pubmed:43236131",
+        "title:biomatchadatadrivenframeworkforcomprehensivesampleidentificationandgeneticrelationshipinferenceindiploidmultiomicsstudies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31621",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T13:22:44.926762+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfimprovinglonghorizonreasoningbylearningsummariesfromlocalcontinuations",
+      "identity_keys": [
+        "arxiv:2611.31621",
+        "title:selfimprovinglonghorizonreasoningbylearningsummariesfromlocalcontinuations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.31117",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T13:22:45.129126+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfupgradingembodiedagents",
+      "identity_keys": [
+        "arxiv:2611.31117",
+        "title:selfupgradingembodiedagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38630",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T13:22:46.016396+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "erpjepaalatentworldmodelforplanninginenterprisesoftware",
+      "identity_keys": [
+        "arxiv:2612.38630",
+        "title:erpjepaalatentworldmodelforplanninginenterprisesoftware"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38689",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T13:22:46.261424+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ic2imaginecomparecorrectplanningwithworldmodelsforaerialimagegoalnavigation",
+      "identity_keys": [
+        "arxiv:2612.38689",
+        "title:ic2imaginecomparecorrectplanningwithworldmodelsforaerialimagegoalnavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.38897",
+      "category": "frontier",
+      "first_sent_at": "2026-12-24T13:22:46.562895+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "llavaonevision25towardscodecnativefullframeratestreamingintelligence",
+      "identity_keys": [
+        "arxiv:2612.38897",
+        "title:llavaonevision25towardscodecnativefullframeratestreamingintelligence"
+      ]
     }
   ]
 }
