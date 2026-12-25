@@ -55642,6 +55642,104 @@
         "arxiv:2611.33010",
         "title:embodiedaifailsthemirrortesthowasimplemirrorbreaksrobotpolicies"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-026-78962-3",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-25T16:42:41.033596+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-026-78962-3",
+      "venue": "Nature Communications",
+      "title_key": "vaetracermutationguidedlineagereconstructionandgenerationalstateinferencefromscrnaseq",
+      "identity_keys": [
+        "doi:10.1038/s41467-026-78962-3",
+        "title:vaetracermutationguidedlineagereconstructionandgenerationalstateinferencefromscrnaseq"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.11.16.767195",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-25T16:42:42.193682+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.11.16.767195",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "recoveringmissingregulationsbymultiplexgraphaggregationofgrnpredictionstechnicalreport",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.11.16.767195",
+        "title:recoveringmissingregulationsbymultiplexgraphaggregationofgrnpredictionstechnicalreport"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40707",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T16:42:43.295655+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "benchsagebuildingexecutableagentbenchmarksfromplainlanguagerequests",
+      "identity_keys": [
+        "arxiv:2612.40707",
+        "title:benchsagebuildingexecutableagentbenchmarksfromplainlanguagerequests"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40879",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T16:42:43.709511+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "applicationsofworldmodelsinautonomousdriving",
+      "identity_keys": [
+        "arxiv:2612.40879",
+        "title:applicationsofworldmodelsinautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40608",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T16:42:44.435016+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aurigaatomhierarchicalcompositionofdeliberativeplannersandactionmodelsforbimanualmanipulation",
+      "identity_keys": [
+        "arxiv:2612.40608",
+        "title:aurigaatomhierarchicalcompositionofdeliberativeplannersandactionmodelsforbimanualmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35311",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T16:42:44.951474+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anagenticsystemforautomatedevidencegroundedechocardiographyinterpretation",
+      "identity_keys": [
+        "arxiv:2611.35311",
+        "title:anagenticsystemforautomatedevidencegroundedechocardiographyinterpretation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38051",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T16:42:45.465011+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "larkupvideotowardsefficientandgroundedagenticlongformvideoquestionanswering",
+      "identity_keys": [
+        "arxiv:2611.38051",
+        "title:larkupvideotowardsefficientandgroundedagenticlongformvideoquestionanswering"
+      ]
     }
   ]
 }
