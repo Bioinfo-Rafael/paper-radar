@@ -55544,6 +55544,104 @@
         "arxiv:2612.38929",
         "title:roboweaveaprobabilisticneuralskillgraphforcontinualdecoupledmanipulation"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41284",
+      "category": "ml",
+      "first_sent_at": "2026-12-25T13:09:04.185922+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "axelaxialattentionwithcenteredlinearcompensationforefficientvideodiffusion",
+      "identity_keys": [
+        "arxiv:2612.41284",
+        "title:axelaxialattentionwithcenteredlinearcompensationforefficientvideodiffusion"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40441",
+      "category": "ml",
+      "first_sent_at": "2026-12-25T13:09:04.926326+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whydosofewtokenssufficeforonpolicydistillationagradientbasedanalysis",
+      "identity_keys": [
+        "arxiv:2612.40441",
+        "title:whydosofewtokenssufficeforonpolicydistillationagradientbasedanalysis"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40874",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T13:09:05.638127+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "howcanexistinglabinstrumentsbecomeselfdrivingafirstlookatkvmbasedcomputeruseagents",
+      "identity_keys": [
+        "arxiv:2612.40874",
+        "title:howcanexistinglabinstrumentsbecomeselfdrivingafirstlookatkvmbasedcomputeruseagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40948",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T13:09:06.224522+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "splatworldsscalingvisualenvironmentdiversitywith3dgaussiansplattingworldmodelforgeneralizablerobotmanipulation",
+      "identity_keys": [
+        "arxiv:2612.40948",
+        "title:splatworldsscalingvisualenvironmentdiversitywith3dgaussiansplattingworldmodelforgeneralizablerobotmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40796",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T13:09:07.118654+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "origin0embracingactioncentricphysicalaipretraining",
+      "identity_keys": [
+        "arxiv:2612.40796",
+        "title:origin0embracingactioncentricphysicalaipretraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.32663",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T13:09:07.398054+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "economicworldmodel",
+      "identity_keys": [
+        "arxiv:2611.32663",
+        "title:economicworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.33010",
+      "category": "frontier",
+      "first_sent_at": "2026-12-25T13:09:07.901929+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "embodiedaifailsthemirrortesthowasimplemirrorbreaksrobotpolicies",
+      "identity_keys": [
+        "arxiv:2611.33010",
+        "title:embodiedaifailsthemirrortesthowasimplemirrorbreaksrobotpolicies"
+      ]
     }
   ]
 }
