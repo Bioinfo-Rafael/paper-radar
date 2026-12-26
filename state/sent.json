@@ -56020,6 +56020,146 @@
         "arxiv:2612.41410",
         "title:geoplangeometricfoundationmodelasaplanner"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35775",
+      "category": "ml",
+      "first_sent_at": "2026-12-26T15:51:54.617218+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "textpartconceptsaunifiedmechanismforfinegrainedpartlocalizationandgeneration",
+      "identity_keys": [
+        "arxiv:2611.35775",
+        "title:textpartconceptsaunifiedmechanismforfinegrainedpartlocalizationandgeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35805",
+      "category": "ml",
+      "first_sent_at": "2026-12-26T15:51:54.936872+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "frequencyawaretexttomotiongeneration",
+      "identity_keys": [
+        "arxiv:2611.35805",
+        "title:frequencyawaretexttomotiongeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36163",
+      "category": "ml",
+      "first_sent_at": "2026-12-26T15:51:55.330027+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "constellalearningwhatgoeswherethroughconfigurationalbindinginvisionlanguagemodels",
+      "identity_keys": [
+        "arxiv:2611.36163",
+        "title:constellalearningwhatgoeswherethroughconfigurationalbindinginvisionlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36219",
+      "category": "ml",
+      "first_sent_at": "2026-12-26T15:51:55.493375+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "loopedwamefficientroboticmanipulationvialoopedworldactionmodeling",
+      "identity_keys": [
+        "arxiv:2611.36219",
+        "title:loopedwamefficientroboticmanipulationvialoopedworldactionmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35885",
+      "category": "ml",
+      "first_sent_at": "2026-12-26T15:51:55.728992+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spatiotemporalmessageflowadapterforgeneralizablefaceforgerydetection",
+      "identity_keys": [
+        "arxiv:2611.35885",
+        "title:spatiotemporalmessageflowadapterforgeneralizablefaceforgerydetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35868",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T15:51:56.155726+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "deltasciencebenchmarkingaiagentsonrealscientificproblems",
+      "identity_keys": [
+        "arxiv:2611.35868",
+        "title:deltasciencebenchmarkingaiagentsonrealscientificproblems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36706",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T15:51:56.317501+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "memrsilearningselfimprovingmemoryagentsviarecursivepolicyharnessevolution",
+      "identity_keys": [
+        "arxiv:2611.36706",
+        "title:memrsilearningselfimprovingmemoryagentsviarecursivepolicyharnessevolution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36559",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T15:51:56.506895+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reinforcementbuildingtowardselfimprovingharnessesfordefensivesoftwaresecurityagents",
+      "identity_keys": [
+        "arxiv:2611.36559",
+        "title:reinforcementbuildingtowardselfimprovingharnessesfordefensivesoftwaresecurityagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36670",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T15:51:56.953298+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "leafdoagentaspolicyrobotsnoticeandfixtheirownfailures",
+      "identity_keys": [
+        "arxiv:2611.36670",
+        "title:leafdoagentaspolicyrobotsnoticeandfixtheirownfailures"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36260",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T15:51:57.117813+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "huscalescalabletaskleveldatagenerationforhumanoidlocomanipulationwithkeypointvla",
+      "identity_keys": [
+        "arxiv:2611.36260",
+        "title:huscalescalabletaskleveldatagenerationforhumanoidlocomanipulationwithkeypointvla"
+      ]
     }
   ]
 }
