@@ -55810,6 +55810,76 @@
         "arxiv:2612.40577",
         "title:codingagentsastaskcompilersfromspecificationstostatecentricvisualcontrolspecialists"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41156",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T05:35:40.596433+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "spatialworldmodelspatiallystructuredlatentdynamicsandplanning",
+      "identity_keys": [
+        "arxiv:2612.41156",
+        "title:spatialworldmodelspatiallystructuredlatentdynamicsandplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41447",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T05:35:40.896468+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stronglylanguagecentriccausalworldmodels",
+      "identity_keys": [
+        "arxiv:2612.41447",
+        "title:stronglylanguagecentriccausalworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40834",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T05:35:41.135618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldpacephysicallyalignedposttrainingforreliableworldmodeling",
+      "identity_keys": [
+        "arxiv:2612.40834",
+        "title:worldpacephysicallyalignedposttrainingforreliableworldmodeling"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41273",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T05:35:41.810161+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfevolvingagenticverificationofdrivingvlasviaactionlevelpriorcorrections",
+      "identity_keys": [
+        "arxiv:2612.41273",
+        "title:selfevolvingagenticverificationofdrivingvlasviaactionlevelpriorcorrections"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tro.2026.3763891",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T05:35:42.825841+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tro.2026.3763891",
+      "venue": "IEEE Transactions on Robotics",
+      "title_key": "fastersamplingbasedmotionplanningviarestarts",
+      "identity_keys": [
+        "doi:10.1109/tro.2026.3763891",
+        "title:fastersamplingbasedmotionplanningviarestarts"
+      ]
     }
   ]
 }
