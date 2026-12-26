@@ -55740,6 +55740,76 @@
         "arxiv:2611.38051",
         "title:larkupvideotowardsefficientandgroundedagenticlongformvideoquestionanswering"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40549",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T00:59:08.953929+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "loopruaaselfimprovingrobotuseagentthewinningsolutiontophyrc2027phase1",
+      "identity_keys": [
+        "arxiv:2612.40549",
+        "title:loopruaaselfimprovingrobotuseagentthewinningsolutiontophyrc2027phase1"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40732",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T00:59:09.550046+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lsjepalearninglongshorttermdynamicsforfastlatentplanning",
+      "identity_keys": [
+        "arxiv:2612.40732",
+        "title:lsjepalearninglongshorttermdynamicsforfastlatentplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35161",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T00:59:10.005548+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whattransfersfromjudginggraspsgradedactionassessmentaspretrainingforvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2611.35161",
+        "title:whattransfersfromjudginggraspsgradedactionassessmentaspretrainingforvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40741",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T00:59:10.246366+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "r3mwamrethinkingendtoendmemorysupervisionforhistorydependentroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.40741",
+        "title:r3mwamrethinkingendtoendmemorysupervisionforhistorydependentroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40577",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T00:59:10.832825+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "codingagentsastaskcompilersfromspecificationstostatecentricvisualcontrolspecialists",
+      "identity_keys": [
+        "arxiv:2612.40577",
+        "title:codingagentsastaskcompilersfromspecificationstostatecentricvisualcontrolspecialists"
+      ]
     }
   ]
 }
