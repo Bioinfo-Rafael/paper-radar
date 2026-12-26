@@ -55880,6 +55880,76 @@
         "doi:10.1109/tro.2026.3763891",
         "title:fastersamplingbasedmotionplanningviarestarts"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41455",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T09:43:52.701507+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldshoptrainingfreesceneeditingforinteractiveworldmodels",
+      "identity_keys": [
+        "arxiv:2612.41455",
+        "title:worldshoptrainingfreesceneeditingforinteractiveworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.20556",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T09:43:53.105862+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vharnessformallyverifyingaiagentharnessesviaamicrokernelarchitecture",
+      "identity_keys": [
+        "arxiv:2612.20556",
+        "title:vharnessformallyverifyingaiagentharnessesviaamicrokernelarchitecture"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40869",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T09:43:53.345990+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "duplexonerealtimetoolandcomputerusewithasinglefullduplexpolicy",
+      "identity_keys": [
+        "arxiv:2612.40869",
+        "title:duplexonerealtimetoolandcomputerusewithasinglefullduplexpolicy"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.ael8602",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T09:43:53.636202+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.ael8602",
+      "venue": "Science Robotics",
+      "title_key": "smalldronesfromagileflighttoembodiedautonomy",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.ael8602",
+        "title:smalldronesfromagileflighttoembodiedautonomy"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746142",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T09:43:53.929936+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746142",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "gfnppgeneralizableflexibleneedlepathplanningviaaunifiedreinforcementlearningframework",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746142",
+        "title:gfnppgeneralizableflexibleneedlepathplanningviaaunifiedreinforcementlearningframework"
+      ]
     }
   ]
 }
