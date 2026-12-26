@@ -55950,6 +55950,76 @@
         "doi:10.1109/lra.2026.3746142",
         "title:gfnppgeneralizableflexibleneedlepathplanningviaaunifiedreinforcementlearningframework"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40603",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T12:33:21.357272+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gramgeometricrelationalactionmodelforroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.40603",
+        "title:gramgeometricrelationalactionmodelforroboticmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.37744",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T12:33:21.698286+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nestedmoelearningamodelfamilyacrossmemorybudgetsfromonepretrainedmoe",
+      "identity_keys": [
+        "arxiv:2612.37744",
+        "title:nestedmoelearningamodelfamilyacrossmemorybudgetsfromonepretrainedmoe"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41332",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T12:33:21.925060+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cadflowevaluatingmultimodalagentsonproductivitytasksviaprofessionalcadworkflows",
+      "identity_keys": [
+        "arxiv:2612.41332",
+        "title:cadflowevaluatingmultimodalagentsonproductivitytasksviaprofessionalcadworkflows"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40959",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T12:33:22.148846+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "complexluanevidenceassistedmultimodaldatasetforcomplexlandusesegmentation",
+      "identity_keys": [
+        "arxiv:2612.40959",
+        "title:complexluanevidenceassistedmultimodaldatasetforcomplexlandusesegmentation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41410",
+      "category": "frontier",
+      "first_sent_at": "2026-12-26T12:33:22.343651+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "geoplangeometricfoundationmodelasaplanner",
+      "identity_keys": [
+        "arxiv:2612.41410",
+        "title:geoplangeometricfoundationmodelasaplanner"
+      ]
     }
   ]
 }
