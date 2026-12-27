@@ -56443,6 +56443,104 @@
         "arxiv:2611.36123",
         "title:greedyresourceallocationforonlineestimationofindependentbernoulliprocesses"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38321",
+      "category": "ml",
+      "first_sent_at": "2026-12-27T16:13:53.531362+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learneddifferentiablephysicsforplanningwithanddesigningdeformablemanipulationtools",
+      "identity_keys": [
+        "arxiv:2611.38321",
+        "title:learneddifferentiablephysicsforplanningwithanddesigningdeformablemanipulationtools"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38139",
+      "category": "ml",
+      "first_sent_at": "2026-12-27T16:13:53.789680+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "notasspecializedasyouthinkauditingindomainretentionaftervlmposttraining",
+      "identity_keys": [
+        "arxiv:2611.38139",
+        "title:notasspecializedasyouthinkauditingindomainretentionaftervlmposttraining"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37495",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T16:13:54.639309+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cytocoscientistdriftresistantautonomousbiologicaldiscoverywithre2act",
+      "identity_keys": [
+        "arxiv:2611.37495",
+        "title:cytocoscientistdriftresistantautonomousbiologicaldiscoverywithre2act"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38266",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T16:13:55.195074+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "escapingtheonesteptraptemporalshortcutsandstoppedoptionsemigroupsforjumpyworldmodels",
+      "identity_keys": [
+        "arxiv:2611.38266",
+        "title:escapingtheonesteptraptemporalshortcutsandstoppedoptionsemigroupsforjumpyworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38195",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T16:13:55.690224+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "contingencyplanningwithlatentworldmodelsunderirreversibleoutcomes",
+      "identity_keys": [
+        "arxiv:2611.38195",
+        "title:contingencyplanningwithlatentworldmodelsunderirreversibleoutcomes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37282",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T16:13:56.191844+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "zegolargescaleegocentrichumanmanipulationvideocurationfromunconstrainedwebvideos",
+      "identity_keys": [
+        "arxiv:2611.37282",
+        "title:zegolargescaleegocentrichumanmanipulationvideocurationfromunconstrainedwebvideos"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1117/12.3133926",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T16:13:56.902670+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1117/12.3133926",
+      "venue": "International Conference on Mechanical, Electronic Engineering, and Machine Learning (MEEML 2026)",
+      "title_key": "deepreinforcementlearningwithtrafficbigdataforregionaltrafficsignalcooperativeoptimizationandcontrolstrategyevaluation",
+      "identity_keys": [
+        "doi:10.1117/12.3133926",
+        "title:deepreinforcementlearningwithtrafficbigdataforregionaltrafficsignalcooperativeoptimizationandcontrolstrategyevaluation"
+      ]
     }
   ]
 }
