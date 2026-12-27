@@ -56160,6 +56160,76 @@
         "arxiv:2611.36260",
         "title:huscalescalabletaskleveldatagenerationforhumanoidlocomanipulationwithkeypointvla"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36334",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T00:32:27.445804+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "boschdreams7vcontrollablesurroundviewvideoworldmodelforlonghorizonautonomousdriving",
+      "identity_keys": [
+        "arxiv:2611.36334",
+        "title:boschdreams7vcontrollablesurroundviewvideoworldmodelforlonghorizonautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36153",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T00:32:27.610275+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fewerstepsbetterplanssamplingvarianceinflowmatchingnavigationworldmodels",
+      "identity_keys": [
+        "arxiv:2611.36153",
+        "title:fewerstepsbetterplanssamplingvarianceinflowmatchingnavigationworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36676",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T00:32:27.787273+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "howmuchweightcanyourllmbenchbenchmarkingweightspaceprogrammingonopenlanguagemodels",
+      "identity_keys": [
+        "arxiv:2611.36676",
+        "title:howmuchweightcanyourllmbenchbenchmarkingweightspaceprogrammingonopenlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36088",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T00:32:28.025529+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "longwmbenchbenchmarkingpersistentandnavigableworldsoverlonghorizoninteraction",
+      "identity_keys": [
+        "arxiv:2611.36088",
+        "title:longwmbenchbenchmarkingpersistentandnavigableworldsoverlonghorizoninteraction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36715",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T00:32:28.402199+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "motionmemselfsupervisedmotiontokensasmemoryforvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2611.36715",
+        "title:motionmemselfsupervisedmotiontokensasmemoryforvisionlanguageactionpolicies"
+      ]
     }
   ]
 }
