@@ -56230,6 +56230,76 @@
         "arxiv:2611.36715",
         "title:motionmemselfsupervisedmotiontokensasmemoryforvisionlanguageactionpolicies"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.35981",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T05:15:33.666211+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stagebystagecoordinatingvisionlanguageactionpolicyandcodeaspolicyforlonghorizonmanipulation",
+      "identity_keys": [
+        "arxiv:2611.35981",
+        "title:stagebystagecoordinatingvisionlanguageactionpolicyandcodeaspolicyforlonghorizonmanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36588",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T05:15:34.326104+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "planningwithexpectedfreeenergyinlearnedworldmodels",
+      "identity_keys": [
+        "arxiv:2611.36588",
+        "title:planningwithexpectedfreeenergyinlearnedworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41128",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T05:15:34.605124+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mfopdonpolicydistillationformultitaskflowvlas",
+      "identity_keys": [
+        "arxiv:2612.41128",
+        "title:mfopdonpolicydistillationformultitaskflowvlas"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41122",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T05:15:34.894939+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "hyvigsslamhybridgaussiansplattingslamwithclassicalvisualinertialestimationandgeometricfoundationmodel",
+      "identity_keys": [
+        "arxiv:2612.41122",
+        "title:hyvigsslamhybridgaussiansplattingslamwithclassicalvisualinertialestimationandgeometricfoundationmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.40565",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T05:16:20.134807+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "macnavmultiagentcollaborativenavigationviatextbasedreasoningtracesharing",
+      "identity_keys": [
+        "arxiv:2612.40565",
+        "title:macnavmultiagentcollaborativenavigationviatextbasedreasoningtracesharing"
+      ]
     }
   ]
 }
