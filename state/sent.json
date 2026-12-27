@@ -56300,6 +56300,77 @@
         "arxiv:2612.40565",
         "title:macnavmultiagentcollaborativenavigationviatextbasedreasoningtracesharing"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41259",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T09:54:31.176806+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "societyfoldadaptivemultiscalesimulationwithasocialworldmodel",
+      "identity_keys": [
+        "arxiv:2612.41259",
+        "title:societyfoldadaptivemultiscalesimulationwithasocialworldmodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41434",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T09:54:31.705305+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "prodigitowardsgeneralizeddexterousmanipulationwithagenticpolicies",
+      "identity_keys": [
+        "arxiv:2612.41434",
+        "title:prodigitowardsgeneralizeddexterousmanipulationwithagenticpolicies"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.34218/araiccddingaa_01_02_004",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T09:54:32.067178+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.34218/araiccddingaa_01_02_004",
+      "venue": null,
+      "title_key": "collaborativeaiagentsversusindividualaiagentsanempiricalevaluationofmultiagentarchitecturesforcomplextaskexecution",
+      "identity_keys": [
+        "doi:10.34218/araiccddingaa_01_02_004",
+        "openalex:w7254197178",
+        "title:collaborativeaiagentsversusindividualaiagentsanempiricalevaluationofmultiagentarchitecturesforcomplextaskexecution"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36220",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T09:54:32.198463+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "arch3dagenticreconstructionofhierarchical3dbuildingmodels",
+      "identity_keys": [
+        "arxiv:2611.36220",
+        "title:arch3dagenticreconstructionofhierarchical3dbuildingmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36182",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T09:54:32.345576+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "automatingdomainmodelgenerationandrefinementsforllmsymbolicplanningviasemanticenrichedagenticframework",
+      "identity_keys": [
+        "arxiv:2611.36182",
+        "title:automatingdomainmodelgenerationandrefinementsforllmsymbolicplanningviasemanticenrichedagenticframework"
+      ]
     }
   ]
 }
