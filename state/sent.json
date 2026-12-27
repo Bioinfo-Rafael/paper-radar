@@ -56371,6 +56371,78 @@
         "arxiv:2611.36182",
         "title:automatingdomainmodelgenerationandrefinementsforllmsymbolicplanningviasemanticenrichedagenticframework"
       ]
+    },
+    {
+      "canonical_id": "doi:10.83249/rpxj-hz69",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T12:33:43.201997+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.83249/rpxj-hz69",
+      "venue": "alphaXiv",
+      "title_key": "recursiveselfimprovementthefoundationsofselftransformingintelligence",
+      "identity_keys": [
+        "doi:10.83249/rpxj-hz69",
+        "openalex:w7254172222",
+        "title:recursiveselfimprovementthefoundationsofselftransformingintelligence"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1002/alz71971_013780",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T12:33:43.386768+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/alz71971_013780",
+      "venue": "Alzheimer's & Dementia",
+      "title_key": "executiongroundedaiscientistforautonomousalzheimersdrugtargetdiscovery",
+      "identity_keys": [
+        "doi:10.1002/alz71971_013780",
+        "openalex:w7253884522",
+        "title:executiongroundedaiscientistforautonomousalzheimersdrugtargetdiscovery"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36650",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T12:33:44.465475+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coworkerbenchevaluatingaiagentsascoworkersinalivingorganization",
+      "identity_keys": [
+        "arxiv:2611.36650",
+        "title:coworkerbenchevaluatingaiagentsascoworkersinalivingorganization"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36164",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T12:33:44.630417+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "framinggoaldirectedreasoningwithcritiquecentricrefinementforllmsymbolicplanning",
+      "identity_keys": [
+        "arxiv:2611.36164",
+        "title:framinggoaldirectedreasoningwithcritiquecentricrefinementforllmsymbolicplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.36123",
+      "category": "frontier",
+      "first_sent_at": "2026-12-27T12:33:44.795167+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "greedyresourceallocationforonlineestimationofindependentbernoulliprocesses",
+      "identity_keys": [
+        "arxiv:2611.36123",
+        "title:greedyresourceallocationforonlineestimationofindependentbernoulliprocesses"
+      ]
     }
   ]
 }
