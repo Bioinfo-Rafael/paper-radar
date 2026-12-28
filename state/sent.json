@@ -56541,6 +56541,94 @@
         "doi:10.1117/12.3133926",
         "title:deepreinforcementlearningwithtrafficbigdataforregionaltrafficsignalcooperativeoptimizationandcontrolstrategyevaluation"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1145/3799902.3811130",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T00:39:56.673761+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1145/3799902.3811130",
+      "venue": "ACM SIGGRAPH Conference (SIGGRAPH)",
+      "title_key": "generative3dgaussianswithlearneddensitycontrol",
+      "identity_keys": [
+        "doi:10.1145/3799902.3811130",
+        "openalex:w7169121527",
+        "title:generative3dgaussianswithlearneddensitycontrol"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25023637",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T00:39:57.530896+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25023637",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "rhhswarmrecursivehypernodehypergraphswarmadynamicrecursivehypernodehypergraphmathematicalmodelforaiagentswarms",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25023637",
+        "openalex:w7250110801",
+        "title:rhhswarmrecursivehypernodehypergraphswarmadynamicrecursivehypernodehypergraphmathematicalmodelforaiagentswarms"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25070408",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T00:39:57.719472+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25070408",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "iorxielhereditarycorrigibilityininfinitestaterecursivelyselfimprovingaitransfinitesynthesisexactcomputabilityboundariesstatisticalnonidentifiabilityandprovableenforcement",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25070408",
+        "openalex:w7250201236",
+        "title:iorxielhereditarycorrigibilityininfinitestaterecursivelyselfimprovingaitransfinitesynthesisexactcomputabilityboundariesstatisticalnonidentifiabilityandprovableenforcement"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25071876",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T00:39:57.966642+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25071876",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "eunelyxiiexactinformationqueryfrontiersforlosslessmultipathspeculativedecodingoptimalpathselectionadaptiveteacherverificationandfoundationsforacceleratedrecursiveaiselfimprovement",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25071876",
+        "openalex:w7250267838",
+        "title:eunelyxiiexactinformationqueryfrontiersforlosslessmultipathspeculativedecodingoptimalpathselectionadaptiveteacherverificationandfoundationsforacceleratedrecursiveaiselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38331",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T00:39:58.401263+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "anserlearningankleandsteppingexploitationforrobusthumanoidcontrolbasedonreducedorderrepresentations",
+      "identity_keys": [
+        "arxiv:2611.38331",
+        "title:anserlearningankleandsteppingexploitationforrobusthumanoidcontrolbasedonreducedorderrepresentations"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37844",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T00:39:58.796563+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ambianytimemodelbasedimprovement",
+      "identity_keys": [
+        "arxiv:2611.37844",
+        "title:ambianytimemodelbasedimprovement"
+      ]
     }
   ]
 }
