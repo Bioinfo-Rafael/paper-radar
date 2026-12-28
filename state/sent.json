@@ -56771,6 +56771,146 @@
         "arxiv:2611.37512",
         "title:glancelthumanplanningawaremodellingforlongtermpedestriancrossingprediction"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38768",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T15:35:05.161163+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "amultigranularityselfguidinggraphdiffusionmodelforpredictingprivatecaractivity",
+      "identity_keys": [
+        "arxiv:2611.38768",
+        "title:amultigranularityselfguidinggraphdiffusionmodelforpredictingprivatecaractivity"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38396",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T15:35:05.569641+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "llmrationaledistillationforspacecraftmechanismhealthmonitoring",
+      "identity_keys": [
+        "arxiv:2611.38396",
+        "title:llmrationaledistillationforspacecraftmechanismhealthmonitoring"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38487",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T15:35:06.337198+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thegeometryofforgettingandplasticityincontinuallearningaboundaryanchoredthreeprotocolanalysisframework",
+      "identity_keys": [
+        "arxiv:2611.38487",
+        "title:thegeometryofforgettingandplasticityincontinuallearningaboundaryanchoredthreeprotocolanalysisframework"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38543",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T15:35:06.605479+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mddoananalyticalspectraloperatorforsupervisedcontrastiverepresentationlearningoncontinuoussignals",
+      "identity_keys": [
+        "arxiv:2611.38543",
+        "title:mddoananalyticalspectraloperatorforsupervisedcontrastiverepresentationlearningoncontinuoussignals"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39103",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T15:35:07.046185+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reconavondemandcompensationforquantizedvisionandlanguagenavigation",
+      "identity_keys": [
+        "arxiv:2611.39103",
+        "title:reconavondemandcompensationforquantizedvisionandlanguagenavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38921",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T15:35:08.627946+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "closedformactionprojectionforconstrainedworldmodelplanninginrobotics",
+      "identity_keys": [
+        "arxiv:2611.38921",
+        "title:closedformactionprojectionforconstrainedworldmodelplanninginrobotics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39146",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T15:35:08.856709+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "amultidomainphysicalaiagentforoperatingenergysystems",
+      "identity_keys": [
+        "arxiv:2611.39146",
+        "title:amultidomainphysicalaiagentforoperatingenergysystems"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38699",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T15:35:09.058424+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dexwmbenchevaluatingfinegrainedcontrolandinteractionfidelityfordexterousworldmodels",
+      "identity_keys": [
+        "arxiv:2611.38699",
+        "title:dexwmbenchevaluatingfinegrainedcontrolandinteractionfidelityfordexterousworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39018",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T15:35:09.244504+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fromrobotexecutiontracestomonitoringgraphscombiningvlmsandllmsforinterpretableskillmonitoring",
+      "identity_keys": [
+        "arxiv:2611.39018",
+        "title:fromrobotexecutiontracestomonitoringgraphscombiningvlmsandllmsforinterpretableskillmonitoring"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38435",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T15:35:09.710229+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reflexmemfastverifiedmemoryforagenticvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2611.38435",
+        "title:reflexmemfastverifiedmemoryforagenticvisionlanguageactionpolicies"
+      ]
     }
   ]
 }
