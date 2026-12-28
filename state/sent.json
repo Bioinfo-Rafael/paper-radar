@@ -56629,6 +56629,78 @@
         "arxiv:2611.37844",
         "title:ambianytimemodelbasedimprovement"
       ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25242509",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T05:53:43.942536+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25242509",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "syerinalulanguagefreegeometricrecursiveselfimprovementthroughselfrewritingneurallearningrulesmultiplicativeerrorcancellationautonomoushiddenframediscoverybinaryneuraleseandexactspectralverificationofsuccessiveintelligenceupdates",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25242509",
+        "openalex:w7252460203",
+        "title:syerinalulanguagefreegeometricrecursiveselfimprovementthroughselfrewritingneurallearningrulesmultiplicativeerrorcancellationautonomoushiddenframediscoverybinaryneuraleseandexactspectralverificationofsuccessiveintelligenceupdates"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25068144",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T05:53:44.141009+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25068144",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "seoryxaiimathematicalfoundationsofverifiablerecursiveselfimprovementsharpcounterexamplestoselfcoherenceoptimizationexactrecoveryconditionsandinformationtheoreticallyminimallearningcertificates",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25068144",
+        "openalex:w7250274929",
+        "title:seoryxaiimathematicalfoundationsofverifiablerecursiveselfimprovementsharpcounterexamplestoselfcoherenceoptimizationexactrecoveryconditionsandinformationtheoreticallyminimallearningcertificates"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/tro.2026.3766756",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T05:53:44.674865+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/tro.2026.3766756",
+      "venue": "IEEE Transactions on Robotics",
+      "title_key": "taskandmotionplanningonscenegraphsforlonghorizonobjectrearrangement",
+      "identity_keys": [
+        "doi:10.1109/tro.2026.3766756",
+        "title:taskandmotionplanningonscenegraphsforlonghorizonobjectrearrangement"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37703",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T05:53:44.869643+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cotfactorysynthesizingthemissingreasoninginagenttrajectories",
+      "identity_keys": [
+        "arxiv:2611.37703",
+        "title:cotfactorysynthesizingthemissingreasoninginagenttrajectories"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37877",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T05:53:45.260863+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "echomeritunifyingclinicalexperiencetoolcorrectionanddeterministicverificationforechocardiographyagents",
+      "identity_keys": [
+        "arxiv:2611.37877",
+        "title:echomeritunifyingclinicalexperiencetoolcorrectionanddeterministicverificationforechocardiographyagents"
+      ]
     }
   ]
 }
