@@ -56701,6 +56701,76 @@
         "arxiv:2611.37877",
         "title:echomeritunifyingclinicalexperiencetoolcorrectionanddeterministicverificationforechocardiographyagents"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38268",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T11:08:59.105161+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pan2jointconceptualandperceptualmodelingenablesworldsimulationandsimulativereasoning",
+      "identity_keys": [
+        "arxiv:2611.38268",
+        "title:pan2jointconceptualandperceptualmodelingenablesworldsimulationandsimulativereasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37579",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T11:08:59.298492+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "predictingsightandsoundforaudiovisualperceptionworldmodelingandintuitivephysics",
+      "identity_keys": [
+        "arxiv:2611.37579",
+        "title:predictingsightandsoundforaudiovisualperceptionworldmodelingandintuitivephysics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37909",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T11:08:59.930842+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "piscosourblendingdistillationanddemonstrationsforendtoenddriving",
+      "identity_keys": [
+        "arxiv:2611.37909",
+        "title:piscosourblendingdistillationanddemonstrationsforendtoenddriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37735",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T11:09:00.188496+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "reinforcementlearningforvlasrequiresupdatingonlyasinglelayer",
+      "identity_keys": [
+        "arxiv:2611.37735",
+        "title:reinforcementlearningforvlasrequiresupdatingonlyasinglelayer"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.37512",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T11:09:00.706494+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "glancelthumanplanningawaremodellingforlongtermpedestriancrossingprediction",
+      "identity_keys": [
+        "arxiv:2611.37512",
+        "title:glancelthumanplanningawaremodellingforlongtermpedestriancrossingprediction"
+      ]
     }
   ]
 }
