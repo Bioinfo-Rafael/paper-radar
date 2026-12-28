@@ -56911,6 +56911,147 @@
         "arxiv:2611.38435",
         "title:reflexmemfastverifiedmemoryforagenticvisionlanguageactionpolicies"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1101/gr.282468.126",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-28T20:05:05.889874+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1101/gr.282468.126",
+      "venue": "Genome Research",
+      "title_key": "singlecelllineagepredictionandcellstatetransitionmarkerdiscoverywiththespatiotemporaldynamicdeeplearningframeworksclineagepred",
+      "identity_keys": [
+        "doi:10.1101/gr.282468.126",
+        "title:singlecelllineagepredictionandcellstatetransitionmarkerdiscoverywiththespatiotemporaldynamicdeeplearningframeworksclineagepred"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1117/12.3093030",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T20:05:07.190902+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1117/12.3093030",
+      "venue": "International Conference on Image Processing, Object Detection, and Tracking (IPODT)",
+      "title_key": "asurveyonimagerestorationmethodsbasedondenoisingdiffusionprobabilisticmodelsseriesmodels",
+      "identity_keys": [
+        "doi:10.1117/12.3093030",
+        "openalex:w7117568127",
+        "title:asurveyonimagerestorationmethodsbasedondenoisingdiffusionprobabilisticmodelsseriesmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38491",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T20:05:07.913838+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dreamingindistributionunderstandingtheoutofdistributioncapabilitiesofvideogenerationmodels",
+      "identity_keys": [
+        "arxiv:2611.38491",
+        "title:dreamingindistributionunderstandingtheoutofdistributioncapabilitiesofvideogenerationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38931",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T20:05:08.161656+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "advantagematchingageneralreinforcementlearningframeworkforllmreasoning",
+      "identity_keys": [
+        "arxiv:2611.38931",
+        "title:advantagematchingageneralreinforcementlearningframeworkforllmreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38566",
+      "category": "ml",
+      "first_sent_at": "2026-12-28T20:05:08.967022+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "beyondexpectationtailsensitiverlthroughexponentialutility",
+      "identity_keys": [
+        "arxiv:2611.38566",
+        "title:beyondexpectationtailsensitiverlthroughexponentialutility"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38780",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T20:05:09.954468+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lemmoirememoryconditionedjepaworldmodelsforplanninginchangingworlds",
+      "identity_keys": [
+        "arxiv:2611.38780",
+        "title:lemmoirememoryconditionedjepaworldmodelsforplanninginchangingworlds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38748",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T20:05:10.192649+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "nothingtodisagreeaboutensembledisagreementasanuncertaintyestimateinfrozenfeatureworldmodels",
+      "identity_keys": [
+        "arxiv:2611.38748",
+        "title:nothingtodisagreeaboutensembledisagreementasanuncertaintyestimateinfrozenfeatureworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38427",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T20:05:10.417618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "temporallyabstractbisimulationinlearnedworldmodels",
+      "identity_keys": [
+        "arxiv:2611.38427",
+        "title:temporallyabstractbisimulationinlearnedworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38619",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T20:05:10.902865+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "interscenesamultimodalinteractionevolutiondatasetforvlaevaluationandsafetyvalidationinautomateddriving",
+      "identity_keys": [
+        "arxiv:2611.38619",
+        "title:interscenesamultimodalinteractionevolutiondatasetforvlaevaluationandsafetyvalidationinautomateddriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38993",
+      "category": "frontier",
+      "first_sent_at": "2026-12-28T20:05:11.427932+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "coweaveidentityspecificcontextreasoningforpersistentmulticameratracking",
+      "identity_keys": [
+        "arxiv:2611.38993",
+        "title:coweaveidentityspecificcontextreasoningforpersistentmulticameratracking"
+      ]
     }
   ]
 }
