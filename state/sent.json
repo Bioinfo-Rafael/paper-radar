@@ -57347,6 +57347,76 @@
         "arxiv:2611.38395",
         "title:verificationbeatsvotingiftheverifierisstrongergoldfreeanswerselectionwithoutresolving"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.45358",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T14:37:19.960798+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mimicduocodesigneddifferentiablephysicsandpolicylearningforgeneralhumanoidmotiontrackinginminutes",
+      "identity_keys": [
+        "arxiv:2612.45358",
+        "title:mimicduocodesigneddifferentiablephysicsandpolicylearningforgeneralhumanoidmotiontrackinginminutes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44705",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T14:37:20.363598+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "roboflywheeltowardsadatacentricfoundationforembodiedai",
+      "identity_keys": [
+        "arxiv:2612.44705",
+        "title:roboflywheeltowardsadatacentricfoundationforembodiedai"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44923",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T14:37:20.595779+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "theshipwreckedsailorschallenge15questionsthatspatialmappingtheoriesshouldsupport",
+      "identity_keys": [
+        "arxiv:2612.44923",
+        "title:theshipwreckedsailorschallenge15questionsthatspatialmappingtheoriesshouldsupport"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44547",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T14:37:20.808932+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whendoworldmodelsgetwhatifrightauditingselfimaginedinterventionsviacheckpointforkedrung2cate",
+      "identity_keys": [
+        "arxiv:2612.44547",
+        "title:whendoworldmodelsgetwhatifrightauditingselfimaginedinterventionsviacheckpointforkedrung2cate"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44968",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T14:37:21.277544+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vlmotiongeometrygroundedfoundationmodelplanningfortrainingfreeroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.44968",
+        "title:vlmotiongeometrygroundedfoundationmodelplanningfortrainingfreeroboticmanipulation"
+      ]
     }
   ]
 }
