@@ -57417,6 +57417,190 @@
         "arxiv:2612.44968",
         "title:vlmotiongeometrygroundedfoundationmodelplanningfortrainingfreeroboticmanipulation"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1038/s41467-025-67782-6",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-29T17:18:54.242884+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1038/s41467-025-67782-6",
+      "venue": "Nature communications",
+      "title_key": "geometrypreservingvectorfieldreconstructionofhighdimensionalcellstatedynamicsusingddhodge",
+      "identity_keys": [
+        "doi:10.1038/s41467-025-67782-6",
+        "pubmed:41461643",
+        "title:geometrypreservingvectorfieldreconstructionofhighdimensionalcellstatedynamicsusingddhodge"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.01.06.698060",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-29T17:18:54.706452+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.01.06.698060",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "aunifiedframeworkenablesaccessibledeploymentandcomprehensivebenchmarkingofsinglecellfoundationmodels",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.01.06.698060",
+        "title:aunifiedframeworkenablesaccessibledeploymentandcomprehensivebenchmarkingofsinglecellfoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.01.07.697982",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-29T17:18:54.919330+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.01.07.697982",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "cellwhisperinferenceofdirectcellcellcommunicationfromspatialtranscriptomics",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.01.07.697982",
+        "title:cellwhisperinferenceofdirectcellcellcommunicationfromspatialtranscriptomics"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39427",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T17:18:56.066782+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dreamcountimaginebeforeyoucount",
+      "identity_keys": [
+        "arxiv:2611.39427",
+        "title:dreamcountimaginebeforeyoucount"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39378",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T17:18:56.228794+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "gen3dorientgenerativemodelingof3dstructuredlatentsforobjectorientation",
+      "identity_keys": [
+        "arxiv:2611.39378",
+        "title:gen3dorientgenerativemodelingof3dstructuredlatentsforobjectorientation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39859",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T17:18:56.909798+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "oneprioreveryencoderdistillingwheretolookintohistopathologymil",
+      "identity_keys": [
+        "arxiv:2611.39859",
+        "title:oneprioreveryencoderdistillingwheretolookintohistopathologymil"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39347",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T17:18:57.416799+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ultradporeimaginingllmalignmentasasemisupervisedtask",
+      "identity_keys": [
+        "arxiv:2611.39347",
+        "title:ultradporeimaginingllmalignmentasasemisupervisedtask"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39805",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T17:18:57.913616+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "unieqabenchmarkinghierarchicaleegunderstandingthroughaunifiedquestionansweringformulation",
+      "identity_keys": [
+        "arxiv:2611.39805",
+        "title:unieqabenchmarkinghierarchicaleegunderstandingthroughaunifiedquestionansweringformulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39475",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T17:18:58.648650+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "logolooktogoviataskawareactiveperceptionforendtoendleggedmobility",
+      "identity_keys": [
+        "arxiv:2611.39475",
+        "title:logolooktogoviataskawareactiveperceptionforendtoendleggedmobility"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39553",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T17:18:59.450370+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "awam0agenticworldactionmodelforembodiedintelligence",
+      "identity_keys": [
+        "arxiv:2611.39553",
+        "title:awam0agenticworldactionmodelforembodiedintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39423",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T17:18:59.644477+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "onlineworldmodelboostedplanningformultiagentquadrupedsoccer",
+      "identity_keys": [
+        "arxiv:2611.39423",
+        "title:onlineworldmodelboostedplanningformultiagentquadrupedsoccer"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39991",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T17:19:00.224679+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "languageguidedhierarchicallocomotionforsmallscalebipedalrobotsfromreinforcementlearningtovoicecontrolledmazenavigation",
+      "identity_keys": [
+        "arxiv:2611.39991",
+        "title:languageguidedhierarchicallocomotionforsmallscalebipedalrobotsfromreinforcementlearningtovoicecontrolledmazenavigation"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.5281/zenodo.25696586",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T17:19:00.593047+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.5281/zenodo.25696586",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "title_key": "pearlselectivenondirectivereflectioninanautonomousaiagent",
+      "identity_keys": [
+        "doi:10.5281/zenodo.25696586",
+        "openalex:w7254838893",
+        "title:pearlselectivenondirectivereflectioninanautonomousaiagent"
+      ]
     }
   ]
 }
