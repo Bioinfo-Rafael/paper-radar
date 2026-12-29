@@ -57164,6 +57164,105 @@
         "arxiv:2611.38968",
         "title:jointkvcacheandrecurrentstatequantizationinhybridlinearattentionllms"
       ]
+    },
+    {
+      "canonical_id": "doi:10.1016/j.neucom.2026.134902",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T06:59:52.157773+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "contextawarehierarchicalgnnwithtemporaldecaygraphdiffusionfordynamicgraphanomalydetection",
+      "identity_keys": [
+        "arxiv:2612.43697",
+        "doi:10.1016/j.neucom.2026.134902",
+        "title:contextawarehierarchicalgnnwithtemporaldecaygraphdiffusionfordynamicgraphanomalydetection"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.43938",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T06:59:52.443657+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "atlasguidedanatomicalknowledgeintegrationforrepresentationenhancementinbrainmrifoundationmodels",
+      "identity_keys": [
+        "arxiv:2612.43938",
+        "title:atlasguidedanatomicalknowledgeintegrationforrepresentationenhancementinbrainmrifoundationmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38471",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T06:59:53.159386+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tinydreamerlightweightworldmodelsforrgbuavcontrol",
+      "identity_keys": [
+        "arxiv:2611.38471",
+        "title:tinydreamerlightweightworldmodelsforrgbuavcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38744",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T06:59:53.714293+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "revimrethinkingthememorylifecyclethroughassociativememoryandexperiencelearningforagenticlongvideounderstanding",
+      "identity_keys": [
+        "arxiv:2611.38744",
+        "title:revimrethinkingthememorylifecyclethroughassociativememoryandexperiencelearningforagenticlongvideounderstanding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38421",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T06:59:53.850078+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "waitwhatwasidoinghowcontextcompactionmethodsshapeacodingagentstaskcontinuity",
+      "identity_keys": [
+        "arxiv:2611.38421",
+        "title:waitwhatwasidoinghowcontextcompactionmethodsshapeacodingagentstaskcontinuity"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39088",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T06:59:53.996612+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whenjevhelpsandhurtsdelegatinghighleveldecisionsinllmagentworkflows",
+      "identity_keys": [
+        "arxiv:2611.39088",
+        "title:whenjevhelpsandhurtsdelegatinghighleveldecisionsinllmagentworkflows"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746085",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T06:59:54.153748+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746085",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "adaptivelookaroundenhancingsingleviewvlnviapanoramicperceptionandfailurememoryguidedsearch",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746085",
+        "title:adaptivelookaroundenhancingsingleviewvlnviapanoramicperceptionandfailurememoryguidedsearch"
+      ]
     }
   ]
 }
