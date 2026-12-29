@@ -57263,6 +57263,90 @@
         "doi:10.1109/lra.2026.3746085",
         "title:adaptivelookaroundenhancingsingleviewvlnviapanoramicperceptionandfailurememoryguidedsearch"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44293",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T10:46:30.349619+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "d3llmv2ultrafastagenticdiffusionllmviarewardgatingandonlinedistillation",
+      "identity_keys": [
+        "arxiv:2612.44293",
+        "title:d3llmv2ultrafastagenticdiffusionllmviarewardgatingandonlinedistillation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44748",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T10:46:31.344732+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "zymafalsificationdrivenselfevolvingmodelingacrossmultiscalebiocatalysis",
+      "identity_keys": [
+        "arxiv:2612.44748",
+        "title:zymafalsificationdrivenselfevolvingmodelingacrossmultiscalebiocatalysis"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44518",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T10:46:31.702127+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "codewmrltrainingasmalllanguagemodeltowriteexecutableworldmodelsfromverifierfeedback",
+      "identity_keys": [
+        "arxiv:2612.44518",
+        "title:codewmrltrainingasmalllanguagemodeltowriteexecutableworldmodelsfromverifierfeedback"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.44337",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T10:46:32.260824+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dm1flashtowardsdexterousintelligence",
+      "identity_keys": [
+        "arxiv:2612.44337",
+        "title:dm1flashtowardsdexterousintelligence"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.45040",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T10:46:32.412667+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alphabrain20abraininspiredembodiedfoundationmodelwithultralongmemoryandsafecontrol",
+      "identity_keys": [
+        "arxiv:2612.45040",
+        "title:alphabrain20abraininspiredembodiedfoundationmodelwithultralongmemoryandsafecontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38395",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T10:46:32.789592+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "verificationbeatsvotingiftheverifierisstrongergoldfreeanswerselectionwithoutresolving",
+      "identity_keys": [
+        "arxiv:2611.38395",
+        "title:verificationbeatsvotingiftheverifierisstrongergoldfreeanswerselectionwithoutresolving"
+      ]
     }
   ]
 }
