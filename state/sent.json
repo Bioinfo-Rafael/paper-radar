@@ -57052,6 +57052,118 @@
         "arxiv:2611.38993",
         "title:coweaveidentityspecificcontextreasoningforpersistentmulticameratracking"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.42077",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T03:37:56.834064+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aspectralperspectiveonlatentdiffusionlanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.42077",
+        "title:aspectralperspectiveonlatentdiffusionlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41707",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T03:37:57.407471+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "thespeedaccuracydiversitytrilemmaindiffusionlanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.41707",
+        "title:thespeedaccuracydiversitytrilemmaindiffusionlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41722",
+      "category": "ml",
+      "first_sent_at": "2026-12-29T03:37:57.882314+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "stablectrlresidualoptimalcontrolforonestepimageediting",
+      "identity_keys": [
+        "arxiv:2612.41722",
+        "title:stablectrlresidualoptimalcontrolforonestepimageediting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41525",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T03:37:58.545892+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "backtostateexplicitphysicalstateworldmodelsforcontinuouscontrol",
+      "identity_keys": [
+        "arxiv:2612.41525",
+        "title:backtostateexplicitphysicalstateworldmodelsforcontinuouscontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.42338",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T03:37:58.959663+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "code2world2actioncodeguidedworldactionmodels",
+      "identity_keys": [
+        "arxiv:2612.42338",
+        "title:code2world2actioncodeguidedworldactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38400",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T03:37:59.149372+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "patronusahybridmodularneurosymbolicarchitectureforagenticdrivinginlongtailscenarios",
+      "identity_keys": [
+        "arxiv:2611.38400",
+        "title:patronusahybridmodularneurosymbolicarchitectureforagenticdrivinginlongtailscenarios"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.41976",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T03:37:59.581323+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "realtimecomputeruseagentswithasymmetricselfplay",
+      "identity_keys": [
+        "arxiv:2612.41976",
+        "title:realtimecomputeruseagentswithasymmetricselfplay"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.38968",
+      "category": "frontier",
+      "first_sent_at": "2026-12-29T03:37:59.837921+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "jointkvcacheandrecurrentstatequantizationinhybridlinearattentionllms",
+      "identity_keys": [
+        "arxiv:2611.38968",
+        "title:jointkvcacheandrecurrentstatequantizationinhybridlinearattentionllms"
+      ]
     }
   ]
 }
