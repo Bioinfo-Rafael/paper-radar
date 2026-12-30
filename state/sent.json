@@ -57601,6 +57601,118 @@
         "openalex:w7254838893",
         "title:pearlselectivenondirectivereflectioninanautonomousaiagent"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46102",
+      "category": "ml",
+      "first_sent_at": "2026-12-30T05:58:14.461002+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "derivativeinformedoperatorlearningwithoutderivativedata",
+      "identity_keys": [
+        "arxiv:2612.46102",
+        "title:derivativeinformedoperatorlearningwithoutderivativedata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46644",
+      "category": "ml",
+      "first_sent_at": "2026-12-30T05:58:14.775898+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "draftsparseattentionforparallelspeculativedecoding",
+      "identity_keys": [
+        "arxiv:2612.46644",
+        "title:draftsparseattentionforparallelspeculativedecoding"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46091",
+      "category": "ml",
+      "first_sent_at": "2026-12-30T05:58:15.135373+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "structuralneglectmattersoverfittinganditsmitigationingraphcontrastivelearning",
+      "identity_keys": [
+        "arxiv:2612.46091",
+        "title:structuralneglectmattersoverfittinganditsmitigationingraphcontrastivelearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46500",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T05:58:16.501620+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aselflearninglogicalworldmodelforhyperspectralimageanalysissystemdesignandinitialresults",
+      "identity_keys": [
+        "arxiv:2612.46500",
+        "title:aselflearninglogicalworldmodelforhyperspectralimageanalysissystemdesignandinitialresults"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46224",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T05:58:16.892246+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "baairealaunifiedevaluationframeworkforphysicalaiinrealworldapplications",
+      "identity_keys": [
+        "arxiv:2612.46224",
+        "title:baairealaunifiedevaluationframeworkforphysicalaiinrealworldapplications"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39990",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T05:58:17.967021+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "planningaslikelihoodevaluationascorebasedtheoryofjointembeddingworldmodels",
+      "identity_keys": [
+        "arxiv:2611.39990",
+        "title:planningaslikelihoodevaluationascorebasedtheoryofjointembeddingworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39434",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T05:58:18.115026+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sejepaselfevolvinglatentworldmodels",
+      "identity_keys": [
+        "arxiv:2611.39434",
+        "title:sejepaselfevolvinglatentworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46243",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T05:58:18.481770+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "altervlaavisionlanguageactionmodelwithlatenttemporalchangepredictionforautonomousdriving",
+      "identity_keys": [
+        "arxiv:2612.46243",
+        "title:altervlaavisionlanguageactionmodelwithlatenttemporalchangepredictionforautonomousdriving"
+      ]
     }
   ]
 }
