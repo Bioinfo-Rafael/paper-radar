@@ -57713,6 +57713,76 @@
         "arxiv:2612.46243",
         "title:altervlaavisionlanguageactionmodelwithlatenttemporalchangepredictionforautonomousdriving"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46121",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T10:30:36.312823+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "simpleadexploringtemporalmodelinginscenecentricendtoendautonomousdriving",
+      "identity_keys": [
+        "arxiv:2612.46121",
+        "title:simpleadexploringtemporalmodelinginscenecentricendtoendautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.47186",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T10:30:36.564385+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldbindsurfelanchoredmemoryforpersistentworldgeneration",
+      "identity_keys": [
+        "arxiv:2612.47186",
+        "title:worldbindsurfelanchoredmemoryforpersistentworldgeneration"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46477",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T10:30:37.058351+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whenthegatedoesnotgateboundedmemoryinjectionwithnormalizeddirectionforvisionlanguageactionmodels",
+      "identity_keys": [
+        "arxiv:2612.46477",
+        "title:whenthegatedoesnotgateboundedmemoryinjectionwithnormalizeddirectionforvisionlanguageactionmodels"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.adp7821",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T10:30:37.270503+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.adp7821",
+      "venue": "Science Robotics",
+      "title_key": "miniaturedeepseamorphablerobotwithmultimodallocomotion",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.adp7821",
+        "title:miniaturedeepseamorphablerobotwithmultimodallocomotion"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/scirobotics.ado6187",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T10:30:38.021573+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/scirobotics.ado6187",
+      "venue": "Science Robotics",
+      "title_key": "safetyassuredhighspeednavigationformavs",
+      "identity_keys": [
+        "doi:10.1126/scirobotics.ado6187",
+        "title:safetyassuredhighspeednavigationformavs"
+      ]
     }
   ]
 }
