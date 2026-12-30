@@ -57853,6 +57853,132 @@
         "arxiv:2611.39550",
         "title:asubgoaldrivenrlframeworkforimprovinglonghorizonwebagents"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.18.775275",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-30T20:24:19.297053+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.18.775275",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "comflowanoptimaltransportframeworkfordecipheringintraandintercellularsignalinglandscapesin2dand3dtissuesystems",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.18.775275",
+        "title:comflowanoptimaltransportframeworkfordecipheringintraandintercellularsignalinglandscapesin2dand3dtissuesystems"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.02.12.705506",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-30T20:24:20.320840+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.02.12.705506",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "amechanisticmodelofproteinkinaseadynamicsunderproandantinociceptiveinputs",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.02.12.705506",
+        "title:amechanisticmodelofproteinkinaseadynamicsunderproandantinociceptiveinputs"
+      ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.02.770729",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-30T20:24:20.546824+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.02.770729",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "frommousetohumandualgeometricmappingofcellsandgenesincrossspeciessinglecelltranscriptomes",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770729",
+        "title:frommousetohumandualgeometricmappingofcellsandgenesincrossspeciessinglecelltranscriptomes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00302",
+      "category": "ml",
+      "first_sent_at": "2026-12-30T20:24:21.132833+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "dagpnpplugandplaycausaldiscoverywithdiffusionpriors",
+      "identity_keys": [
+        "arxiv:2612.00302",
+        "title:dagpnpplugandplaycausaldiscoverywithdiffusionpriors"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41536",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T20:24:22.567579+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "golewmlearningobjectcentricworldmodelswithjointglobalandslotprediction",
+      "identity_keys": [
+        "arxiv:2611.41536",
+        "title:golewmlearningobjectcentricworldmodelswithjointglobalandslotprediction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41903",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T20:24:23.189870+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "loopcajointembodied4dworldmodelingwithloopedcomputationandalignedcameraactioncontrol",
+      "identity_keys": [
+        "arxiv:2611.41903",
+        "title:loopcajointembodied4dworldmodelingwithloopedcomputationandalignedcameraactioncontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41449",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T20:24:23.548510+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adatasetandbenchmarkforendoflifedesktopdisassembly",
+      "identity_keys": [
+        "arxiv:2611.41449",
+        "title:adatasetandbenchmarkforendoflifedesktopdisassembly"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41679",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T20:24:23.698123+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "adaptingvisionlanguageactionpoliciestomovingobjectswithkinematicresiduals",
+      "identity_keys": [
+        "arxiv:2611.41679",
+        "title:adaptingvisionlanguageactionpoliciestomovingobjectswithkinematicresiduals"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00445",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T20:24:24.090599+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "oneencodermanynuancesaddingondevicetextclassificationtasksinclosedform",
+      "identity_keys": [
+        "arxiv:2612.00445",
+        "title:oneencodermanynuancesaddingondevicetextclassificationtasksinclosedform"
+      ]
     }
   ]
 }
