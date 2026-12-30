@@ -57783,6 +57783,76 @@
         "doi:10.1126/scirobotics.ado6187",
         "title:safetyassuredhighspeednavigationformavs"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46397",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T13:46:02.697162+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "continualselfimprovementforpersonalagents",
+      "identity_keys": [
+        "arxiv:2612.46397",
+        "title:continualselfimprovementforpersonalagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39809",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T13:46:02.826193+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfimprovingembodiedagentsmakingtheleapfromvirtualtorealworlds",
+      "identity_keys": [
+        "arxiv:2611.39809",
+        "title:selfimprovingembodiedagentsmakingtheleapfromvirtualtorealworlds"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.46826",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T13:46:03.269505+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "topoboundfrompixelproximitytopathtopologyforvisionlanguagereasoningondensemaps",
+      "identity_keys": [
+        "arxiv:2612.46826",
+        "title:topoboundfrompixelproximitytopathtopologyforvisionlanguagereasoningondensemaps"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1126/science.aej0828",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T13:46:03.473259+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1126/science.aej0828",
+      "venue": "Science",
+      "title_key": "decouplingthemolecularoriginsofepilepsyandcognitivedysfunctioninmtorc1mediateddisease",
+      "identity_keys": [
+        "doi:10.1126/science.aej0828",
+        "title:decouplingthemolecularoriginsofepilepsyandcognitivedysfunctioninmtorc1mediateddisease"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.39550",
+      "category": "frontier",
+      "first_sent_at": "2026-12-30T13:46:03.612358+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "asubgoaldrivenrlframeworkforimprovinglonghorizonwebagents",
+      "identity_keys": [
+        "arxiv:2611.39550",
+        "title:asubgoaldrivenrlframeworkforimprovinglonghorizonwebagents"
+      ]
     }
   ]
 }
