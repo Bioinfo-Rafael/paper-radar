@@ -58343,6 +58343,104 @@
         "arxiv:2612.00411",
         "title:formalclawreliableagentcommunicationthroughverificationgroundedprotocol"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.02.770530",
+      "category": "bioinfo",
+      "first_sent_at": "2026-12-31T17:12:11.289484+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.02.770530",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "agenerativemodelforsynthesizingsinglecellproteomicdatasetsfordynamicmodelingofcellsignalingpathways",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.02.770530",
+        "title:agenerativemodelforsynthesizingsinglecellproteomicdatasetsfordynamicmodelingofcellsignalingpathways"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02688",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T17:12:11.962686+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "predictingmulticomponentmixturepropertieswithhierarchicalrepresentationlearning",
+      "identity_keys": [
+        "arxiv:2612.02688",
+        "title:predictingmulticomponentmixturepropertieswithhierarchicalrepresentationlearning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1002/aisy.70684",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T17:12:12.545698+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1002/aisy.70684",
+      "venue": "Advanced Intelligent Systems",
+      "title_key": "integratingdomainspecializedlanguagemodelswithartificialintelligencemeasurementtoolsfordeterministiccontrolofatomicresolutionscanningprobemicroscopy",
+      "identity_keys": [
+        "doi:10.1002/aisy.70684",
+        "title:integratingdomainspecializedlanguagemodelswithartificialintelligencemeasurementtoolsfordeterministiccontrolofatomicresolutionscanningprobemicroscopy"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02901",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T17:12:13.097872+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "qmapfusionrecoveringsharedworldmodelsfromfrozenvaluefunctions",
+      "identity_keys": [
+        "arxiv:2612.02901",
+        "title:qmapfusionrecoveringsharedworldmodelsfromfrozenvaluefunctions"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48468",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T17:12:13.367499+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "s2jepaselfindexedslotsforreconstructionfreestructuredworldmodels",
+      "identity_keys": [
+        "arxiv:2612.48468",
+        "title:s2jepaselfindexedslotsforreconstructionfreestructuredworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48208",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T17:12:13.585769+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "tetrisdogxrevidencebasedhumansupervisionforphysicalaiandembodiedrobots",
+      "identity_keys": [
+        "arxiv:2612.48208",
+        "title:tetrisdogxrevidencebasedhumansupervisionforphysicalaiandembodiedrobots"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04415",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T17:12:14.363033+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "insyncaligningsystem1andsystem2inagenticroboticsviareinforcementlearning",
+      "identity_keys": [
+        "arxiv:2612.04415",
+        "title:insyncaligningsystem1andsystem2inagenticroboticsviareinforcementlearning"
+      ]
     }
   ]
 }
