@@ -58049,6 +58049,146 @@
         "arxiv:2611.41603",
         "title:twobitsperweightonedemopertaskdataefficientw2a4quantizationofvlamodels"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48139",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T05:57:26.076869+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "microdynamicdiffusionlearning4dmicroexpressiondynamicsviaonestepconditionaldenoising",
+      "identity_keys": [
+        "arxiv:2612.48139",
+        "title:microdynamicdiffusionlearning4dmicroexpressiondynamicsviaonestepconditionaldenoising"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.49111",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T05:57:26.554619+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sharedweightsunevenforgettingunlearninginloopedlanguagemodels",
+      "identity_keys": [
+        "arxiv:2612.49111",
+        "title:sharedweightsunevenforgettingunlearninginloopedlanguagemodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48404",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T05:57:26.737103+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "frompretrainedllmstoindustrialgenerativeretrievaladaptationpersonalizationandefficiency",
+      "identity_keys": [
+        "arxiv:2612.48404",
+        "title:frompretrainedllmstoindustrialgenerativeretrievaladaptationpersonalizationandefficiency"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48468",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T05:57:27.095238+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "s2jepaselfindexedslotsforreconstructionfreestructuredworldmodels",
+      "identity_keys": [
+        "arxiv:2612.48468",
+        "title:s2jepaselfindexedslotsforreconstructionfreestructuredworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48748",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T05:58:12.492424+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "pretrainingsuppliesthetargetindimensionreduction",
+      "identity_keys": [
+        "arxiv:2612.48748",
+        "title:pretrainingsuppliesthetargetindimensionreduction"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48797",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T05:58:12.865366+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "selfevolvingaiagentsacquireandtransferexperimentalknowhow",
+      "identity_keys": [
+        "arxiv:2612.48797",
+        "title:selfevolvingaiagentsacquireandtransferexperimentalknowhow"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48086",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T05:58:13.013473+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "organicbenchcanlargelanguagemodelsreasonlikechemists",
+      "identity_keys": [
+        "arxiv:2612.48086",
+        "title:organicbenchcanlargelanguagemodelsreasonlikechemists"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.49133",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T05:58:13.402668+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "doweneedagentsattesttimerethinkingagenticvisionandlanguagenavigation",
+      "identity_keys": [
+        "arxiv:2612.49133",
+        "title:doweneedagentsattesttimerethinkingagenticvisionandlanguagenavigation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41423",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T05:58:13.962884+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "murisamapcentricmultimodalmodelandbenchmarkforindoorspatialreasoning",
+      "identity_keys": [
+        "arxiv:2611.41423",
+        "title:murisamapcentricmultimodalmodelandbenchmarkforindoorspatialreasoning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41425",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T05:58:59.174295+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "openqlawv2aunifiedagenticaiassistantforanalysisof2dquantummaterials",
+      "identity_keys": [
+        "arxiv:2611.41425",
+        "title:openqlawv2aunifiedagenticaiassistantforanalysisof2dquantummaterials"
+      ]
     }
   ]
 }
