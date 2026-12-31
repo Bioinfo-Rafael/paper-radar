@@ -58273,6 +58273,76 @@
         "arxiv:2612.00260",
         "title:auditmapselfauditingspatialvideoagentswithpersistentmap"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48915",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T13:52:44.920359+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "evimapmeasuredevidenceasmemoryforselfimprovingllmagentharnesses",
+      "identity_keys": [
+        "arxiv:2612.48915",
+        "title:evimapmeasuredevidenceasmemoryforselfimprovingllmagentharnesses"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48061",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T13:52:45.192518+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lagymoptimizingautonomousdrivingthroughclosedloopinteractionwithlatentworldmodels",
+      "identity_keys": [
+        "arxiv:2612.48061",
+        "title:lagymoptimizingautonomousdrivingthroughclosedloopinteractionwithlatentworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48619",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T13:52:45.442623+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "predictionerrorisnotchangewhatteachesaworldmodeltonoticethattheworldchanged",
+      "identity_keys": [
+        "arxiv:2612.48619",
+        "title:predictionerrorisnotchangewhatteachesaworldmodeltonoticethattheworldchanged"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00538",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T13:52:46.257210+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "contractenabledcommunicationforsafemultiagentreinforcementlearning",
+      "identity_keys": [
+        "arxiv:2612.00538",
+        "title:contractenabledcommunicationforsafemultiagentreinforcementlearning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00411",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T13:52:46.548268+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "formalclawreliableagentcommunicationthroughverificationgroundedprotocol",
+      "identity_keys": [
+        "arxiv:2612.00411",
+        "title:formalclawreliableagentcommunicationthroughverificationgroundedprotocol"
+      ]
     }
   ]
 }
