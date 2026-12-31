@@ -57979,6 +57979,76 @@
         "arxiv:2612.00445",
         "title:oneencodermanynuancesaddingondevicetextclassificationtasksinclosedform"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41697",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T01:42:43.230274+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "wbrsirecursiveselfimprovementforhumanoidwholebodymanipulationthroughworldmodelplanningandactiveperception",
+      "identity_keys": [
+        "arxiv:2611.41697",
+        "title:wbrsirecursiveselfimprovementforhumanoidwholebodymanipulationthroughworldmodelplanningandactiveperception"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41672",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T01:42:44.097863+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "raagtrainingfreeretrievalaugmentedactiongenerationguidedbygripperobjectgeometryfromsuccessfulexperience",
+      "identity_keys": [
+        "arxiv:2611.41672",
+        "title:raagtrainingfreeretrievalaugmentedactiongenerationguidedbygripperobjectgeometryfromsuccessfulexperience"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41642",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T01:42:45.035014+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "mikasarobommmevaluatingmemoryinmobilemanipulation",
+      "identity_keys": [
+        "arxiv:2611.41642",
+        "title:mikasarobommmevaluatingmemoryinmobilemanipulation"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41640",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T01:42:45.328773+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "saysleftreachesrightlanguageandactiondivergeinahybridvla",
+      "identity_keys": [
+        "arxiv:2611.41640",
+        "title:saysleftreachesrightlanguageandactiondivergeinahybridvla"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41603",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T01:42:45.626602+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "twobitsperweightonedemopertaskdataefficientw2a4quantizationofvlamodels",
+      "identity_keys": [
+        "arxiv:2611.41603",
+        "title:twobitsperweightonedemopertaskdataefficientw2a4quantizationofvlamodels"
+      ]
     }
   ]
 }
