@@ -58189,6 +58189,90 @@
         "arxiv:2611.41425",
         "title:openqlawv2aunifiedagenticaiassistantforanalysisof2dquantummaterials"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48039",
+      "category": "ml",
+      "first_sent_at": "2026-12-31T10:17:34.597653+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "vibetradingnaturallanguagestrategygenerationwithdeterministicexecutionguardrails",
+      "identity_keys": [
+        "arxiv:2612.48039",
+        "title:vibetradingnaturallanguagestrategygenerationwithdeterministicexecutionguardrails"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48820",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T10:17:35.478522+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "frontierscholarmappingscientificprogresstonavigateresearchfrontiers",
+      "identity_keys": [
+        "arxiv:2612.48820",
+        "title:frontierscholarmappingscientificprogresstonavigateresearchfrontiers"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48132",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T10:17:35.772658+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "esdbeyonddataandmodelscalingforembodiedselfdriving",
+      "identity_keys": [
+        "arxiv:2612.48132",
+        "title:esdbeyonddataandmodelscalingforembodiedselfdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48653",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T10:17:36.039889+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "applicationsandextensionsofheuristiclearningjointoptimizationandincrementalmodulereplacementinroboticsandcomputervision",
+      "identity_keys": [
+        "arxiv:2612.48653",
+        "title:applicationsandextensionsofheuristiclearningjointoptimizationandincrementalmodulereplacementinroboticsandcomputervision"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2611.41413",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T10:18:21.599467+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "alargelanguagemodelbasedframeworkforautomatedgamequesttesting",
+      "identity_keys": [
+        "arxiv:2611.41413",
+        "title:alargelanguagemodelbasedframeworkforautomatedgamequesttesting"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.00260",
+      "category": "frontier",
+      "first_sent_at": "2026-12-31T10:18:21.814812+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "auditmapselfauditingspatialvideoagentswithpersistentmap",
+      "identity_keys": [
+        "arxiv:2612.00260",
+        "title:auditmapselfauditingspatialvideoagentswithpersistentmap"
+      ]
     }
   ]
 }
