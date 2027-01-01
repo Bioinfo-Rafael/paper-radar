@@ -58511,6 +58511,90 @@
         "arxiv:2612.02827",
         "title:crossactivitytransferlearningforwearableheartrateforecastingduringloadedmarching"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50975",
+      "category": "ml",
+      "first_sent_at": "2027-01-01T06:10:34.682343+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "physicalrsigymanevaluationframeworkforphysicalrecursiveselfimprovement",
+      "identity_keys": [
+        "arxiv:2612.50975",
+        "title:physicalrsigymanevaluationframeworkforphysicalrecursiveselfimprovement"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3753875",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T06:10:35.836500+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3753875",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "dripselfimprovingrobotstateestimationinthewildviadenserobotfittingintheloop",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3753875",
+        "title:dripselfimprovingrobotstateestimationinthewildviadenserobotfittingintheloop"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3761689",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T06:10:36.342726+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3761689",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "glidegenerativelearnedinertialdecoupledexecutionformultirobotmotionplanning",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3761689",
+        "title:glidegenerativelearnedinertialdecoupledexecutionformultirobotmotionplanning"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3761280",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T06:10:36.554739+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3761280",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "improvingrobustvlapolicieswithphysicallyconsistentcounterfactualsfromfailuretrajectories",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3761280",
+        "title:improvingrobustvlapolicieswithphysicallyconsistentcounterfactualsfromfailuretrajectories"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3754303",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T06:10:37.064829+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3754303",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "anytimedensityadaptiveplanninginrhopomdps",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3754303",
+        "title:anytimedensityadaptiveplanninginrhopomdps"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3761213",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T06:10:37.241096+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3761213",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "driftdriftandaggregationformotionplanning",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3761213",
+        "title:driftdriftandaggregationformotionplanning"
+      ]
     }
   ]
 }
