@@ -58441,6 +58441,76 @@
         "arxiv:2612.04415",
         "title:insyncaligningsystem1andsystem2inagenticroboticsviareinforcementlearning"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02337",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T01:57:42.657738+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "benchmarksfirstexam13levelsofaibenchmarks",
+      "identity_keys": [
+        "arxiv:2612.02337",
+        "title:benchmarksfirstexam13levelsofaibenchmarks"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02741",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T01:57:42.831051+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cogarchanempiricalstudyofhumaninspiredcomponentsinaselfimprovinglanguagemodelteam",
+      "identity_keys": [
+        "arxiv:2612.02741",
+        "title:cogarchanempiricalstudyofhumaninspiredcomponentsinaselfimprovinglanguagemodelteam"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3760719",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T01:57:43.337621+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3760719",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "distillingvlaintentsforefficientendtoendautonomousdrivingviadiffusionplanning",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3760719",
+        "title:distillingvlaintentsforefficientendtoendautonomousdrivingviadiffusionplanning"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.48290",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T01:57:43.753229+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "teachingvideoagentswhenandwheretolookwithcounterfactualinformationgain",
+      "identity_keys": [
+        "arxiv:2612.48290",
+        "title:teachingvideoagentswhenandwheretolookwithcounterfactualinformationgain"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02827",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T01:57:43.935269+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "crossactivitytransferlearningforwearableheartrateforecastingduringloadedmarching",
+      "identity_keys": [
+        "arxiv:2612.02827",
+        "title:crossactivitytransferlearningforwearableheartrateforecastingduringloadedmarching"
+      ]
     }
   ]
 }
