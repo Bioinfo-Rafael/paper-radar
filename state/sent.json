@@ -58680,6 +58680,77 @@
         "arxiv:2612.02556",
         "title:sagevlad0adualsystemframeworkforhighfrequencyinteractionawaredexterousmanipulation"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50677",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T14:29:40.277435+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "paretooptimizationwithagentsacomparisonofrewardrepresentationsintwomaterialsdesigntasks",
+      "identity_keys": [
+        "arxiv:2612.50677",
+        "title:paretooptimizationwithagentsacomparisonofrewardrepresentationsintwomaterialsdesigntasks"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.67512/jmrds.v1.i5.4",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T14:29:40.458577+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.67512/jmrds.v1.i5.4",
+      "venue": "Journal of Multidisciplinary Research & Development Studies",
+      "title_key": "memoryaugmentedagenticaiforautonomoussoftwareengineeringindynamiccloudenvironments",
+      "identity_keys": [
+        "doi:10.67512/jmrds.v1.i5.4",
+        "openalex:w7255396345",
+        "title:memoryaugmentedagenticaiforautonomoussoftwareengineeringindynamiccloudenvironments"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02452",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T14:29:41.016954+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "cohereworldreinforcingspatialandlonghorizonconsistencyininteractiveworldmodels",
+      "identity_keys": [
+        "arxiv:2612.02452",
+        "title:cohereworldreinforcingspatialandlonghorizonconsistencyininteractiveworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50263",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T14:29:41.401059+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "armsalarmtriggeredroutingwithmatchedsupervisionforfrozenvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2612.50263",
+        "title:armsalarmtriggeredroutingwithmatchedsupervisionforfrozenvisionlanguageactionpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50045",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T14:29:41.537738+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "concapconstraintandcapabilityawarebraincerebellumcollaborationforroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.50045",
+        "title:concapconstraintandcapabilityawarebraincerebellumcollaborationforroboticmanipulation"
+      ]
     }
   ]
 }
