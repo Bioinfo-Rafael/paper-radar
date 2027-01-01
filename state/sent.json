@@ -58595,6 +58595,91 @@
         "doi:10.1109/lra.2026.3761213",
         "title:driftdriftandaggregationformotionplanning"
       ]
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2612.49085",
+      "category": "ml",
+      "first_sent_at": "2027-01-01T10:46:37.776618+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "aunified3dgenerationmodelfortheagentera",
+      "identity_keys": [
+        "doi:10.48550/arxiv.2612.49085",
+        "openalex:w7255396167",
+        "title:aunified3dgenerationmodelfortheagentera"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50332",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T10:46:38.353719+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "ontologyworldmodels",
+      "identity_keys": [
+        "arxiv:2612.50332",
+        "title:ontologyworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50734",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T10:46:38.804751+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "polarflowworldguidedreinforcementlearningviaattractionandrepulsionforonestepdrivingpolicies",
+      "identity_keys": [
+        "arxiv:2612.50734",
+        "title:polarflowworldguidedreinforcementlearningviaattractionandrepulsionforonestepdrivingpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.49995",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T10:46:39.390056+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "memowristspatialmemoryforrealtimerobotmanipulationwithasinglewristcamera",
+      "identity_keys": [
+        "arxiv:2612.49995",
+        "title:memowristspatialmemoryforrealtimerobotmanipulationwithasinglewristcamera"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02720",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T10:46:39.618393+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningfromfailuresviaprivilegedselfdistillationinvlasforautonomousdriving",
+      "identity_keys": [
+        "arxiv:2612.02720",
+        "title:learningfromfailuresviaprivilegedselfdistillationinvlasforautonomousdriving"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.02556",
+      "category": "frontier",
+      "first_sent_at": "2027-01-01T10:46:39.893367+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "sagevlad0adualsystemframeworkforhighfrequencyinteractionawaredexterousmanipulation",
+      "identity_keys": [
+        "arxiv:2612.02556",
+        "title:sagevlad0adualsystemframeworkforhighfrequencyinteractionawaredexterousmanipulation"
+      ]
     }
   ]
 }
