@@ -59003,6 +59003,76 @@
         "arxiv:2612.04357",
         "title:groundedpolicylearningforcomputeruseagents"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.51004",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T09:57:58.335718+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "whendoespredictionhelpplanningasurveyofworldmodelsforlanguageagents",
+      "identity_keys": [
+        "arxiv:2612.51004",
+        "title:whendoespredictionhelpplanningasurveyofworldmodelsforlanguageagents"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.51197",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T09:57:58.863517+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "worldrwconsistentlongrangeworldgenerationbylearningtoreadandwriteanonline3dgaussianscene",
+      "identity_keys": [
+        "arxiv:2612.51197",
+        "title:worldrwconsistentlongrangeworldgenerationbylearningtoreadandwriteanonline3dgaussianscene"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50662",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T09:57:59.319732+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "statekvvisibilityawarekvcachemanagementforvisionlanguageactionpolicies",
+      "identity_keys": [
+        "arxiv:2612.50662",
+        "title:statekvvisibilityawarekvcachemanagementforvisionlanguageactionpolicies"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04352",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T09:57:59.487675+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "praxis1fromvideopretrainingtorobotcontrol",
+      "identity_keys": [
+        "arxiv:2612.04352",
+        "title:praxis1fromvideopretrainingtorobotcontrol"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04330",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T09:57:59.684977+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "rehearsebeforeyouactclosedloopscenereconstructionforroboticmanipulation",
+      "identity_keys": [
+        "arxiv:2612.04330",
+        "title:rehearsebeforeyouactclosedloopscenereconstructionforroboticmanipulation"
+      ]
     }
   ]
 }
