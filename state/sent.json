@@ -58933,6 +58933,76 @@
         "arxiv:2612.04066",
         "title:fromsymbolstoscenesnavigationpolicytransferacrossextremevisualgaps"
       ]
+    },
+    {
+      "canonical_id": "arxiv:2612.03884",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T05:39:13.703303+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "learningoverimaginedobservationsfornagentadhocteamwork",
+      "identity_keys": [
+        "arxiv:2612.03884",
+        "title:learningoverimaginedobservationsfornagentadhocteamwork"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.3390/robotics0004739982",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T05:39:13.964077+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.3390/robotics0004739982",
+      "venue": "Robotics",
+      "title_key": "beyondsuccessratesafocusedtheoreticreviewofevaluatingmultimodalllmsinembodiedrobotics",
+      "identity_keys": [
+        "doi:10.3390/robotics0004739982",
+        "title:beyondsuccessratesafocusedtheoreticreviewofevaluatingmultimodalllmsinembodiedrobotics"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3752344",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T05:39:14.249390+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3752344",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "hemregionawarehierarchicalexplicitmemoryforefficientembodiedquestionanswering",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3752344",
+        "title:hemregionawarehierarchicalexplicitmemoryforefficientembodiedquestionanswering"
+      ]
+    },
+    {
+      "canonical_id": "doi:10.1109/lra.2026.3746143",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T05:39:14.427306+00:00",
+      "publication_status": "published",
+      "preprint_doi": null,
+      "published_doi": "10.1109/lra.2026.3746143",
+      "venue": "IEEE Robotics and Automation Letters",
+      "title_key": "wilddriveoffroadscenecaptioningandpathplanningviarobustmultimodalroutingandefficientlargelanguagemodel",
+      "identity_keys": [
+        "doi:10.1109/lra.2026.3746143",
+        "title:wilddriveoffroadscenecaptioningandpathplanningviarobustmultimodalroutingandefficientlargelanguagemodel"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04357",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T05:39:59.597350+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "groundedpolicylearningforcomputeruseagents",
+      "identity_keys": [
+        "arxiv:2612.04357",
+        "title:groundedpolicylearningforcomputeruseagents"
+      ]
     }
   ]
 }
