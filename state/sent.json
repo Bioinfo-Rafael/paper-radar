@@ -58849,6 +58849,90 @@
         "arxiv:2612.50474",
         "title:l2wamloopedlatentworldactionmodelswithwarmstartreplanningformanipulation"
       ]
+    },
+    {
+      "canonical_id": "biorxiv:10.64898/2026.12.21.775844",
+      "category": "bioinfo",
+      "first_sent_at": "2027-01-02T01:52:21.995936+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": "10.64898/2026.12.21.775844",
+      "published_doi": null,
+      "venue": "bioRxiv",
+      "title_key": "optimaltransportuncoverssexspecificagingtrajectoriesfromscrnaseqdata",
+      "identity_keys": [
+        "biorxiv:10.64898/2026.12.21.775844",
+        "title:optimaltransportuncoverssexspecificagingtrajectoriesfromscrnaseqdata"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.51122",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T01:52:23.033512+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lafreeworldmodellabelfreepretrainingforactionconditionedjepaworldmodels",
+      "identity_keys": [
+        "arxiv:2612.51122",
+        "title:lafreeworldmodellabelfreepretrainingforactionconditionedjepaworldmodels"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04228",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T01:52:23.348032+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "synchrolearningaunifiedvideoworldmodelwithviewtimeautoregression",
+      "identity_keys": [
+        "arxiv:2612.04228",
+        "title:synchrolearningaunifiedvideoworldmodelwithviewtimeautoregression"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50728",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T01:52:23.755671+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "lfobtgasymbolicconnectionapproachfordecouplingprobabilisticvlmplanningandexecutionviafirstprinciplesskillsandtypedbehaviortrees",
+      "identity_keys": [
+        "arxiv:2612.50728",
+        "title:lfobtgasymbolicconnectionapproachfordecouplingprobabilisticvlmplanningandexecutionviafirstprinciplesskillsandtypedbehaviortrees"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.50598",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T01:52:24.005452+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "serving05ononeintelarcprob70accuracylatencyandmovingscenes",
+      "identity_keys": [
+        "arxiv:2612.50598",
+        "title:serving05ononeintelarcprob70accuracylatencyandmovingscenes"
+      ]
+    },
+    {
+      "canonical_id": "arxiv:2612.04066",
+      "category": "frontier",
+      "first_sent_at": "2027-01-02T01:52:24.652190+00:00",
+      "publication_status": "preprint",
+      "preprint_doi": null,
+      "published_doi": null,
+      "venue": "arXiv",
+      "title_key": "fromsymbolstoscenesnavigationpolicytransferacrossextremevisualgaps",
+      "identity_keys": [
+        "arxiv:2612.04066",
+        "title:fromsymbolstoscenesnavigationpolicytransferacrossextremevisualgaps"
+      ]
     }
   ]
 }
